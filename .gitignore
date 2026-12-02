@@ -245,7 +245,3 @@ __pycache__/
 # Entornos virtuales
 .venv/
 venv/
-
-# Conservar estructura de carpetas
-!*/
-!.gitkeep
