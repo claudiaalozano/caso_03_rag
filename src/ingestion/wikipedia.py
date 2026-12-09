@@ -59,7 +59,7 @@ ARTICLES = {
         "Economic history of Brazil", "Economic history of Argentina",
         "Economic history of Mexico", "Economic history of South Korea",
         "Economic history of the Soviet Union", "Economy of the Soviet Union",
-        "1977 Spanish general election",
+        "1977 Spanish general election","Economic history of Portugal",
     ],
     "global_trade_and_development": [
         "Globalization", "Economic globalization", "International trade",

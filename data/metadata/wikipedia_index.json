@@ -1002,23 +1002,6 @@
     "file": "data/raw/wikipedia/economic_history_by_country/41585753_Economy_of_the_Soviet_Union.txt",
     "topic": "economic_history_by_country"
   },
-  "economic_history_by_country/Economy of the Soviet Union": {
-    "requested_title": "Economy of the Soviet Union",
-    "title": "Economy of the Soviet Union",
-    "page_id": 41585753,
-    "revision_id": 1388178174,
-    "revision_timestamp": "2026-11-26T22:46:21Z",
-    "url": "https://en.wikipedia.org/wiki/Economy_of_the_Soviet_Union",
-    "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1388178174",
-    "language": "en",
-    "source": "English Wikipedia",
-    "license": "CC BY-SA 4.0 (ver condiciones y atribución en Wikimedia)",
-    "downloaded_at_utc": "2026-12-02T18:06:23.702842+00:00",
-    "content_sha256": "9e600398ebab885f8551f0faf0752b1622224bca4ae4e2a012b5d1b60cfb6cff",
-    "characters": 39338,
-    "file": "data/raw/wikipedia/economic_history_by_country/41585753_Economy_of_the_Soviet_Union.txt",
-    "topic": "economic_history_by_country"
-  },
   "global_trade_and_development/Globalization": {
     "requested_title": "Globalization",
     "title": "Globalization",
@@ -1682,23 +1665,6 @@
     "file": "data/raw/wikipedia/crises_and_recessions/939599_1998_2002_Argentine_great_depression.txt",
     "topic": "crises_and_recessions"
   },
-  "economic_history_by_country/Economic and Monetary Union of the European Union": {
-    "requested_title": "Economic and Monetary Union of the European Union",
-    "title": "Economic and Monetary Union of the European Union",
-    "page_id": 26267738,
-    "revision_id": 1385037745,
-    "revision_timestamp": "2026-11-11T15:09:05Z",
-    "url": "https://en.wikipedia.org/wiki/Economic_and_Monetary_Union_of_the_European_Union",
-    "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1385037745",
-    "language": "en",
-    "source": "English Wikipedia",
-    "license": "CC BY-SA 4.0 (ver condiciones y atribución en Wikimedia)",
-    "downloaded_at_utc": "2026-12-02T18:15:27.657059+00:00",
-    "content_sha256": "64e8c116dc68dfddffc1e8b0f2c50fc9c7055d9575167bbf87b276d8bf8d1419",
-    "characters": 27768,
-    "file": "data/raw/wikipedia/economic_history_by_country/26267738_Economic_and_Monetary_Union_of_the_European_Union.txt",
-    "topic": "economic_history_by_country"
-  },
   "economic_history_by_country/1977 Spanish general election": {
     "requested_title": "1977 Spanish general election",
     "title": "1977 Spanish general election",
@@ -1714,6 +1680,23 @@
     "content_sha256": "33c9db8c418687013279221dcc9e70d2fe0e2722d468dc4f6cbc1022d52e3134",
     "characters": 8854,
     "file": "data/raw/wikipedia/economic_history_by_country/2652884_1977_Spanish_general_election.txt",
+    "topic": "economic_history_by_country"
+  },
+  "economic_history_by_country/Economic history of Portugal": {
+    "requested_title": "Economic history of Portugal",
+    "title": "Economic history of Portugal",
+    "page_id": 3266013,
+    "revision_id": 1390261615,
+    "revision_timestamp": "2026-12-08T12:16:05Z",
+    "url": "https://en.wikipedia.org/wiki/Economic_history_of_Portugal",
+    "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1390261615",
+    "language": "en",
+    "source": "English Wikipedia",
+    "license": "CC BY-SA 4.0 (ver condiciones y atribución en Wikimedia)",
+    "downloaded_at_utc": "2026-12-08T21:47:59.197233+00:00",
+    "content_sha256": "86e9e46bccef59df8afbba7f633526e01907aae1e425a90b6bf28e3e2e3e84db",
+    "characters": 112997,
+    "file": "data/raw/wikipedia/economic_history_by_country/3266013_Economic_history_of_Portugal.txt",
     "topic": "economic_history_by_country"
   }
 }
