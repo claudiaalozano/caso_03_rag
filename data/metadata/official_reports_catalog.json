@@ -1,0 +1,20 @@
+[
+  {
+    "id": "oecd_germany_2016",
+    "source": "oecd",
+    "country": "Germany",
+    "period": "2014-2016",
+    "topics": [
+      "GDP growth",
+      "investment",
+      "domestic demand"
+    ],
+    "published": "2016-04-05",
+    "filename": "OECD_Economic_Survey_Germany_2016.pdf",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2016/04/oecd-economic-surveys-germany-2016_g1g66cc4/eco_surveys-deu-2016-en.pdf",
+    "relative_path": "data/raw/oecd/OECD_Economic_Survey_Germany_2016.pdf",
+    "sha256": "6416706090be53d1c1c35fc8ec16a40c784e271979db021e4ff3c0bd167eb2d4",
+    "size_bytes": 2999269,
+    "registered_at_utc": "2026-12-11T11:07:10.266976+00:00"
+  }
+]

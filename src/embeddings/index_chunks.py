@@ -21,7 +21,7 @@ MODEL_NAME = "intfloat/multilingual-e5-small"
 COLLECTION_NAME = "economic_history_e5_v1"
 
 BATCH_SIZE = 32
-MAX_TEXT_TOKENS = 480
+MAX_TEXT_TOKENS = 430
 TOKEN_OVERLAP = 60
 
 # 1. Cargar modelo local
@@ -41,16 +41,43 @@ collection = client.get_or_create_collection(
 )
 
 # 3. Dividir chunks demasiado largos por tokens
-def split_by_tokens(text):
+
+def split_by_tokens(text, metadata):
+    if metadata["document_type"] == "pdf":
+        prefix = (
+            f"passage: Source: {metadata['source']}. "
+            f"Document: {metadata['document']}. "
+            f"Page: {metadata['page']}. "
+        )
+    else:
+        prefix = (
+            "passage: Source: English Wikipedia. "
+            f"Article: {metadata['document']}. "
+        )
+
+    # Tokens que ocupa la referencia más los tokens especiales
+    prefix_tokens = len(
+        tokenizer.encode(prefix, add_special_tokens=True)
+    )
+
+    # Reservar espacio para los metadatos y tokens especiales
+    available_tokens = 512 - prefix_tokens - 16
+
+    if available_tokens <= 0:
+        raise ValueError(
+            f"Los metadatos son demasiado largos: {metadata['document']}"
+        )
+
+    overlap = min(60, available_tokens // 4)
+    step = available_tokens - overlap
+
     token_ids = tokenizer.encode(
         text,
         add_special_tokens=False
     )
 
-    step = MAX_TEXT_TOKENS - TOKEN_OVERLAP
-
     for start in range(0, len(token_ids), step):
-        end = min(start + MAX_TEXT_TOKENS, len(token_ids))
+        end = min(start + available_tokens, len(token_ids))
 
         part = tokenizer.decode(
             token_ids[start:end],
@@ -64,24 +91,68 @@ def split_by_tokens(text):
             break
 
 # 4. Guardar un lote de embeddings
+
 def save_batch(records):
-    texts = [
-        "passage: " + r["text"]
-        for r in records
+
+    texts_for_embeddings = []
+    original_texts = []
+
+    for record in records:
+
+        metadata = record["metadata"]
+        text = record["text"]
+
+        # Incluir información de procedencia
+        # en el texto utilizado para el embedding.
+        if metadata["document_type"] == "pdf":
+
+            embedding_text = (
+                f"passage: Source: {metadata['source']}. "
+                f"Document: {metadata['document']}. "
+                f"Page: {metadata['page']}. "
+                f"{text}"
+            )
+
+        else:
+
+            embedding_text = (
+                f"passage: Source: English Wikipedia. "
+                f"Article: {metadata['document']}. "
+                f"{text}"
+            )
+
+        texts_for_embeddings.append(embedding_text)
+        original_texts.append(text)
+
+    # Comprobar que no superamos el límite del modelo.
+    token_lengths = [
+        len(tokenizer.encode(t, add_special_tokens=True))
+        for t in texts_for_embeddings
     ]
 
+    if max(token_lengths) > 512:
+        raise ValueError(
+            "Un texto supera 512 tokens incluyendo metadatos. "
+            "Reduce MAX_TEXT_TOKENS antes de indexar."
+        )
+
+    # Generar embeddings
     vectors = model.encode(
-        texts,
+        texts_for_embeddings,
         batch_size=BATCH_SIZE,
         normalize_embeddings=True,
         show_progress_bar=False
     )
 
+    # Guardar vectores + textos + metadatos
     collection.upsert(
         ids=[r["id"] for r in records],
         embeddings=vectors.tolist(),
-        documents=[r["text"] for r in records],
-        metadatas=[r["metadata"] for r in records]
+        documents=original_texts,
+        metadatas=[
+            r["metadata"]
+            for r in records
+        ]
     )
 
 # 5. Recorrer todos los archivos
@@ -131,7 +202,7 @@ for file in FILES:
                 })
 
             # Adaptar a los límites del modelo
-            parts = list(split_by_tokens(text))
+            parts = list(split_by_tokens(text, metadata))
 
             for part_index, part in enumerate(parts):
 
