@@ -1,0 +1,1131 @@
+[
+  {
+    "version": "v1",
+    "question": 1,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      1,
+      2
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [
+      1
+    ],
+    "pdf_outside": [],
+    "candidates": 81,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las causas de la Gran Depresión de 1929?",
+      "1929 economic history developments causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 2,
+    "recall": 0.5,
+    "rr": 0.2,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 0.2,
+    "sections_recall": 0.5,
+    "sections_rr": 0.2,
+    "flagged_sections": 0,
+    "anchors": [
+      3,
+      4
+    ],
+    "in_pool": [
+      3,
+      4
+    ],
+    "hit5": [
+      4
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [
+      3
+    ],
+    "candidates": 100,
+    "countries": [],
+    "queries": [
+      "¿Qué fue Bretton Woods y cuáles fueron sus principales objetivos?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 3,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      5,
+      6
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 100,
+    "countries": [],
+    "queries": [
+      "¿Qué provocó el final del sistema de Bretton Woods?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 4,
+    "recall": 1.0,
+    "rr": 0.5,
+    "sensitivity_recall": 1.0,
+    "sensitivity_rr": 0.5,
+    "sections_recall": 1.0,
+    "sections_rr": 0.5,
+    "flagged_sections": 0,
+    "anchors": [
+      7
+    ],
+    "in_pool": [
+      7
+    ],
+    "hit5": [
+      7
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 98,
+    "countries": [],
+    "queries": [
+      "¿Qué factores explicaron el crecimiento económico alemán en 2015?",
+      "2015 GDP economic growth output causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 5,
+    "recall": 1.0,
+    "rr": 0.5,
+    "sensitivity_recall": 1.0,
+    "sensitivity_rr": 0.5,
+    "sections_recall": 1.0,
+    "sections_rr": 0.5,
+    "flagged_sections": 0,
+    "anchors": [
+      8
+    ],
+    "in_pool": [
+      8
+    ],
+    "hit5": [
+      8
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 100,
+    "countries": [
+      "argentina"
+    ],
+    "queries": [
+      "¿Cuáles fueron las causas de la inflación argentina de 2022?",
+      "argentina 2022 inflation consumer prices price changes causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 6,
+    "recall": 0.0,
+    "rr": 0.14285714285714285,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0.16666666666666666,
+    "sections_recall": 0.0,
+    "sections_rr": 0.14285714285714285,
+    "flagged_sections": 0,
+    "anchors": [
+      9,
+      10
+    ],
+    "in_pool": [
+      9,
+      10
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [
+      9
+    ],
+    "candidates": 94,
+    "countries": [],
+    "queries": [
+      "¿Qué provocó la crisis del petróleo de 1973?",
+      "1973 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 7,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      11,
+      12
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [
+      11
+    ],
+    "pdf_outside": [],
+    "candidates": 95,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las consecuencias económicas de la crisis del petróleo de 1973?",
+      "1973 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 8,
+    "recall": 0.5,
+    "rr": 0.3333333333333333,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 0.3333333333333333,
+    "sections_recall": 0.5,
+    "sections_rr": 0.3333333333333333,
+    "flagged_sections": 0,
+    "anchors": [
+      13,
+      14
+    ],
+    "in_pool": [
+      13,
+      14
+    ],
+    "hit5": [
+      14
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [
+      13
+    ],
+    "candidates": 98,
+    "countries": [],
+    "queries": [
+      "¿Qué factores explicaron la contracción del PIB español en 2020?",
+      "2020 GDP economic growth output causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 9,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      15,
+      16
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 96,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las causas de la crisis financiera de 2008?",
+      "2008 economic history developments causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 10,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      17,
+      18
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 99,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las consecuencias económicas del Tratado de Maastricht?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 11,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      19,
+      20
+    ],
+    "in_pool": [
+      19,
+      20
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [
+      19
+    ],
+    "candidates": 100,
+    "countries": [],
+    "queries": [
+      "¿Cómo influyeron los tipos de interés en la crisis de deuda de América Latina en los años ochenta?",
+      "public debt fiscal deficit causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 12,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      21
+    ],
+    "in_pool": [
+      21
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 100,
+    "countries": [
+      "germany"
+    ],
+    "queries": [
+      "¿Cómo afectó la hiperinflación a Alemania en 1923?",
+      "germany 1923 inflation consumer prices price changes historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 13,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      22
+    ],
+    "in_pool": [
+      22
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 100,
+    "countries": [],
+    "queries": [
+      "¿Qué papel desempeñó el Plan Marshall en la recuperación de Europa occidental?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 14,
+    "recall": 0.5,
+    "rr": 0.2,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 0.2,
+    "sections_recall": 0.5,
+    "sections_rr": 0.2,
+    "flagged_sections": 0,
+    "anchors": [
+      23,
+      24
+    ],
+    "in_pool": [
+      23,
+      24
+    ],
+    "hit5": [
+      23
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 94,
+    "countries": [],
+    "queries": [
+      "¿Qué provocó la crisis financiera asiática de 1997?",
+      "1997 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 15,
+    "recall": 1.0,
+    "rr": 0.25,
+    "sensitivity_recall": 1.0,
+    "sensitivity_rr": 0.25,
+    "sections_recall": 1.0,
+    "sections_rr": 0.25,
+    "flagged_sections": 0,
+    "anchors": [
+      25
+    ],
+    "in_pool": [
+      25
+    ],
+    "hit5": [
+      25
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 96,
+    "countries": [
+      "russian federation"
+    ],
+    "queries": [
+      "¿Por qué sufrió Rusia una crisis financiera en 1998?",
+      "russian federation 1998 economic history developments causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 16,
+    "recall": 1.0,
+    "rr": 0.25,
+    "sensitivity_recall": 1.0,
+    "sensitivity_rr": 0.25,
+    "sections_recall": 1.0,
+    "sections_rr": 0.25,
+    "flagged_sections": 0,
+    "anchors": [
+      26
+    ],
+    "in_pool": [
+      26
+    ],
+    "hit5": [
+      26
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 100,
+    "countries": [
+      "china"
+    ],
+    "queries": [
+      "¿Cómo cambió la economía de China con las reformas iniciadas en 1978?",
+      "china 1978 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 17,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      27,
+      28
+    ],
+    "in_pool": [
+      27,
+      28
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 86,
+    "countries": [
+      "japan"
+    ],
+    "queries": [
+      "¿Qué impulsó el crecimiento económico de Japón después de la Segunda Guerra Mundial?",
+      "japan GDP economic growth output historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 18,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      29,
+      30
+    ],
+    "in_pool": [
+      29,
+      30
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 90,
+    "countries": [],
+    "queries": [
+      "¿Qué relación tuvo el pánico bancario de 1907 con la creación de la Reserva Federal?",
+      "1907 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 19,
+    "recall": null,
+    "rr": null,
+    "sensitivity_recall": null,
+    "sensitivity_rr": null,
+    "sections_recall": null,
+    "sections_rr": null,
+    "flagged_sections": 0,
+    "anchors": [],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 97,
+    "countries": [],
+    "queries": [
+      "¿Qué efectos tuvo la introducción del euro en el comercio entre sus miembros?",
+      "international trade exports imports historical economic evidence"
+    ]
+  },
+  {
+    "version": "v1",
+    "question": 20,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      31,
+      32
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [
+      31,
+      32
+    ],
+    "pdf_outside": [],
+    "candidates": 86,
+    "countries": [],
+    "queries": [
+      "¿Cómo afectó la pandemia al comercio internacional en 2020?",
+      "2020 international trade exports imports historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 1,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 16,
+    "anchors": [
+      1,
+      2
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [
+      1
+    ],
+    "pdf_outside": [],
+    "candidates": 85,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las causas de la Gran Depresión de 1929?",
+      "1929 economic history developments causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 2,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 8,
+    "anchors": [
+      3,
+      4
+    ],
+    "in_pool": [
+      3
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [
+      3
+    ],
+    "candidates": 96,
+    "countries": [],
+    "queries": [
+      "¿Qué fue Bretton Woods y cuáles fueron sus principales objetivos?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 3,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 8,
+    "anchors": [
+      5,
+      6
+    ],
+    "in_pool": [
+      5
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 96,
+    "countries": [],
+    "queries": [
+      "¿Qué provocó el final del sistema de Bretton Woods?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 4,
+    "recall": 1.0,
+    "rr": 0.5,
+    "sensitivity_recall": 1.0,
+    "sensitivity_rr": 0.5,
+    "sections_recall": 1.0,
+    "sections_rr": 0.5,
+    "flagged_sections": 5,
+    "anchors": [
+      7
+    ],
+    "in_pool": [
+      7
+    ],
+    "hit5": [
+      7
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 99,
+    "countries": [],
+    "queries": [
+      "¿Qué factores explicaron el crecimiento económico alemán en 2015?",
+      "2015 GDP economic growth output causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 5,
+    "recall": 1.0,
+    "rr": 0.5,
+    "sensitivity_recall": 1.0,
+    "sensitivity_rr": 0.5,
+    "sections_recall": 1.0,
+    "sections_rr": 0.5,
+    "flagged_sections": 0,
+    "anchors": [
+      8
+    ],
+    "in_pool": [
+      8
+    ],
+    "hit5": [
+      8
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 100,
+    "countries": [
+      "argentina"
+    ],
+    "queries": [
+      "¿Cuáles fueron las causas de la inflación argentina de 2022?",
+      "argentina 2022 inflation consumer prices price changes causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 6,
+    "recall": 0.0,
+    "rr": 0.16666666666666666,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 0.2,
+    "sections_recall": 0.0,
+    "sections_rr": 0.16666666666666666,
+    "flagged_sections": 8,
+    "anchors": [
+      9,
+      10
+    ],
+    "in_pool": [
+      9,
+      10
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [
+      9
+    ],
+    "candidates": 97,
+    "countries": [],
+    "queries": [
+      "¿Qué provocó la crisis del petróleo de 1973?",
+      "1973 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 7,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 8,
+    "anchors": [
+      11,
+      12
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [
+      11
+    ],
+    "pdf_outside": [],
+    "candidates": 98,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las consecuencias económicas de la crisis del petróleo de 1973?",
+      "1973 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 8,
+    "recall": 0.5,
+    "rr": 0.25,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 0.25,
+    "sections_recall": 0.5,
+    "sections_rr": 0.25,
+    "flagged_sections": 0,
+    "anchors": [
+      13,
+      14
+    ],
+    "in_pool": [
+      13,
+      14
+    ],
+    "hit5": [
+      14
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [
+      13
+    ],
+    "candidates": 96,
+    "countries": [],
+    "queries": [
+      "¿Qué factores explicaron la contracción del PIB español en 2020?",
+      "2020 GDP economic growth output causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 9,
+    "recall": 0.5,
+    "rr": 1.0,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 1.0,
+    "sections_recall": 0.5,
+    "sections_rr": 1.0,
+    "flagged_sections": 1,
+    "anchors": [
+      15,
+      16
+    ],
+    "in_pool": [
+      16
+    ],
+    "hit5": [
+      16
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 94,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las causas de la crisis financiera de 2008?",
+      "2008 economic history developments causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 10,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 6,
+    "anchors": [
+      17,
+      18
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 98,
+    "countries": [],
+    "queries": [
+      "¿Cuáles fueron las consecuencias económicas del Tratado de Maastricht?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 11,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      19,
+      20
+    ],
+    "in_pool": [
+      19,
+      20
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [
+      19
+    ],
+    "candidates": 99,
+    "countries": [],
+    "queries": [
+      "¿Cómo influyeron los tipos de interés en la crisis de deuda de América Latina en los años ochenta?",
+      "public debt fiscal deficit causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 12,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 3,
+    "anchors": [
+      21
+    ],
+    "in_pool": [
+      21
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 99,
+    "countries": [
+      "germany"
+    ],
+    "queries": [
+      "¿Cómo afectó la hiperinflación a Alemania en 1923?",
+      "germany 1923 inflation consumer prices price changes historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 13,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 7,
+    "anchors": [
+      22
+    ],
+    "in_pool": [
+      22
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 98,
+    "countries": [],
+    "queries": [
+      "¿Qué papel desempeñó el Plan Marshall en la recuperación de Europa occidental?",
+      "economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 14,
+    "recall": 0.5,
+    "rr": 0.2,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 0.2,
+    "sections_recall": 0.5,
+    "sections_rr": 0.2,
+    "flagged_sections": 15,
+    "anchors": [
+      23,
+      24
+    ],
+    "in_pool": [
+      23,
+      24
+    ],
+    "hit5": [
+      23
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 94,
+    "countries": [],
+    "queries": [
+      "¿Qué provocó la crisis financiera asiática de 1997?",
+      "1997 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 15,
+    "recall": 1.0,
+    "rr": 0.2,
+    "sensitivity_recall": 1.0,
+    "sensitivity_rr": 0.2,
+    "sections_recall": 1.0,
+    "sections_rr": 0.2,
+    "flagged_sections": 4,
+    "anchors": [
+      25
+    ],
+    "in_pool": [
+      25
+    ],
+    "hit5": [
+      25
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 91,
+    "countries": [
+      "russian federation"
+    ],
+    "queries": [
+      "¿Por qué sufrió Rusia una crisis financiera en 1998?",
+      "russian federation 1998 economic history developments causes drivers factors contributions"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 16,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 1,
+    "anchors": [
+      26
+    ],
+    "in_pool": [
+      26
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 75,
+    "countries": [
+      "china"
+    ],
+    "queries": [
+      "¿Cómo cambió la economía de China con las reformas iniciadas en 1978?",
+      "china 1978 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 17,
+    "recall": 0.0,
+    "rr": 0.16666666666666666,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0.16666666666666666,
+    "sections_recall": 0.0,
+    "sections_rr": 0.16666666666666666,
+    "flagged_sections": 8,
+    "anchors": [
+      27,
+      28
+    ],
+    "in_pool": [
+      27,
+      28
+    ],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 91,
+    "countries": [
+      "japan"
+    ],
+    "queries": [
+      "¿Qué impulsó el crecimiento económico de Japón después de la Segunda Guerra Mundial?",
+      "japan GDP economic growth output historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 18,
+    "recall": 0.5,
+    "rr": 0.3333333333333333,
+    "sensitivity_recall": 0.5,
+    "sensitivity_rr": 0.3333333333333333,
+    "sections_recall": 0.5,
+    "sections_rr": 0.3333333333333333,
+    "flagged_sections": 14,
+    "anchors": [
+      29,
+      30
+    ],
+    "in_pool": [
+      29,
+      30
+    ],
+    "hit5": [
+      30
+    ],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 87,
+    "countries": [],
+    "queries": [
+      "¿Qué relación tuvo el pánico bancario de 1907 con la creación de la Reserva Federal?",
+      "1907 economic history developments historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 19,
+    "recall": null,
+    "rr": null,
+    "sensitivity_recall": null,
+    "sensitivity_rr": null,
+    "sections_recall": null,
+    "sections_rr": null,
+    "flagged_sections": 0,
+    "anchors": [],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [],
+    "pdf_outside": [],
+    "candidates": 100,
+    "countries": [],
+    "queries": [
+      "¿Qué efectos tuvo la introducción del euro en el comercio entre sus miembros?",
+      "international trade exports imports historical economic evidence"
+    ]
+  },
+  {
+    "version": "v2",
+    "question": 20,
+    "recall": 0.0,
+    "rr": 0,
+    "sensitivity_recall": 0.0,
+    "sensitivity_rr": 0,
+    "sections_recall": 0.0,
+    "sections_rr": 0,
+    "flagged_sections": 0,
+    "anchors": [
+      31,
+      32
+    ],
+    "in_pool": [],
+    "hit5": [],
+    "pdf_missing": [
+      31,
+      32
+    ],
+    "pdf_outside": [],
+    "candidates": 85,
+    "countries": [],
+    "queries": [
+      "¿Cómo afectó la pandemia al comercio internacional en 2020?",
+      "2020 international trade exports imports historical economic evidence"
+    ]
+  }
+]
