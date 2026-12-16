@@ -1,0 +1,5173 @@
+{
+  "no_claude": true,
+  "questions": [
+    {
+      "key": "Treaty of Versailles reparations",
+      "question": "¿Qué obligaciones económicas y de reparación impuso el Tratado de Versalles a Alemania?",
+      "target_page_ids": [
+        "30030"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_33112_c10_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.042590178183398525,
+              "rerank_score": -1.7318626642227173
+            },
+            {
+              "id": "wiki_2911184_c1_s0",
+              "document": "Reconstruction of Germany",
+              "page_id": "2911184",
+              "rrf_score": 0.049516908212560384,
+              "rerank_score": -2.317147970199585
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -8.1925630569458
+            },
+            {
+              "id": "wiki_33112_c20_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -3.406108856201172
+            },
+            {
+              "id": "wiki_33112_c2_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": 0.5833019018173218
+            },
+            {
+              "id": "wiki_4337123_c22_s0",
+              "document": "Economic history of Germany",
+              "page_id": "4337123",
+              "rrf_score": 0.044884169884169885,
+              "rerank_score": -6.861532211303711
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p162_c0_s1",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -7.613173961639404
+            },
+            {
+              "id": "c5d9f858c6f72c45_p45_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -7.729935646057129
+            },
+            {
+              "id": "e2a21df8c0e81750_p11_c0_s1",
+              "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -7.928646564483643
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p151_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -7.731715679168701
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_33112_c10_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_2911184_c1_s0",
+              "document": "Reconstruction of Germany",
+              "page_id": "2911184",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            },
+            {
+              "id": "wiki_33112_c20_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c2_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_33112_c10_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.03888888888888889,
+              "rerank_score": -1.7318618297576904
+            },
+            {
+              "id": "wiki_2911184_c1_s0",
+              "document": "Reconstruction of Germany",
+              "page_id": "2911184",
+              "rrf_score": 0.048611111111111105,
+              "rerank_score": -2.317148447036743
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -8.1925630569458
+            },
+            {
+              "id": "wiki_4337123_c22_s0",
+              "document": "Economic history of Germany",
+              "page_id": "4337123",
+              "rrf_score": 0.04079254079254079,
+              "rerank_score": -6.861532211303711
+            },
+            {
+              "id": "wiki_33112_c2_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": 0.5833021998405457
+            },
+            {
+              "id": "wiki_33112_c20_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.03125,
+              "rerank_score": -3.780988931655884
+            },
+            {
+              "id": "0a91212a6c8b8901_p225_c0_s0",
+              "document": "inf2007e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -8.164717674255371
+            },
+            {
+              "id": "c5d9f858c6f72c45_p45_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -7.729933261871338
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p151_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -7.731715679168701
+            },
+            {
+              "id": "wiki_32928813_s22_c0_s0",
+              "document": "World War II reparations",
+              "page_id": "32928813",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -4.690992832183838
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_33112_c10_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_2911184_c1_s0",
+              "document": "Reconstruction of Germany",
+              "page_id": "2911184",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            },
+            {
+              "id": "wiki_4337123_c22_s0",
+              "document": "Economic history of Germany",
+              "page_id": "4337123",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c2_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Dawes Plan",
+      "question": "¿Qué problema de las reparaciones alemanas intentó resolver el Plan Dawes y mediante qué mecanismos?",
+      "target_page_ids": [
+        "524119"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_38055_c1_s0",
+              "document": "Bank for International Settlements",
+              "page_id": "38055",
+              "rrf_score": 0.05380200860832138,
+              "rerank_score": 0.14112165570259094
+            },
+            {
+              "id": "wiki_33112_c11_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.04981992797118848,
+              "rerank_score": 0.4158567786216736
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.05714285714285714,
+              "rerank_score": -0.5483749508857727
+            },
+            {
+              "id": "c5581b2e3e24ad53_p41_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.025,
+              "rerank_score": -6.7762017250061035
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p90_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.025,
+              "rerank_score": -1.9795624017715454
+            },
+            {
+              "id": "wiki_1643390_c25_s1",
+              "document": "Economic history of France",
+              "page_id": "1643390",
+              "rrf_score": 0.02564102564102564,
+              "rerank_score": -0.20055115222930908
+            },
+            {
+              "id": "965b5e863c4164f8_p5_c0_s1",
+              "document": "inf2012e.pdf",
+              "page_id": null,
+              "rrf_score": 0.023809523809523808,
+              "rerank_score": -2.8304827213287354
+            },
+            {
+              "id": "wiki_33112_c20_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -8.725541114807129
+            },
+            {
+              "id": "wiki_17285549_c4_s1",
+              "document": "Hyperinflation in the Weimar Republic",
+              "page_id": "17285549",
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -2.951890707015991
+            },
+            {
+              "id": "wiki_2911184_c1_s1",
+              "document": "Reconstruction of Germany",
+              "page_id": "2911184",
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -7.517195224761963
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_38055_c1_s0",
+              "document": "Bank for International Settlements",
+              "page_id": "38055",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c11_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p41_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 41
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p90_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 90
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 0.2,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_524123_s2_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "rrf_score": 0.05263157894736842,
+              "rerank_score": 3.803091526031494
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.04096989966555184,
+              "rerank_score": -0.5483749508857727
+            },
+            {
+              "id": "wiki_33112_c7_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.0459830866807611,
+              "rerank_score": -1.498731017112732
+            },
+            {
+              "id": "wiki_33112_c11_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.044217687074829926,
+              "rerank_score": 0.6835809350013733
+            },
+            {
+              "id": "wiki_524119_s4_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "rrf_score": 0.05789909015715467,
+              "rerank_score": -0.5259199738502502
+            },
+            {
+              "id": "wiki_524119_s3_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "rrf_score": 0.05202702702702703,
+              "rerank_score": 1.216094970703125
+            },
+            {
+              "id": "wiki_524119_s5_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "rrf_score": 0.05714285714285714,
+              "rerank_score": -2.622202157974243
+            },
+            {
+              "id": "wiki_524123_s2_c0_s1",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "rrf_score": 0.054804804804804805,
+              "rerank_score": 2.9604246616363525
+            },
+            {
+              "id": "wiki_524123_s4_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "rrf_score": 0.046612466124661245,
+              "rerank_score": -1.8910655975341797
+            },
+            {
+              "id": "wiki_30030_s35_c0_s1",
+              "document": "Treaty of Versailles",
+              "page_id": "30030",
+              "rrf_score": 0.04173913043478261,
+              "rerank_score": -0.7997471690177917
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_524123_s2_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "section_title": "Problems with the Dawes Plan",
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c7_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c11_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_524119_s4_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "section_title": "Reichstag approval",
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Young Plan and Dawes",
+      "question": "¿Cómo modificó el Plan Young el esquema de reparaciones asociado previamente al Plan Dawes?",
+      "target_page_ids": [
+        "524123",
+        "524119"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_38055_c1_s0",
+              "document": "Bank for International Settlements",
+              "page_id": "38055",
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -2.2951114177703857
+            },
+            {
+              "id": "10068e5b110eeb3b_p115_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -7.0341925621032715
+            },
+            {
+              "id": "wiki_19283335_c18_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -6.957594394683838
+            },
+            {
+              "id": "wiki_33112_c10_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.02564102564102564,
+              "rerank_score": -2.4204490184783936
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.03125,
+              "rerank_score": 1.465766191482544
+            },
+            {
+              "id": "c5581b2e3e24ad53_p99_c1_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -6.528235912322998
+            },
+            {
+              "id": "6455a35d3a26a2a9_p131_c0_s2",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -9.136870384216309
+            },
+            {
+              "id": "wiki_33112_c7_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -4.954775333404541
+            },
+            {
+              "id": "965b5e863c4164f8_p25_c1_s0",
+              "document": "inf2012e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -7.9613823890686035
+            },
+            {
+              "id": "10068e5b110eeb3b_p177_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.02564102564102564,
+              "rerank_score": -6.518365859985352
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_38055_c1_s0",
+              "document": "Bank for International Settlements",
+              "page_id": "38055",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "10068e5b110eeb3b_p115_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 115
+            },
+            {
+              "id": "wiki_19283335_c18_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c10_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_524123_s2_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "rrf_score": 0.053571428571428575,
+              "rerank_score": 2.557035446166992
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.0476460578559274,
+              "rerank_score": 1.465766191482544
+            },
+            {
+              "id": "wiki_524123_s6_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "rrf_score": 0.039230769230769236,
+              "rerank_score": -3.7768805027008057
+            },
+            {
+              "id": "wiki_524123_s4_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "rrf_score": 0.05334281650071124,
+              "rerank_score": 0.9844006299972534
+            },
+            {
+              "id": "wiki_524119_s5_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "rrf_score": 0.043156059285091544,
+              "rerank_score": -1.7053003311157227
+            },
+            {
+              "id": "wiki_38055_c1_s1",
+              "document": "Bank for International Settlements",
+              "page_id": "38055",
+              "rrf_score": 0.03714759535655058,
+              "rerank_score": -4.148836612701416
+            },
+            {
+              "id": "wiki_524119_s3_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "rrf_score": 0.044466403162055336,
+              "rerank_score": 0.6799703240394592
+            },
+            {
+              "id": "wiki_524119_s4_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "rrf_score": 0.039315617036767385,
+              "rerank_score": -2.2742412090301514
+            },
+            {
+              "id": "wiki_33112_c7_s1",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.054411764705882354,
+              "rerank_score": -0.1928807497024536
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_524123_s2_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "section_title": "Problems with the Dawes Plan",
+              "page": null
+            },
+            {
+              "id": "wiki_33112_c8_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_524123_s6_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "section_title": "France",
+              "page": null
+            },
+            {
+              "id": "wiki_524123_s4_c0_s0",
+              "document": "Young Plan",
+              "page_id": "524123",
+              "section_title": "The Plan",
+              "page": null
+            },
+            {
+              "id": "wiki_524119_s5_c0_s0",
+              "document": "Dawes Plan",
+              "page_id": "524119",
+              "section_title": "Results",
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Comecon",
+      "question": "¿Qué función tuvo el COMECON en la coordinación económica del bloque socialista?",
+      "target_page_ids": [
+        "384307",
+        "97477"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_19766_c20_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": 4.242990493774414
+            },
+            {
+              "id": "wiki_67340_c13_s0",
+              "document": "Economic history of Argentina",
+              "page_id": "67340",
+              "rrf_score": 0.03125,
+              "rerank_score": -7.695022106170654
+            },
+            {
+              "id": "wiki_41585753_c7_s1",
+              "document": "Economy of the Soviet Union",
+              "page_id": "41585753",
+              "rrf_score": 0.05115089514066496,
+              "rerank_score": 1.2349348068237305
+            },
+            {
+              "id": "451b2e794849ceef_p232_c0_s1",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03356605800214822,
+              "rerank_score": -9.415947914123535
+            },
+            {
+              "id": "c5581b2e3e24ad53_p174_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -5.163759708404541
+            },
+            {
+              "id": "0a91212a6c8b8901_p150_c0_s0",
+              "document": "inf2007e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -5.889305591583252
+            },
+            {
+              "id": "wiki_4577825_c0_s1",
+              "document": "Economic history of Mexico",
+              "page_id": "4577825",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -7.504364490509033
+            },
+            {
+              "id": "0a91212a6c8b8901_p153_c0_s0",
+              "document": "inf2007e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -6.118337154388428
+            },
+            {
+              "id": "e2a21df8c0e81750_p42_c0_s0",
+              "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -9.566142082214355
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.05505952380952381,
+              "rerank_score": -8.61411190032959
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_19766_c20_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_67340_c13_s0",
+              "document": "Economic history of Argentina",
+              "page_id": "67340",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_41585753_c7_s1",
+              "document": "Economy of the Soviet Union",
+              "page_id": "41585753",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "451b2e794849ceef_p232_c0_s1",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 232
+            },
+            {
+              "id": "c5581b2e3e24ad53_p174_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 174
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_384307_s19_c0_s0",
+              "document": "Comecon",
+              "page_id": "384307",
+              "rrf_score": 0.05733005733005733,
+              "rerank_score": 0.248202383518219
+            },
+            {
+              "id": "wiki_384307_s4_c0_s0",
+              "document": "Comecon",
+              "page_id": "384307",
+              "rrf_score": 0.049516908212560384,
+              "rerank_score": -0.18879041075706482
+            },
+            {
+              "id": "wiki_384307_s26_c0_s0",
+              "document": "Comecon",
+              "page_id": "384307",
+              "rrf_score": 0.04830362277170788,
+              "rerank_score": -0.07982049137353897
+            },
+            {
+              "id": "wiki_97477_s30_c0_s0",
+              "document": "Eastern Bloc",
+              "page_id": "97477",
+              "rrf_score": 0.050505050505050504,
+              "rerank_score": 2.7159125804901123
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_384307_s19_c0_s0",
+              "document": "Comecon",
+              "page_id": "384307",
+              "section_title": "Comecon versus the European Economic Community",
+              "page": null
+            },
+            {
+              "id": "wiki_384307_s4_c0_s0",
+              "document": "Comecon",
+              "page_id": "384307",
+              "section_title": "Leonid Brezhnev era",
+              "page": null
+            },
+            {
+              "id": "wiki_384307_s26_c0_s0",
+              "document": "Comecon",
+              "page_id": "384307",
+              "section_title": "Bibliography",
+              "page": null
+            },
+            {
+              "id": "wiki_97477_s30_c0_s0",
+              "document": "Eastern Bloc",
+              "page_id": "97477",
+              "section_title": "Trade and Comecon",
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Great Leap Forward",
+      "question": "¿Qué efectos económicos tuvo el Gran Salto Adelante en la producción china?",
+      "target_page_ids": [
+        "71262"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_19283335_c23_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.032266070985356166,
+              "rerank_score": -1.542461633682251
+            },
+            {
+              "id": "wiki_19283335_c17_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.04483430799220273,
+              "rerank_score": -2.5480430126190186
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.04246031746031746,
+              "rerank_score": -6.625155925750732
+            },
+            {
+              "id": "wiki_7391958_c21_s0",
+              "document": "Great Divergence",
+              "page_id": "7391958",
+              "rrf_score": 0.03572567783094099,
+              "rerank_score": -1.6573593616485596
+            },
+            {
+              "id": "wiki_28178839_c17_s0",
+              "document": "Reform and opening up",
+              "page_id": "28178839",
+              "rrf_score": 0.028612012987012988,
+              "rerank_score": -3.198500156402588
+            },
+            {
+              "id": "wiki_4407188_c8_s1",
+              "document": "Economic history of China (1949–present)",
+              "page_id": "4407188",
+              "rrf_score": 0.041056910569105695,
+              "rerank_score": 0.19077202677726746
+            },
+            {
+              "id": "wiki_28178839_c9_s1",
+              "document": "Reform and opening up",
+              "page_id": "28178839",
+              "rrf_score": 0.04669647292598113,
+              "rerank_score": -2.1673877239227295
+            },
+            {
+              "id": "wiki_67340_c10_s0",
+              "document": "Economic history of Argentina",
+              "page_id": "67340",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -2.455744743347168
+            },
+            {
+              "id": "wiki_7391958_c1_s1",
+              "document": "Great Divergence",
+              "page_id": "7391958",
+              "rrf_score": 0.03125,
+              "rerank_score": -2.498215913772583
+            },
+            {
+              "id": "wiki_2685269_c20_s0",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.043976179569399906,
+              "rerank_score": -1.6956065893173218
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_19283335_c23_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19283335_c17_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            },
+            {
+              "id": "wiki_7391958_c21_s0",
+              "document": "Great Divergence",
+              "page_id": "7391958",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_28178839_c17_s0",
+              "document": "Reform and opening up",
+              "page_id": "28178839",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_71262_s10_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "rrf_score": 0.0404040404040404,
+              "rerank_score": 1.4350712299346924
+            },
+            {
+              "id": "wiki_19283335_c17_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.0374331550802139,
+              "rerank_score": -2.5480430126190186
+            },
+            {
+              "id": "wiki_71262_s19_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "rrf_score": 0.046753246753246755,
+              "rerank_score": 0.7407968044281006
+            },
+            {
+              "id": "wiki_71262_s23_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "rrf_score": 0.055640243902439025,
+              "rerank_score": 3.584192991256714
+            },
+            {
+              "id": "wiki_2685269_c20_s0",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.037340320995741895,
+              "rerank_score": -1.695605993270874
+            },
+            {
+              "id": "wiki_28178839_c9_s1",
+              "document": "Reform and opening up",
+              "page_id": "28178839",
+              "rrf_score": 0.038798920377867745,
+              "rerank_score": -2.1673877239227295
+            },
+            {
+              "id": "wiki_4407188_c8_s1",
+              "document": "Economic history of China (1949–present)",
+              "page_id": "4407188",
+              "rrf_score": 0.035165484633569735,
+              "rerank_score": 0.19077250361442566
+            },
+            {
+              "id": "10068e5b110eeb3b_p183_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -8.149191856384277
+            },
+            {
+              "id": "wiki_19283335_c16_s1",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.06451612903225806,
+              "rerank_score": -1.2133464813232422
+            },
+            {
+              "id": "wiki_7062377_c17_s1",
+              "document": "Aftermath of World War II",
+              "page_id": "7062377",
+              "rrf_score": 0.03047794966520434,
+              "rerank_score": -1.944967269897461
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_71262_s10_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "section_title": "Industrialization",
+              "page": null
+            },
+            {
+              "id": "wiki_19283335_c17_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_71262_s19_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "section_title": "Causes of the famine and responsibility for it",
+              "page": null
+            },
+            {
+              "id": "wiki_71262_s23_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "section_title": "Industrialization",
+              "page": null
+            },
+            {
+              "id": "wiki_2685269_c20_s0",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Suez Crisis",
+      "question": "¿Qué consecuencias geopolíticas y energéticas tuvo la crisis de Suez?",
+      "target_page_ids": [
+        "58568"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_244180_c26_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -3.4775750637054443
+            },
+            {
+              "id": "wiki_26152387_c37_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -5.955201625823975
+            },
+            {
+              "id": "wiki_244180_c11_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.04984802431610942,
+              "rerank_score": -3.504789113998413
+            },
+            {
+              "id": "wiki_26152387_c45_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "rrf_score": 0.028205128205128206,
+              "rerank_score": -5.63568639755249
+            },
+            {
+              "id": "wiki_33643110_c41_s0",
+              "document": "Economic history of the United Kingdom",
+              "page_id": "33643110",
+              "rrf_score": 0.03125,
+              "rerank_score": -3.430406093597412
+            },
+            {
+              "id": "fd9fb9483acc9b72_p39_c0_s0",
+              "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -5.7663092613220215
+            },
+            {
+              "id": "wiki_244180_c0_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.05857385398981324,
+              "rerank_score": -1.363987922668457
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c1_s1",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -8.946318626403809
+            },
+            {
+              "id": "111f84d815d8b779_p8_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -6.229983806610107
+            },
+            {
+              "id": "wiki_264875_c3_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -5.924026012420654
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_244180_c26_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_26152387_c37_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_244180_c11_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_26152387_c45_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33643110_c41_s0",
+              "document": "Economic history of the United Kingdom",
+              "page_id": "33643110",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 0.3333333333333333,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_261316_s1_c0_s0",
+              "document": "Energy crisis",
+              "page_id": "261316",
+              "rrf_score": 0.03125,
+              "rerank_score": -1.7052202224731445
+            },
+            {
+              "id": "wiki_244180_c0_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.03414351851851852,
+              "rerank_score": -1.363987922668457
+            },
+            {
+              "id": "wiki_58568_s54_c0_s0",
+              "document": "Suez Crisis",
+              "page_id": "58568",
+              "rrf_score": 0.04494949494949495,
+              "rerank_score": 1.225230097770691
+            },
+            {
+              "id": "wiki_58568_s0_c0_s0",
+              "document": "Suez Crisis",
+              "page_id": "58568",
+              "rrf_score": 0.04313543599257885,
+              "rerank_score": -1.2153033018112183
+            },
+            {
+              "id": "111f84d815d8b779_p8_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -6.229982376098633
+            },
+            {
+              "id": "wiki_261316_s13_c0_s0",
+              "document": "Energy crisis",
+              "page_id": "261316",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -6.80982780456543
+            },
+            {
+              "id": "wiki_58568_s3_c0_s0",
+              "document": "Suez Crisis",
+              "page_id": "58568",
+              "rrf_score": 0.05322128851540616,
+              "rerank_score": -0.6482906937599182
+            },
+            {
+              "id": "wiki_244180_c2_s1",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -2.0317189693450928
+            },
+            {
+              "id": "wiki_264875_c3_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.03125,
+              "rerank_score": -5.924026012420654
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_261316_s1_c0_s0",
+              "document": "Energy crisis",
+              "page_id": "261316",
+              "section_title": "Causes",
+              "page": null
+            },
+            {
+              "id": "wiki_244180_c0_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_58568_s54_c0_s0",
+              "document": "Suez Crisis",
+              "page_id": "58568",
+              "section_title": "Britain",
+              "page": null
+            },
+            {
+              "id": "wiki_58568_s0_c0_s0",
+              "document": "Suez Crisis",
+              "page_id": "58568",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "111f84d815d8b779_p8_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Iranian Revolution",
+      "question": "¿Cómo afectó la Revolución iraní al petróleo y a la economía internacional?",
+      "target_page_ids": [
+        "347268"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_244180_c10_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.03714470284237726,
+              "rerank_score": 0.7886319756507874
+            },
+            {
+              "id": "wiki_67340_c13_s0",
+              "document": "Economic history of Argentina",
+              "page_id": "67340",
+              "rrf_score": 0.033011272141706925,
+              "rerank_score": -2.4454219341278076
+            },
+            {
+              "id": "wiki_244180_c30_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -0.1314399689435959
+            },
+            {
+              "id": "wiki_1817091_c2_s0",
+              "document": "Petrodollar recycling",
+              "page_id": "1817091",
+              "rrf_score": 0.03173076923076923,
+              "rerank_score": -4.479513168334961
+            },
+            {
+              "id": "451b2e794849ceef_p234_c0_s1",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -8.352396011352539
+            },
+            {
+              "id": "wiki_244180_c0_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -0.8268516063690186
+            },
+            {
+              "id": "wiki_4577825_c20_s1",
+              "document": "Economic history of Mexico",
+              "page_id": "4577825",
+              "rrf_score": 0.0297696653628857,
+              "rerank_score": -6.957094669342041
+            },
+            {
+              "id": "c5581b2e3e24ad53_p42_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -6.081328392028809
+            },
+            {
+              "id": "111f84d815d8b779_p30_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -4.440643787384033
+            },
+            {
+              "id": "wiki_264875_c0_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -0.6100454926490784
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_244180_c10_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_67340_c13_s0",
+              "document": "Economic history of Argentina",
+              "page_id": "67340",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_244180_c30_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_1817091_c2_s0",
+              "document": "Petrodollar recycling",
+              "page_id": "1817091",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "451b2e794849ceef_p234_c0_s1",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 234
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_347268_s61_c0_s0",
+              "document": "Iranian Revolution",
+              "page_id": "347268",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -0.13302545249462128
+            },
+            {
+              "id": "wiki_244180_c30_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -0.13144268095493317
+            },
+            {
+              "id": "c5581b2e3e24ad53_p248_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -9.696721076965332
+            },
+            {
+              "id": "wiki_347268_s0_c0_s1",
+              "document": "Iranian Revolution",
+              "page_id": "347268",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -2.9927425384521484
+            },
+            {
+              "id": "wiki_347268_s67_c0_s0",
+              "document": "Iranian Revolution",
+              "page_id": "347268",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": 5.858619213104248
+            },
+            {
+              "id": "wiki_244180_c0_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -0.8268511891365051
+            },
+            {
+              "id": "wiki_1817091_c1_s1",
+              "document": "Petrodollar recycling",
+              "page_id": "1817091",
+              "rrf_score": 0.030952380952380953,
+              "rerank_score": -3.2101662158966064
+            },
+            {
+              "id": "451b2e794849ceef_p234_c0_s1",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -8.352396011352539
+            },
+            {
+              "id": "c5581b2e3e24ad53_p42_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -6.081328868865967
+            },
+            {
+              "id": "wiki_244180_c24_s1",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.034382284382284384,
+              "rerank_score": -1.2470771074295044
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_347268_s61_c0_s0",
+              "document": "Iranian Revolution",
+              "page_id": "347268",
+              "section_title": "Foreign relations",
+              "page": null
+            },
+            {
+              "id": "wiki_244180_c30_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p248_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 248
+            },
+            {
+              "id": "wiki_347268_s0_c0_s1",
+              "document": "Iranian Revolution",
+              "page_id": "347268",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_347268_s67_c0_s0",
+              "document": "Iranian Revolution",
+              "page_id": "347268",
+              "section_title": "Economic impact",
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "OPEC",
+      "question": "¿Qué papel desempeñó la OPEP en el mercado mundial del petróleo?",
+      "target_page_ids": [
+        "166346"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "06e646f0bb8a0dd9_p83_c0_s0",
+              "document": "1597339934.072.pdf",
+              "page_id": null,
+              "rrf_score": 0.03721075672295185,
+              "rerank_score": -2.2340147495269775
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p1_c0_s0",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.031339712918660285,
+              "rerank_score": -0.9730783700942993
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -8.511602401733398
+            },
+            {
+              "id": "2c6e38e44d890894_p38_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.039938556067588324,
+              "rerank_score": -5.831122875213623
+            },
+            {
+              "id": "2c6e38e44d890894_p86_c2_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -7.819079875946045
+            },
+            {
+              "id": "fd9fb9483acc9b72_p11_c0_s1",
+              "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -3.7508459091186523
+            },
+            {
+              "id": "bbedb6c434c4333f_p176_c0_s0",
+              "document": "WESP2021_FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -5.228743553161621
+            },
+            {
+              "id": "c5581b2e3e24ad53_p42_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -6.2752861976623535
+            },
+            {
+              "id": "wiki_244180_c1_s1",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -1.234750509262085
+            },
+            {
+              "id": "wiki_264875_c3_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.04957160342717258,
+              "rerank_score": -6.8403096199035645
+            }
+          ],
+          "context5": [
+            {
+              "id": "06e646f0bb8a0dd9_p83_c0_s0",
+              "document": "1597339934.072.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 83
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p1_c0_s0",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 1
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 138
+            },
+            {
+              "id": "2c6e38e44d890894_p38_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 38
+            },
+            {
+              "id": "2c6e38e44d890894_p86_c2_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 86
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_166346_s0_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "rrf_score": 0.05664830841856806,
+              "rerank_score": 4.830231666564941
+            },
+            {
+              "id": "wiki_166346_s16_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "rrf_score": 0.043859649122807015,
+              "rerank_score": -0.29116111993789673
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -8.511602401733398
+            },
+            {
+              "id": "wiki_1197343_s9_c0_s0",
+              "document": "2000s energy crisis",
+              "page_id": "1197343",
+              "rrf_score": 0.0367063492063492,
+              "rerank_score": -1.8074291944503784
+            },
+            {
+              "id": "2c6e38e44d890894_p86_c2_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -7.819080829620361
+            },
+            {
+              "id": "c5581b2e3e24ad53_p42_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -6.275284767150879
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p1_c0_s1",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.04265202702702703,
+              "rerank_score": 2.2789924144744873
+            },
+            {
+              "id": "wiki_264875_c3_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.04014452027298274,
+              "rerank_score": -6.8403096199035645
+            },
+            {
+              "id": "1b0ba5691223e079_p53_c0_s1",
+              "document": "1597340148.7946.pdf",
+              "page_id": null,
+              "rrf_score": 0.04479638009049774,
+              "rerank_score": -2.6799466609954834
+            },
+            {
+              "id": "wiki_166346_s29_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "rrf_score": 0.05202702702702703,
+              "rerank_score": 3.4475269317626953
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_166346_s0_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_166346_s16_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "section_title": "2014–2017: Oil glut",
+              "page": null
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 138
+            },
+            {
+              "id": "wiki_1197343_s9_c0_s0",
+              "document": "2000s energy crisis",
+              "page_id": "1197343",
+              "section_title": "End of the crisis",
+              "page": null
+            },
+            {
+              "id": "2c6e38e44d890894_p86_c2_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 86
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "1980s oil glut",
+      "question": "¿Qué factores explican el exceso de oferta y la caída de los precios del petróleo en los años ochenta?",
+      "target_page_ids": [
+        "15034446"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "2c6e38e44d890894_p38_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.0506883604505632,
+              "rerank_score": -2.37068247795105
+            },
+            {
+              "id": "c5d9f858c6f72c45_p83_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.042147293700088725,
+              "rerank_score": -2.2944281101226807
+            },
+            {
+              "id": "c5581b2e3e24ad53_p173_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -5.179816722869873
+            },
+            {
+              "id": "wiki_264875_c3_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -1.3261523246765137
+            },
+            {
+              "id": "c5581b2e3e24ad53_p42_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.0428030303030303,
+              "rerank_score": -4.482247829437256
+            },
+            {
+              "id": "wiki_264875_c0_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.04199134199134199,
+              "rerank_score": -2.847968816757202
+            },
+            {
+              "id": "6455a35d3a26a2a9_p66_c0_s0",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -6.186794757843018
+            },
+            {
+              "id": "2c6e38e44d890894_p60_c1_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -2.323988676071167
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p209_c0_s0",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.03259485612426789,
+              "rerank_score": -8.731321334838867
+            },
+            {
+              "id": "c5d9f858c6f72c45_p83_c1_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029083245521601686,
+              "rerank_score": -5.151940822601318
+            }
+          ],
+          "context5": [
+            {
+              "id": "2c6e38e44d890894_p38_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 38
+            },
+            {
+              "id": "c5d9f858c6f72c45_p83_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 83
+            },
+            {
+              "id": "c5581b2e3e24ad53_p173_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 173
+            },
+            {
+              "id": "wiki_264875_c3_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p42_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 42
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_166346_s12_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "rrf_score": 0.04508611955420466,
+              "rerank_score": -0.17360815405845642
+            },
+            {
+              "id": "wiki_166346_s16_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "rrf_score": 0.03689064558629776,
+              "rerank_score": -2.1890833377838135
+            },
+            {
+              "id": "c5d9f858c6f72c45_p83_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.035130970724191066,
+              "rerank_score": -2.2944281101226807
+            },
+            {
+              "id": "2c6e38e44d890894_p38_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.04520884520884521,
+              "rerank_score": -2.37068247795105
+            },
+            {
+              "id": "c5581b2e3e24ad53_p173_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -5.1798176765441895
+            },
+            {
+              "id": "wiki_264875_c3_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -1.3261523246765137
+            },
+            {
+              "id": "wiki_1197343_s6_c0_s1",
+              "document": "2000s energy crisis",
+              "page_id": "1197343",
+              "rrf_score": 0.03203203203203203,
+              "rerank_score": 0.6433079838752747
+            },
+            {
+              "id": "c5581b2e3e24ad53_p42_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -4.482247829437256
+            },
+            {
+              "id": "6455a35d3a26a2a9_p66_c0_s0",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -6.186794757843018
+            },
+            {
+              "id": "wiki_264875_c0_s1",
+              "document": "1979 oil crisis",
+              "page_id": "264875",
+              "rrf_score": 0.03538461538461539,
+              "rerank_score": -2.847968816757202
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_166346_s12_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "section_title": "1979–1980: Oil crisis and 1980s oil glut",
+              "page": null
+            },
+            {
+              "id": "wiki_166346_s16_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "section_title": "2014–2017: Oil glut",
+              "page": null
+            },
+            {
+              "id": "c5d9f858c6f72c45_p83_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 83
+            },
+            {
+              "id": "2c6e38e44d890894_p38_c0_s0",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 38
+            },
+            {
+              "id": "c5581b2e3e24ad53_p173_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 173
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Energy crisis",
+      "question": "¿Cómo se relacionan las crisis energéticas con la seguridad del suministro y la política energética?",
+      "target_page_ids": [
+        "261316",
+        "1417710"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_26152387_c37_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "rrf_score": 0.03125,
+              "rerank_score": -7.872701168060303
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03357380688124306,
+              "rerank_score": -9.501422882080078
+            },
+            {
+              "id": "6455a35d3a26a2a9_p131_c0_s1",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.037698412698412696,
+              "rerank_score": -9.375260353088379
+            },
+            {
+              "id": "111f84d815d8b779_p8_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -7.819442272186279
+            },
+            {
+              "id": "111f84d815d8b779_p102_c1_s1",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -4.550293445587158
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p209_c0_s0",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -9.007041931152344
+            },
+            {
+              "id": "6455a35d3a26a2a9_p214_c0_s0",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -7.479546070098877
+            },
+            {
+              "id": "6455a35d3a26a2a9_p212_c0_s1",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -3.727142572402954
+            },
+            {
+              "id": "111f84d815d8b779_p34_c0_s1",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -4.421605587005615
+            },
+            {
+              "id": "6d8f780491fd2a9b_p107_c0_s1",
+              "document": "IMF_Argentina_Second_Review_2022.pdf",
+              "page_id": null,
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -3.1314094066619873
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_26152387_c37_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            },
+            {
+              "id": "6455a35d3a26a2a9_p131_c0_s1",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 131
+            },
+            {
+              "id": "111f84d815d8b779_p8_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 8
+            },
+            {
+              "id": "111f84d815d8b779_p102_c1_s1",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 102
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 0.25,
+          "target_coverage_final5": 0.5,
+          "top10": [
+            {
+              "id": "wiki_26152387_c37_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "rrf_score": 0.03125,
+              "rerank_score": -7.872702121734619
+            },
+            {
+              "id": "19cabf4f791944a7_p3_c0_s0",
+              "document": "Latin American Debt Crisis of the 1980s _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -8.14702320098877
+            },
+            {
+              "id": "111f84d815d8b779_p8_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -7.819442272186279
+            },
+            {
+              "id": "wiki_261316_s13_c0_s0",
+              "document": "Energy crisis",
+              "page_id": "261316",
+              "rrf_score": 0.03125,
+              "rerank_score": -6.327897548675537
+            },
+            {
+              "id": "6455a35d3a26a2a9_p212_c0_s1",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -3.727142572402954
+            },
+            {
+              "id": "wiki_1417710_s1_c0_s0",
+              "document": "Energy policy",
+              "page_id": "1417710",
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": 1.2515332698822021
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p209_c0_s0",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -9.007041931152344
+            },
+            {
+              "id": "6455a35d3a26a2a9_p213_c0_s0",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -6.914330005645752
+            },
+            {
+              "id": "wiki_261316_s10_c0_s0",
+              "document": "Energy crisis",
+              "page_id": "261316",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -0.035404905676841736
+            },
+            {
+              "id": "111f84d815d8b779_p34_c0_s1",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -4.421607494354248
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_26152387_c37_s0",
+              "document": "Eurozone crisis",
+              "page_id": "26152387",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "19cabf4f791944a7_p3_c0_s0",
+              "document": "Latin American Debt Crisis of the 1980s _ Federal Reserve History.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 3
+            },
+            {
+              "id": "111f84d815d8b779_p8_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 8
+            },
+            {
+              "id": "wiki_261316_s13_c0_s0",
+              "document": "Energy crisis",
+              "page_id": "261316",
+              "section_title": "Further reading",
+              "page": null
+            },
+            {
+              "id": "6455a35d3a26a2a9_p212_c0_s1",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 212
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Fordism",
+      "question": "¿Cómo transformó el fordismo la producción industrial y el trabajo?",
+      "target_page_ids": [
+        "387109"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_4577825_c16_s0",
+              "document": "Economic history of Mexico",
+              "page_id": "4577825",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -1.8540652990341187
+            },
+            {
+              "id": "wiki_33643110_c7_s0",
+              "document": "Economic history of the United Kingdom",
+              "page_id": "33643110",
+              "rrf_score": 0.03443449048152296,
+              "rerank_score": -1.4003548622131348
+            },
+            {
+              "id": "wiki_2777609_c5_s0",
+              "document": "History of capitalism",
+              "page_id": "2777609",
+              "rrf_score": 0.04059829059829059,
+              "rerank_score": 1.2162048816680908
+            },
+            {
+              "id": "wiki_19283335_c16_s1",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.03125,
+              "rerank_score": -1.8422081470489502
+            },
+            {
+              "id": "wiki_14914_c29_s0",
+              "document": "Industrial Revolution",
+              "page_id": "14914",
+              "rrf_score": 0.02989960715844609,
+              "rerank_score": -3.250916004180908
+            },
+            {
+              "id": "10068e5b110eeb3b_p291_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -3.904008626937866
+            },
+            {
+              "id": "wiki_14914_c1_s0",
+              "document": "Industrial Revolution",
+              "page_id": "14914",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -4.536326885223389
+            },
+            {
+              "id": "wiki_359626_c14_s1",
+              "document": "Second Industrial Revolution",
+              "page_id": "359626",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -2.6287057399749756
+            },
+            {
+              "id": "wiki_14914_c37_s0",
+              "document": "Industrial Revolution",
+              "page_id": "14914",
+              "rrf_score": 0.03125,
+              "rerank_score": -3.1305770874023438
+            },
+            {
+              "id": "wiki_67340_c2_s1",
+              "document": "Economic history of Argentina",
+              "page_id": "67340",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -2.160473108291626
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_4577825_c16_s0",
+              "document": "Economic history of Mexico",
+              "page_id": "4577825",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_33643110_c7_s0",
+              "document": "Economic history of the United Kingdom",
+              "page_id": "33643110",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_2777609_c5_s0",
+              "document": "History of capitalism",
+              "page_id": "2777609",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19283335_c16_s1",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_14914_c29_s0",
+              "document": "Industrial Revolution",
+              "page_id": "14914",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 0.5,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_71262_s10_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "rrf_score": 0.04133939644481191,
+              "rerank_score": -1.1636171340942383
+            },
+            {
+              "id": "wiki_387109_s1_c0_s0",
+              "document": "Fordism",
+              "page_id": "387109",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": 1.7083969116210938
+            },
+            {
+              "id": "wiki_2777609_c5_s0",
+              "document": "History of capitalism",
+              "page_id": "2777609",
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": 1.2162048816680908
+            },
+            {
+              "id": "wiki_440125_s0_c0_s0",
+              "document": "Post-Fordism",
+              "page_id": "440125",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -0.44660523533821106
+            },
+            {
+              "id": "wiki_387109_s8_c0_s1",
+              "document": "Fordism",
+              "page_id": "387109",
+              "rrf_score": 0.03125,
+              "rerank_score": -0.32757124304771423
+            },
+            {
+              "id": "wiki_19283335_c16_s1",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.03125,
+              "rerank_score": -1.842207431793213
+            },
+            {
+              "id": "wiki_3433405_c1_s0",
+              "document": "Japanese economic miracle",
+              "page_id": "3433405",
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -3.213606834411621
+            },
+            {
+              "id": "wiki_440125_s8_c0_s0",
+              "document": "Post-Fordism",
+              "page_id": "440125",
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": 2.29101824760437
+            },
+            {
+              "id": "wiki_14914_c30_s1",
+              "document": "Industrial Revolution",
+              "page_id": "14914",
+              "rrf_score": 0.039171374764595104,
+              "rerank_score": -1.210713267326355
+            },
+            {
+              "id": "wiki_387109_s8_c0_s0",
+              "document": "Fordism",
+              "page_id": "387109",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -4.575387477874756
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_71262_s10_c0_s0",
+              "document": "Great Leap Forward",
+              "page_id": "71262",
+              "section_title": "Industrialization",
+              "page": null
+            },
+            {
+              "id": "wiki_387109_s1_c0_s0",
+              "document": "Fordism",
+              "page_id": "387109",
+              "section_title": "Overview",
+              "page": null
+            },
+            {
+              "id": "wiki_2777609_c5_s0",
+              "document": "History of capitalism",
+              "page_id": "2777609",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_440125_s0_c0_s0",
+              "document": "Post-Fordism",
+              "page_id": "440125",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_387109_s8_c0_s1",
+              "document": "Fordism",
+              "page_id": "387109",
+              "section_title": "Bibliography",
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Financialization",
+      "question": "¿Qué significa la financiarización de la economía y qué transformaciones describe?",
+      "target_page_ids": [
+        "14232594"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "10068e5b110eeb3b_p160_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -7.4544878005981445
+            },
+            {
+              "id": "451b2e794849ceef_p79_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -4.168497562408447
+            },
+            {
+              "id": "c5581b2e3e24ad53_p174_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -7.523583889007568
+            },
+            {
+              "id": "c5d9f858c6f72c45_p6_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -4.838860988616943
+            },
+            {
+              "id": "10068e5b110eeb3b_p114_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -5.3917555809021
+            },
+            {
+              "id": "c5581b2e3e24ad53_p248_c0_s2",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -9.171990394592285
+            },
+            {
+              "id": "111f84d815d8b779_p239_c0_s1",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -4.942768573760986
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s2",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -9.120109558105469
+            },
+            {
+              "id": "c5d9f858c6f72c45_p14_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -8.156760215759277
+            },
+            {
+              "id": "10068e5b110eeb3b_p160_c0_s1",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -4.189436912536621
+            }
+          ],
+          "context5": [
+            {
+              "id": "10068e5b110eeb3b_p160_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 160
+            },
+            {
+              "id": "451b2e794849ceef_p79_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 79
+            },
+            {
+              "id": "c5581b2e3e24ad53_p174_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 174
+            },
+            {
+              "id": "c5d9f858c6f72c45_p6_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 6
+            },
+            {
+              "id": "10068e5b110eeb3b_p114_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 114
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "10068e5b110eeb3b_p160_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -7.4544878005981445
+            },
+            {
+              "id": "451b2e794849ceef_p79_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -4.168497562408447
+            },
+            {
+              "id": "c5581b2e3e24ad53_p174_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -7.523583889007568
+            },
+            {
+              "id": "c5d9f858c6f72c45_p6_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -4.838860988616943
+            },
+            {
+              "id": "10068e5b110eeb3b_p114_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -5.391754150390625
+            },
+            {
+              "id": "c5581b2e3e24ad53_p248_c0_s2",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -9.171989440917969
+            },
+            {
+              "id": "111f84d815d8b779_p239_c0_s1",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -4.9427690505981445
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s2",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -9.120109558105469
+            },
+            {
+              "id": "c5d9f858c6f72c45_p14_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -8.156760215759277
+            },
+            {
+              "id": "10068e5b110eeb3b_p160_c0_s1",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -4.189439296722412
+            }
+          ],
+          "context5": [
+            {
+              "id": "10068e5b110eeb3b_p160_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 160
+            },
+            {
+              "id": "451b2e794849ceef_p79_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 79
+            },
+            {
+              "id": "c5581b2e3e24ad53_p174_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 174
+            },
+            {
+              "id": "c5d9f858c6f72c45_p6_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 6
+            },
+            {
+              "id": "10068e5b110eeb3b_p114_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 114
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Singapore economy",
+      "question": "¿Qué políticas y cambios estructurales impulsaron la transformación económica de Singapur?",
+      "target_page_ids": [
+        "57011"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "0a91212a6c8b8901_p89_c0_s0",
+              "document": "inf2007e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -2.394080877304077
+            },
+            {
+              "id": "c5d9f858c6f72c45_p79_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -3.9222235679626465
+            },
+            {
+              "id": "10068e5b110eeb3b_p172_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -7.6822614669799805
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03555967841682127,
+              "rerank_score": -9.009638786315918
+            },
+            {
+              "id": "wiki_1374927_c5_s1",
+              "document": "Structural adjustment",
+              "page_id": "1374927",
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -3.2606892585754395
+            },
+            {
+              "id": "wiki_262233_c11_s1",
+              "document": "1997 Asian financial crisis",
+              "page_id": "262233",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -2.4109740257263184
+            },
+            {
+              "id": "111f84d815d8b779_p89_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -9.030243873596191
+            },
+            {
+              "id": "451b2e794849ceef_p107_c0_s1",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -5.369513988494873
+            },
+            {
+              "id": "10068e5b110eeb3b_p29_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": -4.980250358581543
+            },
+            {
+              "id": "451b2e794849ceef_p108_c0_s1",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -5.5458502769470215
+            }
+          ],
+          "context5": [
+            {
+              "id": "0a91212a6c8b8901_p89_c0_s0",
+              "document": "inf2007e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 89
+            },
+            {
+              "id": "c5d9f858c6f72c45_p79_c0_s0",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 79
+            },
+            {
+              "id": "10068e5b110eeb3b_p172_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 172
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            },
+            {
+              "id": "wiki_1374927_c5_s1",
+              "document": "Structural adjustment",
+              "page_id": "1374927",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_57011_s7_c0_s0",
+              "document": "Economy of Singapore",
+              "page_id": "57011",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": 7.727280139923096
+            },
+            {
+              "id": "wiki_57011_s9_c0_s0",
+              "document": "Economy of Singapore",
+              "page_id": "57011",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": 4.723124980926514
+            },
+            {
+              "id": "wiki_57011_s31_c0_s0",
+              "document": "Economy of Singapore",
+              "page_id": "57011",
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": 0.5249744057655334
+            },
+            {
+              "id": "10068e5b110eeb3b_p172_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -7.682262897491455
+            },
+            {
+              "id": "111f84d815d8b779_p89_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -9.030243873596191
+            },
+            {
+              "id": "6455a35d3a26a2a9_p131_c0_s2",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -8.113901138305664
+            },
+            {
+              "id": "e2a21df8c0e81750_p43_c0_s0",
+              "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -8.42733097076416
+            },
+            {
+              "id": "e2a21df8c0e81750_p6_c0_s0",
+              "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -9.166121482849121
+            },
+            {
+              "id": "6455a35d3a26a2a9_p129_c0_s3",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -8.423665046691895
+            },
+            {
+              "id": "10068e5b110eeb3b_p71_c0_s1",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -9.22794246673584
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_57011_s7_c0_s0",
+              "document": "Economy of Singapore",
+              "page_id": "57011",
+              "section_title": "Industrialisation boom and change",
+              "page": null
+            },
+            {
+              "id": "wiki_57011_s9_c0_s0",
+              "document": "Economy of Singapore",
+              "page_id": "57011",
+              "section_title": "Growth in the service sector",
+              "page": null
+            },
+            {
+              "id": "wiki_57011_s31_c0_s0",
+              "document": "Economy of Singapore",
+              "page_id": "57011",
+              "section_title": "Labour workforce",
+              "page": null
+            },
+            {
+              "id": "10068e5b110eeb3b_p172_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 172
+            },
+            {
+              "id": "111f84d815d8b779_p89_c0_s0",
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 89
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "South Africa",
+      "question": "¿Cómo influyó el apartheid en la estructura económica de Sudáfrica?",
+      "target_page_ids": [
+        "11186404"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_1374927_c7_s0",
+              "document": "Structural adjustment",
+              "page_id": "1374927",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -1.5108153820037842
+            },
+            {
+              "id": "113b21505318a5f1_p68_c0_s1",
+              "document": "RORE_documentation.pdf",
+              "page_id": null,
+              "rrf_score": 0.03642590286425903,
+              "rerank_score": -8.687960624694824
+            },
+            {
+              "id": "wiki_36752_c13_s0",
+              "document": "World Bank Group",
+              "page_id": "36752",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -3.04557466506958
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.050505050505050504,
+              "rerank_score": -8.305377960205078
+            },
+            {
+              "id": "wiki_15251_c13_s0",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "rrf_score": 0.03265822784810127,
+              "rerank_score": -7.9949212074279785
+            },
+            {
+              "id": "wiki_1374927_c5_s1",
+              "document": "Structural adjustment",
+              "page_id": "1374927",
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -1.7168928384780884
+            },
+            {
+              "id": "wiki_244180_c21_s1",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.05399719495091164,
+              "rerank_score": 1.2004971504211426
+            },
+            {
+              "id": "6455a35d3a26a2a9_p132_c0_s0",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -8.716055870056152
+            },
+            {
+              "id": "wiki_140763_c4_s1",
+              "document": "Import substitution industrialization",
+              "page_id": "140763",
+              "rrf_score": 0.03125,
+              "rerank_score": -2.73866868019104
+            },
+            {
+              "id": "wiki_1374927_c8_s1",
+              "document": "Structural adjustment",
+              "page_id": "1374927",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -5.790212631225586
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_1374927_c7_s0",
+              "document": "Structural adjustment",
+              "page_id": "1374927",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "113b21505318a5f1_p68_c0_s1",
+              "document": "RORE_documentation.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 68
+            },
+            {
+              "id": "wiki_36752_c13_s0",
+              "document": "World Bank Group",
+              "page_id": "36752",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            },
+            {
+              "id": "wiki_15251_c13_s0",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_11186404_s7_c0_s0",
+              "document": "Economic history of South Africa",
+              "page_id": "11186404",
+              "rrf_score": 0.054411764705882354,
+              "rerank_score": 7.522446632385254
+            },
+            {
+              "id": "113b21505318a5f1_p68_c0_s1",
+              "document": "RORE_documentation.pdf",
+              "page_id": null,
+              "rrf_score": 0.029741379310344828,
+              "rerank_score": -8.687958717346191
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.040507364975450086,
+              "rerank_score": -8.305377960205078
+            },
+            {
+              "id": "wiki_244180_c21_s1",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.0458128078817734,
+              "rerank_score": 1.2004971504211426
+            },
+            {
+              "id": "wiki_11186404_s10_c0_s0",
+              "document": "Economic history of South Africa",
+              "page_id": "11186404",
+              "rrf_score": 0.051125989044430914,
+              "rerank_score": 4.62619686126709
+            },
+            {
+              "id": "wiki_11186404_s2_c0_s0",
+              "document": "Economic history of South Africa",
+              "page_id": "11186404",
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": 0.7251724600791931
+            },
+            {
+              "id": "wiki_347268_s59_c1_s0",
+              "document": "Iranian Revolution",
+              "page_id": "347268",
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -1.1882247924804688
+            },
+            {
+              "id": "e2a21df8c0e81750_p42_c0_s0",
+              "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+              "page_id": null,
+              "rrf_score": 0.03696741854636591,
+              "rerank_score": -8.946436882019043
+            },
+            {
+              "id": "e2a21df8c0e81750_p41_c1_s0",
+              "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -9.214319229125977
+            },
+            {
+              "id": "2c6e38e44d890894_p137_c0_s2",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03187452567670124,
+              "rerank_score": -8.436455726623535
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_11186404_s7_c0_s0",
+              "document": "Economic history of South Africa",
+              "page_id": "11186404",
+              "section_title": "Apartheid",
+              "page": null
+            },
+            {
+              "id": "113b21505318a5f1_p68_c0_s1",
+              "document": "RORE_documentation.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 68
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            },
+            {
+              "id": "wiki_244180_c21_s1",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_11186404_s10_c0_s0",
+              "document": "Economic history of South Africa",
+              "page_id": "11186404",
+              "section_title": "Sanctions",
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "European Stability Mechanism",
+      "question": "¿Qué función cumple el Mecanismo Europeo de Estabilidad durante las crisis de deuda?",
+      "target_page_ids": [
+        "31277859"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "965b5e863c4164f8_p43_c0_s0",
+              "document": "inf2012e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": 0.3967481851577759
+            },
+            {
+              "id": "wiki_2597892_c0_s0",
+              "document": "Latin American debt crisis",
+              "page_id": "2597892",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -6.738592624664307
+            },
+            {
+              "id": "2f8026d7ba7a451f_p26_c0_s0",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "rrf_score": 0.042727272727272725,
+              "rerank_score": -4.129637718200684
+            },
+            {
+              "id": "06e646f0bb8a0dd9_p17_c0_s1",
+              "document": "1597339934.072.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": 2.3606321811676025
+            },
+            {
+              "id": "c5581b2e3e24ad53_p246_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -8.624865531921387
+            },
+            {
+              "id": "2f8026d7ba7a451f_p56_c0_s0",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -3.6729023456573486
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p208_c0_s0",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -8.949164390563965
+            },
+            {
+              "id": "c5d9f858c6f72c45_p23_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -1.2904322147369385
+            },
+            {
+              "id": "2f8026d7ba7a451f_p12_c0_s1",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": -0.7398501634597778
+            },
+            {
+              "id": "873627f924a44b7a_p18_c0_s1",
+              "document": "The Monetary Policy of the ECB (2011).pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": 0.5546372532844543
+            }
+          ],
+          "context5": [
+            {
+              "id": "965b5e863c4164f8_p43_c0_s0",
+              "document": "inf2012e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 43
+            },
+            {
+              "id": "wiki_2597892_c0_s0",
+              "document": "Latin American debt crisis",
+              "page_id": "2597892",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "2f8026d7ba7a451f_p26_c0_s0",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 26
+            },
+            {
+              "id": "06e646f0bb8a0dd9_p17_c0_s1",
+              "document": "1597339934.072.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 17
+            },
+            {
+              "id": "c5581b2e3e24ad53_p246_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 246
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "965b5e863c4164f8_p43_c0_s0",
+              "document": "inf2012e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": 0.3967481851577759
+            },
+            {
+              "id": "wiki_2597892_c0_s0",
+              "document": "Latin American debt crisis",
+              "page_id": "2597892",
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -6.738592624664307
+            },
+            {
+              "id": "2f8026d7ba7a451f_p26_c0_s0",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "rrf_score": 0.04195804195804196,
+              "rerank_score": -4.129637718200684
+            },
+            {
+              "id": "06e646f0bb8a0dd9_p17_c0_s1",
+              "document": "1597339934.072.pdf",
+              "page_id": null,
+              "rrf_score": 0.03125,
+              "rerank_score": 2.360633134841919
+            },
+            {
+              "id": "c5581b2e3e24ad53_p246_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -8.624866485595703
+            },
+            {
+              "id": "2f8026d7ba7a451f_p56_c0_s0",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -3.672903299331665
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p208_c0_s0",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -8.949164390563965
+            },
+            {
+              "id": "c5d9f858c6f72c45_p23_c0_s1",
+              "document": "inf2014e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -1.2904338836669922
+            },
+            {
+              "id": "2f8026d7ba7a451f_p6_c0_s0",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -0.8188073039054871
+            },
+            {
+              "id": "873627f924a44b7a_p18_c0_s1",
+              "document": "The Monetary Policy of the ECB (2011).pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": 0.5546390414237976
+            }
+          ],
+          "context5": [
+            {
+              "id": "965b5e863c4164f8_p43_c0_s0",
+              "document": "inf2012e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 43
+            },
+            {
+              "id": "wiki_2597892_c0_s0",
+              "document": "Latin American debt crisis",
+              "page_id": "2597892",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "2f8026d7ba7a451f_p26_c0_s0",
+              "document": "The ECB After the Crisis.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 26
+            },
+            {
+              "id": "06e646f0bb8a0dd9_p17_c0_s1",
+              "document": "1597339934.072.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 17
+            },
+            {
+              "id": "c5581b2e3e24ad53_p246_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 246
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "World War II home front",
+      "question": "¿Cómo reorganizó Estados Unidos su producción y su economía durante la Segunda Guerra Mundial?",
+      "target_page_ids": [
+        "2194173"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_1610496_c53_s0",
+              "document": "Economic history of the United States",
+              "page_id": "1610496",
+              "rrf_score": 0.03790375741595254,
+              "rerank_score": 3.1277358531951904
+            },
+            {
+              "id": "wiki_562666_c1_s0",
+              "document": "War economy",
+              "page_id": "562666",
+              "rrf_score": 0.04945054945054945,
+              "rerank_score": 4.678768157958984
+            },
+            {
+              "id": "wiki_24854552_c6_s0",
+              "document": "Post–World War II economic expansion",
+              "page_id": "24854552",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": 2.945007085800171
+            },
+            {
+              "id": "wiki_7881361_c20_s0",
+              "document": "History of economic thought",
+              "page_id": "7881361",
+              "rrf_score": 0.03812636165577342,
+              "rerank_score": 0.3193851709365845
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -7.741445064544678
+            },
+            {
+              "id": "wiki_562666_c0_s0",
+              "document": "War economy",
+              "page_id": "562666",
+              "rrf_score": 0.050505050505050504,
+              "rerank_score": 1.2012468576431274
+            },
+            {
+              "id": "wiki_1610496_c0_s0",
+              "document": "Economic history of the United States",
+              "page_id": "1610496",
+              "rrf_score": 0.05115089514066496,
+              "rerank_score": 2.698751211166382
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p39_c0_s0",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.05725806451612903,
+              "rerank_score": 2.0803382396698
+            },
+            {
+              "id": "wiki_33112_c22_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.04520884520884521,
+              "rerank_score": -3.8957836627960205
+            },
+            {
+              "id": "wiki_24854552_c6_s1",
+              "document": "Post–World War II economic expansion",
+              "page_id": "24854552",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -0.43663516640663147
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_1610496_c53_s0",
+              "document": "Economic history of the United States",
+              "page_id": "1610496",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_562666_c1_s0",
+              "document": "War economy",
+              "page_id": "562666",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_24854552_c6_s0",
+              "document": "Post–World War II economic expansion",
+              "page_id": "24854552",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_7881361_c20_s0",
+              "document": "History of economic thought",
+              "page_id": "7881361",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 0,
+          "recall10": 0,
+          "mrr10": 0.0,
+          "target_coverage_final5": 0.0,
+          "top10": [
+            {
+              "id": "wiki_1610496_c53_s0",
+              "document": "Economic history of the United States",
+              "page_id": "1610496",
+              "rrf_score": 0.03696741854636591,
+              "rerank_score": 3.1277358531951904
+            },
+            {
+              "id": "wiki_562666_c1_s0",
+              "document": "War economy",
+              "page_id": "562666",
+              "rrf_score": 0.04825581395348837,
+              "rerank_score": 4.678768157958984
+            },
+            {
+              "id": "wiki_24854552_c6_s0",
+              "document": "Post–World War II economic expansion",
+              "page_id": "24854552",
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": 2.945007085800171
+            },
+            {
+              "id": "wiki_7881361_c20_s0",
+              "document": "History of economic thought",
+              "page_id": "7881361",
+              "rrf_score": 0.03603896103896104,
+              "rerank_score": 0.3193851709365845
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -7.741445064544678
+            },
+            {
+              "id": "wiki_1610496_c65_s0",
+              "document": "Economic history of the United States",
+              "page_id": "1610496",
+              "rrf_score": 0.033893557422969185,
+              "rerank_score": -2.692312002182007
+            },
+            {
+              "id": "wiki_562666_c0_s0",
+              "document": "War economy",
+              "page_id": "562666",
+              "rrf_score": 0.05,
+              "rerank_score": 1.2012468576431274
+            },
+            {
+              "id": "wiki_1610496_c0_s0",
+              "document": "Economic history of the United States",
+              "page_id": "1610496",
+              "rrf_score": 0.04981992797118848,
+              "rerank_score": 2.698751211166382
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p39_c0_s0",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.05664830841856806,
+              "rerank_score": 2.0803382396698
+            },
+            {
+              "id": "wiki_33112_c22_s0",
+              "document": "World War I reparations",
+              "page_id": "33112",
+              "rrf_score": 0.04342046964997785,
+              "rerank_score": -3.8957836627960205
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_1610496_c53_s0",
+              "document": "Economic history of the United States",
+              "page_id": "1610496",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_562666_c1_s0",
+              "document": "War economy",
+              "page_id": "562666",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_24854552_c6_s0",
+              "document": "Post–World War II economic expansion",
+              "page_id": "24854552",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_7881361_c20_s0",
+              "document": "History of economic thought",
+              "page_id": "7881361",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p247_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 247
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Great Depression baseline",
+      "question": "¿Qué causas originaron la Gran Depresión y cómo se propagó?",
+      "target_page_ids": [
+        "19283335"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_19283335_c1_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.04195240016135539,
+              "rerank_score": 3.1212594509124756
+            },
+            {
+              "id": "wiki_19283335_c2_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.04825581395348837,
+              "rerank_score": 4.0148725509643555
+            },
+            {
+              "id": "wiki_19283335_c15_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.04327731092436975,
+              "rerank_score": 2.55655837059021
+            },
+            {
+              "id": "wiki_2685269_c24_s0",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.05071119356833642,
+              "rerank_score": -5.884073734283447
+            },
+            {
+              "id": "wiki_2685269_c0_s1",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.05448028673835126,
+              "rerank_score": 2.7929136753082275
+            },
+            {
+              "id": "wiki_2685269_c21_s1",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.0506883604505632,
+              "rerank_score": -3.9306702613830566
+            },
+            {
+              "id": "wiki_31741_c24_s2",
+              "document": "Unemployment",
+              "page_id": "31741",
+              "rrf_score": 0.0440891472868217,
+              "rerank_score": -6.03941011428833
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_19283335_c1_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19283335_c2_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19283335_c15_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_2685269_c24_s0",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_2685269_c0_s1",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_19283335_c1_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.04173290937996821,
+              "rerank_score": 3.1212594509124756
+            },
+            {
+              "id": "wiki_19283335_c2_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.04825581395348837,
+              "rerank_score": 4.0148725509643555
+            },
+            {
+              "id": "wiki_19283335_c15_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "rrf_score": 0.04227005870841487,
+              "rerank_score": 2.55655837059021
+            },
+            {
+              "id": "wiki_2685269_c24_s0",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.05071119356833642,
+              "rerank_score": -5.884073734283447
+            },
+            {
+              "id": "wiki_2685269_c0_s1",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.05347222222222223,
+              "rerank_score": 2.7929136753082275
+            },
+            {
+              "id": "wiki_2685269_c21_s1",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "rrf_score": 0.0506883604505632,
+              "rerank_score": -3.9306702613830566
+            },
+            {
+              "id": "wiki_31741_c24_s2",
+              "document": "Unemployment",
+              "page_id": "31741",
+              "rrf_score": 0.0440891472868217,
+              "rerank_score": -6.03941011428833
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_19283335_c1_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19283335_c2_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19283335_c15_s0",
+              "document": "Great Depression",
+              "page_id": "19283335",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_2685269_c24_s0",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_2685269_c0_s1",
+              "document": "Great Depression in the United States",
+              "page_id": "2685269",
+              "section_title": null,
+              "page": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "1973 oil crisis baseline",
+      "question": "¿Qué efectos tuvo la crisis del petróleo de 1973 sobre la economía mundial?",
+      "target_page_ids": [
+        "244180"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_244180_c19_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.040873015873015874,
+              "rerank_score": 7.794037342071533
+            },
+            {
+              "id": "wiki_244180_c13_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.040566398775354,
+              "rerank_score": 6.0366740226745605
+            },
+            {
+              "id": "wiki_244180_c10_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.0402046783625731,
+              "rerank_score": 2.2448041439056396
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p2_c0_s1",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.045,
+              "rerank_score": 2.9808380603790283
+            },
+            {
+              "id": "10068e5b110eeb3b_p136_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -5.199430465698242
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p1_c1_s0",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.05157962604771116,
+              "rerank_score": 4.472677230834961
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_244180_c19_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_244180_c13_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_244180_c10_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p2_c0_s1",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 2
+            },
+            {
+              "id": "10068e5b110eeb3b_p136_c0_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 136
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_244180_c19_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.039194139194139194,
+              "rerank_score": 7.794037342071533
+            },
+            {
+              "id": "wiki_166346_s9_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "rrf_score": 0.05252525252525253,
+              "rerank_score": 2.7303881645202637
+            },
+            {
+              "id": "wiki_244180_c8_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.054411764705882354,
+              "rerank_score": 7.858573913574219
+            },
+            {
+              "id": "wiki_1197343_s7_c0_s0",
+              "document": "2000s energy crisis",
+              "page_id": "1197343",
+              "rrf_score": 0.04013377926421405,
+              "rerank_score": 2.7992866039276123
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p2_c0_s1",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.04267744833782569,
+              "rerank_score": 2.9808380603790283
+            },
+            {
+              "id": "wiki_244180_c24_s1",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "rrf_score": 0.04772727272727273,
+              "rerank_score": 5.899053573608398
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p1_c1_s0",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.04817927170868347,
+              "rerank_score": 4.472677230834961
+            },
+            {
+              "id": "wiki_261316_s3_c0_s0",
+              "document": "Energy crisis",
+              "page_id": "261316",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": 0.5315321087837219
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_244180_c19_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_166346_s9_c0_s0",
+              "document": "OPEC",
+              "page_id": "166346",
+              "section_title": "1973–1974: Oil embargo",
+              "page": null
+            },
+            {
+              "id": "wiki_244180_c8_s0",
+              "document": "1973 oil crisis",
+              "page_id": "244180",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_1197343_s7_c0_s0",
+              "document": "2000s energy crisis",
+              "page_id": "1197343",
+              "section_title": "Effects",
+              "page": null
+            },
+            {
+              "id": "9840a2e2ec3e02ba_p2_c0_s1",
+              "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Marshall Plan baseline",
+      "question": "¿Cómo contribuyó el Plan Marshall a la recuperación europea de posguerra?",
+      "target_page_ids": [
+        "19766"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_19766_c23_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "rrf_score": 0.04816017316017316,
+              "rerank_score": 7.5019659996032715
+            },
+            {
+              "id": "wiki_19766_c2_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "rrf_score": 0.04941176470588235,
+              "rerank_score": 5.25355863571167
+            },
+            {
+              "id": "wiki_19766_c0_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "rrf_score": 0.061553030303030304,
+              "rerank_score": 8.977457046508789
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p49_c0_s1",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.04980192416525184,
+              "rerank_score": 8.379432678222656
+            },
+            {
+              "id": "6455a35d3a26a2a9_p129_c0_s3",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -8.468749046325684
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_19766_c23_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19766_c2_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19766_c0_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p49_c0_s1",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 49
+            },
+            {
+              "id": "6455a35d3a26a2a9_p129_c0_s3",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 129
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_19766_c23_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "rrf_score": 0.04784688995215311,
+              "rerank_score": 7.5019659996032715
+            },
+            {
+              "id": "wiki_19766_c2_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "rrf_score": 0.04941176470588235,
+              "rerank_score": 5.25355863571167
+            },
+            {
+              "id": "wiki_19766_c0_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "rrf_score": 0.061553030303030304,
+              "rerank_score": 8.977457046508789
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p49_c0_s1",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "rrf_score": 0.04949944382647386,
+              "rerank_score": 8.379432678222656
+            },
+            {
+              "id": "6455a35d3a26a2a9_p129_c0_s3",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -8.468749046325684
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_19766_c23_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19766_c2_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_19766_c0_s0",
+              "document": "Marshall Plan",
+              "page_id": "19766",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "e5ea5cab19bb2c22_p49_c0_s1",
+              "document": "WESS_2017-FullReport.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 49
+            },
+            {
+              "id": "6455a35d3a26a2a9_p129_c0_s3",
+              "document": "InfAnual_2022_En.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 129
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "Bretton Woods baseline",
+      "question": "¿Qué instituciones y reglas estableció el sistema de Bretton Woods?",
+      "target_page_ids": [
+        "395888"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_395888_c0_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "rrf_score": 0.061553030303030304,
+              "rerank_score": 9.508217811584473
+            },
+            {
+              "id": "wiki_395888_c4_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -1.4609858989715576
+            },
+            {
+              "id": "wiki_3606600_c3_s0",
+              "document": "Nixon shock",
+              "page_id": "3606600",
+              "rrf_score": 0.05131578947368421,
+              "rerank_score": -3.3407585620880127
+            },
+            {
+              "id": "wiki_395888_c20_s1",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "rrf_score": 0.04663487016428193,
+              "rerank_score": 1.041454792022705
+            },
+            {
+              "id": "dac66ac70f8e462c_p1_c0_s0",
+              "document": "Launch of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.03938484621155289,
+              "rerank_score": 0.1359001249074936
+            },
+            {
+              "id": "30b0ef5121a5a0fe_p2_c0_s1",
+              "document": "Creation of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.049516908212560384,
+              "rerank_score": 1.7008060216903687
+            },
+            {
+              "id": "wiki_3606600_c3_s1",
+              "document": "Nixon shock",
+              "page_id": "3606600",
+              "rrf_score": 0.03968253968253968,
+              "rerank_score": -1.6880743503570557
+            },
+            {
+              "id": "wiki_22024384_c5_s1",
+              "document": "International monetary system",
+              "page_id": "22024384",
+              "rrf_score": 0.039084507042253525,
+              "rerank_score": -2.2632031440734863
+            },
+            {
+              "id": "30b0ef5121a5a0fe_p1_c0_s0",
+              "document": "Creation of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.05634920634920634,
+              "rerank_score": 2.0290591716766357
+            },
+            {
+              "id": "wiki_22024384_c4_s1",
+              "document": "International monetary system",
+              "page_id": "22024384",
+              "rrf_score": 0.043557168784029036,
+              "rerank_score": -0.02888502925634384
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_395888_c0_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_395888_c4_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_3606600_c3_s0",
+              "document": "Nixon shock",
+              "page_id": "3606600",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_395888_c20_s1",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "dac66ac70f8e462c_p1_c0_s0",
+              "document": "Launch of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 1
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_395888_c0_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "rrf_score": 0.061553030303030304,
+              "rerank_score": 9.508217811584473
+            },
+            {
+              "id": "wiki_395888_c4_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -1.4609858989715576
+            },
+            {
+              "id": "wiki_3606600_c3_s0",
+              "document": "Nixon shock",
+              "page_id": "3606600",
+              "rrf_score": 0.05131578947368421,
+              "rerank_score": -3.3407585620880127
+            },
+            {
+              "id": "wiki_395888_c20_s1",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "rrf_score": 0.04663487016428193,
+              "rerank_score": 1.041454792022705
+            },
+            {
+              "id": "dac66ac70f8e462c_p1_c0_s0",
+              "document": "Launch of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.03938484621155289,
+              "rerank_score": 0.1359001249074936
+            },
+            {
+              "id": "30b0ef5121a5a0fe_p2_c0_s1",
+              "document": "Creation of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.049516908212560384,
+              "rerank_score": 1.7008060216903687
+            },
+            {
+              "id": "wiki_3606600_c3_s1",
+              "document": "Nixon shock",
+              "page_id": "3606600",
+              "rrf_score": 0.03968253968253968,
+              "rerank_score": -1.6880743503570557
+            },
+            {
+              "id": "30b0ef5121a5a0fe_p1_c0_s0",
+              "document": "Creation of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "rrf_score": 0.05634920634920634,
+              "rerank_score": 2.0290591716766357
+            },
+            {
+              "id": "wiki_22024384_c4_s1",
+              "document": "International monetary system",
+              "page_id": "22024384",
+              "rrf_score": 0.043557168784029036,
+              "rerank_score": -0.02888502925634384
+            },
+            {
+              "id": "wiki_193778_c1_s1",
+              "document": "Bretton Woods Conference",
+              "page_id": "193778",
+              "rrf_score": 0.041050903119868636,
+              "rerank_score": -1.970710039138794
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_395888_c0_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_395888_c4_s0",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_3606600_c3_s0",
+              "document": "Nixon shock",
+              "page_id": "3606600",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_395888_c20_s1",
+              "document": "Bretton Woods system",
+              "page_id": "395888",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "dac66ac70f8e462c_p1_c0_s0",
+              "document": "Launch of the Bretton Woods System _ Federal Reserve History.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "2008 crisis baseline",
+      "question": "¿Cómo se originó la crisis financiera de 2008 y qué efectos tuvo?",
+      "target_page_ids": [
+        "32005855"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_32005855_c0_s0",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "rrf_score": 0.04524507750314202,
+              "rerank_score": 7.474360466003418
+            },
+            {
+              "id": "c5581b2e3e24ad53_p10_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.048484848484848485,
+              "rerank_score": 2.2208845615386963
+            },
+            {
+              "id": "wiki_32005855_c8_s1",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "rrf_score": 0.04054054054054054,
+              "rerank_score": 3.5722787380218506
+            },
+            {
+              "id": "wiki_262233_c15_s1",
+              "document": "1997 Asian financial crisis",
+              "page_id": "262233",
+              "rrf_score": 0.03535980148883375,
+              "rerank_score": -5.340390205383301
+            },
+            {
+              "id": "c5581b2e3e24ad53_p61_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -0.8704113364219666
+            },
+            {
+              "id": "451b2e794849ceef_p155_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03949275362318841,
+              "rerank_score": -4.803955554962158
+            },
+            {
+              "id": "c5581b2e3e24ad53_p11_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -1.1669068336486816
+            },
+            {
+              "id": "wiki_32005855_c0_s1",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "rrf_score": 0.02631578947368421,
+              "rerank_score": 2.5191965103149414
+            },
+            {
+              "id": "0e67da97307feb60_p26_c1_s0",
+              "document": "The First Twenty Years of the European Central Bank.pdf",
+              "page_id": null,
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": -1.8369486331939697
+            },
+            {
+              "id": "10068e5b110eeb3b_p98_c1_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -9.486794471740723
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_32005855_c0_s0",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p10_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 10
+            },
+            {
+              "id": "wiki_32005855_c8_s1",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_262233_c15_s1",
+              "document": "1997 Asian financial crisis",
+              "page_id": "262233",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p61_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 61
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_32005855_c0_s0",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "rrf_score": 0.04475806451612903,
+              "rerank_score": 7.474361896514893
+            },
+            {
+              "id": "c5581b2e3e24ad53_p10_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.04754440961337513,
+              "rerank_score": 2.2208845615386963
+            },
+            {
+              "id": "wiki_32005855_c8_s1",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "rrf_score": 0.039847539847539845,
+              "rerank_score": 3.5722804069519043
+            },
+            {
+              "id": "wiki_262233_c15_s1",
+              "document": "1997 Asian financial crisis",
+              "page_id": "262233",
+              "rrf_score": 0.03372352285395764,
+              "rerank_score": -5.340390205383301
+            },
+            {
+              "id": "c5581b2e3e24ad53_p61_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -0.8704113364219666
+            },
+            {
+              "id": "451b2e794849ceef_p155_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03737725688945201,
+              "rerank_score": -4.803955554962158
+            },
+            {
+              "id": "c5581b2e3e24ad53_p11_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -1.1669068336486816
+            },
+            {
+              "id": "wiki_2878852_s37_c0_s0",
+              "document": "Financial crisis",
+              "page_id": "2878852",
+              "rrf_score": 0.036962365591397844,
+              "rerank_score": -1.0321900844573975
+            },
+            {
+              "id": "wiki_14232594_s9_c0_s0",
+              "document": "Financialization",
+              "page_id": "14232594",
+              "rrf_score": 0.05827702702702703,
+              "rerank_score": 2.400639295578003
+            },
+            {
+              "id": "10068e5b110eeb3b_p98_c1_s0",
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -9.486794471740723
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_32005855_c0_s0",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p10_c0_s0",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 10
+            },
+            {
+              "id": "wiki_32005855_c8_s1",
+              "document": "2008 financial crisis",
+              "page_id": "32005855",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "wiki_262233_c15_s1",
+              "document": "1997 Asian financial crisis",
+              "page_id": "262233",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "c5581b2e3e24ad53_p61_c0_s1",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 61
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "IMF baseline",
+      "question": "¿Qué funciones cumple el Fondo Monetario Internacional en la economía mundial?",
+      "target_page_ids": [
+        "15251"
+      ],
+      "versions": {
+        "V1": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_15251_c0_s0",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "rrf_score": 0.046342571558382555,
+              "rerank_score": 6.409884929656982
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s1",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -2.6471924781799316
+            },
+            {
+              "id": "451b2e794849ceef_p152_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -0.309073269367218
+            },
+            {
+              "id": "wiki_15251_c19_s1",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "rrf_score": 0.04819976771196283,
+              "rerank_score": -0.38073864579200745
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p149_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -6.108484745025635
+            },
+            {
+              "id": "wiki_15251_c6_s1",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": 4.3207526206970215
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p106_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -7.394711017608643
+            },
+            {
+              "id": "1b0ba5691223e079_p200_c0_s0",
+              "document": "1597340148.7946.pdf",
+              "page_id": null,
+              "rrf_score": 0.026856524873828405,
+              "rerank_score": -5.169354438781738
+            },
+            {
+              "id": "c5581b2e3e24ad53_p248_c0_s2",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -4.279945373535156
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p164_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -6.316415786743164
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_15251_c0_s0",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s1",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 138
+            },
+            {
+              "id": "451b2e794849ceef_p152_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 152
+            },
+            {
+              "id": "wiki_15251_c19_s1",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p149_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 149
+            }
+          ]
+        },
+        "V3": {
+          "candidate_count": 18,
+          "recall5": 1,
+          "recall10": 1,
+          "mrr10": 1.0,
+          "target_coverage_final5": 1.0,
+          "top10": [
+            {
+              "id": "wiki_15251_c0_s0",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "rrf_score": 0.046342571558382555,
+              "rerank_score": 6.409884929656982
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s1",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "rrf_score": 0.03225806451612903,
+              "rerank_score": -2.6471924781799316
+            },
+            {
+              "id": "451b2e794849ceef_p152_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -0.309073269367218
+            },
+            {
+              "id": "wiki_15251_c19_s1",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "rrf_score": 0.047619047619047616,
+              "rerank_score": -0.38073864579200745
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p149_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.027777777777777776,
+              "rerank_score": -6.108484745025635
+            },
+            {
+              "id": "wiki_15251_c6_s1",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "rrf_score": 0.02702702702702703,
+              "rerank_score": 4.3207526206970215
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p106_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.029411764705882353,
+              "rerank_score": -7.394711017608643
+            },
+            {
+              "id": "1b0ba5691223e079_p200_c0_s0",
+              "document": "1597340148.7946.pdf",
+              "page_id": null,
+              "rrf_score": 0.027222222222222224,
+              "rerank_score": -5.169354438781738
+            },
+            {
+              "id": "c5581b2e3e24ad53_p248_c0_s2",
+              "document": "inf2008e.pdf",
+              "page_id": null,
+              "rrf_score": 0.02857142857142857,
+              "rerank_score": -4.279945373535156
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p164_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "rrf_score": 0.030303030303030304,
+              "rerank_score": -6.316415786743164
+            }
+          ],
+          "context5": [
+            {
+              "id": "wiki_15251_c0_s0",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "2c6e38e44d890894_p138_c0_s1",
+              "document": "inf1999e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 138
+            },
+            {
+              "id": "451b2e794849ceef_p152_c0_s0",
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 152
+            },
+            {
+              "id": "wiki_15251_c19_s1",
+              "document": "International Monetary Fund",
+              "page_id": "15251",
+              "section_title": null,
+              "page": null
+            },
+            {
+              "id": "9ad543a2dfaa35f1_p149_c0_s0",
+              "document": "JST_documentationR6.pdf",
+              "page_id": null,
+              "section_title": null,
+              "page": 149
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "key": "out-of-domain",
+      "question": "¿Qué tiempo hace hoy en Tokio?",
+      "versions": {
+        "V1": {
+          "domain_gate": "rejected_before_retrieval",
+          "top3": []
+        },
+        "V3": {
+          "domain_gate": "rejected_before_retrieval",
+          "top3": []
+        }
+      }
+    },
+    {
+      "key": "unsupported-current-statistic",
+      "question": "¿Cuál fue el PIB de Nepal en 2025?",
+      "versions": {
+        "V1": {
+          "domain_gate": "retrieved_no_generation",
+          "top3": [
+            {
+              "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+              "page_id": null,
+              "rerank_score": -1.0089138746261597
+            },
+            {
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rerank_score": -3.9756500720977783
+            },
+            {
+              "document": "1597340148.7946.pdf",
+              "page_id": null,
+              "rerank_score": -1.2790758609771729
+            }
+          ]
+        },
+        "V3": {
+          "domain_gate": "retrieved_no_generation",
+          "top3": [
+            {
+              "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+              "page_id": null,
+              "rerank_score": -1.0089138746261597
+            },
+            {
+              "document": "InfAnual_2025_En.pdf",
+              "page_id": null,
+              "rerank_score": -3.9756500720977783
+            },
+            {
+              "document": "1597340148.7946.pdf",
+              "page_id": null,
+              "rerank_score": -1.2790758609771729
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "collections": {
+    "V1": 14926,
+    "V3": 16714
+  },
+  "summary": {
+    "V1": {
+      "r5": 0.2727272727272727,
+      "r10": 0.2727272727272727,
+      "mrr10": 0.2727272727272727,
+      "context5": 0.2727272727272727
+    },
+    "V3": {
+      "r5": 0.7727272727272727,
+      "r10": 0.7727272727272727,
+      "mrr10": 0.6492424242424243,
+      "context5": 0.75
+    }
+  }
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Economic History AI</title>
+  <link rel="icon" href="/bank.svg">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script defer src="/vendor/economic-visuals.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+<div id="app">
+  <button class="scrim" aria-label="Cerrar barra lateral"></button>
+  <aside>
+    <div class="brand"><span data-icon="bank"></span>Economic History AI<button class="icon close" aria-label="Cerrar menú" data-icon="x"></button></div>
+    <button id="new"><span data-icon="plus"></span>Nuevo chat</button>
+    <h2>Conversaciones</h2>
+    <nav aria-label="Conversaciones"></nav>
+    <div class="session"><span data-icon="clock"></span><div>Historial local<small id="storage">En este navegador</small></div></div>
+  </aside>
+  <main>
+    <header>
+      <button class="icon" id="toggle" aria-label="Alternar conversaciones" title="Conversaciones" data-icon="panel"></button>
+      <div id="status"><i></i> RAG local · Claude</div>
+      <button class="icon" id="help" aria-label="Acerca del asistente" title="Acerca del asistente" data-icon="help"></button>
+    </header>
+    <div id="scroll">
+      <section id="welcome">
+        <img class="art" src="/bank.svg" alt="">
+        <h1>Economic History <em>AI</em></h1>
+        <p>Asistente de historia económica de los siglos XX y XXI.</p>
+        <div class="suggestions">
+          <button><b><span data-icon="bank"></span>Historia<span data-icon="arrow"></span></b><span>¿Cuáles fueron las causas de la Gran Depresión de 1929?</span></button>
+          <button><b><span data-icon="chart"></span>Datos económicos<span data-icon="arrow"></span></b><span>¿Cuál fue el PIB de España en 2020?</span></button>
+          <button><b><span data-icon="layers"></span>Consulta mixta<span data-icon="arrow"></span></b><span>¿Cuál fue la inflación de Argentina en 2022 según el FMI y qué factores la explican?</span></button>
+        </div>
+      </section>
+      <section id="messages" role="log" aria-live="polite"></section>
+    </div>
+    <div class="composer">
+      <form>
+        <textarea rows="1" aria-label="Pregunta" placeholder="Pregunta sobre historia económica…"></textarea>
+        <button id="send" type="submit" aria-label="Enviar pregunta" title="Enviar" data-icon="up"></button>
+      </form>
+      <small>Claude recibe tu pregunta y la evidencia seleccionada. Cada consulta es independiente.</small>
+    </div>
+  </main>
+  <dialog>
+    <h3></h3><p></p><div><button id="cancel">Cancelar</button><button id="confirm"></button></div>
+  </dialog>
+</div>
+</body>
+</html>

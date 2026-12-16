@@ -1,0 +1,71 @@
+{
+  "no_claude": true,
+  "questions": [],
+  "negative_controls": [
+    {
+      "key": "out-of-domain",
+      "question": "¿Qué tiempo hace hoy en Tokio?",
+      "versions": {
+        "V1": {
+          "domain_gate": "rejected_before_retrieval",
+          "top3": []
+        },
+        "V3": {
+          "domain_gate": "rejected_before_retrieval",
+          "top3": []
+        }
+      }
+    },
+    {
+      "key": "unsupported-future-event",
+      "question": "¿Qué efectos tuvo la crisis financiera mundial de 2035 sobre el PIB de Nauru?",
+      "versions": {
+        "V1": {
+          "domain_gate": "retrieved_no_generation",
+          "top3": [
+            {
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rerank_score": -5.111276149749756
+            },
+            {
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rerank_score": -2.4913015365600586
+            },
+            {
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rerank_score": -4.059566020965576
+            }
+          ]
+        },
+        "V3": {
+          "domain_gate": "retrieved_no_generation",
+          "top3": [
+            {
+              "document": "InfAnual_Ing_2020.pdf",
+              "page_id": null,
+              "rerank_score": -5.111276149749756
+            },
+            {
+              "document": "inf2009e.pdf",
+              "page_id": null,
+              "rerank_score": -2.4913015365600586
+            },
+            {
+              "document": "1997 Asian financial crisis",
+              "page_id": "262233",
+              "rerank_score": -7.708763599395752
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "collections": {
+    "V1": 14926,
+    "V3": 16714
+  },
+  "summary": {}
+}

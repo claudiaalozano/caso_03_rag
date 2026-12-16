@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "question": "Es correcto decir que el crac bursátil de 1929 y la Gran Depresión fueron lo mismo?",
+    "original": "No, no fueron lo mismo. El crash bursátil de 1929 fue el colapso del mercado de valores que comenzó en octubre, mientras que la Gran Depresión fue la crisis económica global que se extendió desde 1929 hasta 1939. Aunque el crash a menudo se considera el inicio de la Depresión, los historiadores aún debaten si lo causó directamente o simplemente coincidió con el estallido de una burbuja económica más amplia [F1] [F3].\nEl crash afectó principalmente a quienes invertían en bolsa, pues solo el 16% de los hogares estadounidenses participaba en el mercado de valores. Sin embargo, sus efectos psicológicos se propagaron: las empresas enfrentaron dificultades para financiarse, la incertidumbre laboral creció y los consumidores redujeron gastos, amplificando la crisis más allá del mercado bursátil [F3].\nFuentes\n[F1] Great Depression\nEnglish Wikipedia\nhttps://en.wikipedia.org/w/index.php?oldid=1387269236\n[F3] Wall Street crash of 1929\nEnglish Wikipedia · Analysis · United States\nhttps://en.wikipedia.org/w/index.php?oldid=1389218651",
+    "split": "diagnostic",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Wall Street crash of 1929 §6 distingue el crac de la contracción y recoge la participación bursátil. La respuesta mantiene el debate causal."
+  },
+  {
+    "id": 2,
+    "question": "Cómo afectó la Gran Depresión a la agricultura?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Posible falso rechazo",
+    "review_note": "Great Depression §0 documenta la caída de precios agrícolas. Antes quedaron cinco pasajes, pero la referencia concreta no llegó al nuevo top 5. Falló la segunda revisión."
+  },
+  {
+    "id": 3,
+    "question": "Qué relación hubo entre la Segunda Guerra Mundial y la salida de la Gran Depresión?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Posible falso rechazo",
+    "review_note": "Great Depression §12 explica el gasto de guerra y el debate sobre la recuperación. Antes sobrevivieron 2 y 3 pasajes. La nueva búsqueda localizó evidencia, pero falló la revisión."
+  },
+  {
+    "id": 4,
+    "question": "Dónde y cuándo se acordó el sistema de Bretton Woods?",
+    "original": "El sistema de Bretton Woods se acordó en julio de 1944 en el Mount Washington Hotel de Bretton Woods, Nueva Hampshire, Estados Unidos. Del 1 al 22 de julio se reunieron 730 delegados de 44 naciones aliadas para negociar este nuevo orden monetario internacional. El acuerdo se firmó el último día de la conferencia y estableció dos instituciones clave: el Fondo Monetario Internacional (FMI) y el Banco Internacional de Reconstrucción y Desarrollo (BIRD), hoy parte del Grupo Banco Mundial [F1] [F2] [F5].\nFuentes\n[F1] Bretton Woods system\nEnglish Wikipedia\nhttps://en.wikipedia.org/w/index.php?oldid=1379208281\n[F2] Bretton Woods Conference\nEnglish Wikipedia · Background\nhttps://en.wikipedia.org/w/index.php?oldid=1381262837\n[F5] Creation of the Bretton Woods System _ Federal Reserve History.pdf\nfederal reserve · Página 2",
+    "split": "validation",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Bretton Woods system y Creation of the Bretton Woods System, p. 1, respaldan lugar y mes."
+  },
+  {
+    "id": 5,
+    "question": "Cuáles eran los objetivos económicos del sistema de Bretton Woods?",
+    "original": "Bretton Woods buscaba estabilizar los tipos de cambio para permitir el comercio internacional sin temor a depreciaciones abruptas, males que habían paralizado la economía mundial durante la Gran Depresión [F3]. También pretendía prevenir las devaluaciones competitivas que caracterizaron el período de entreguerras [F1].\nFuentes\n[F1] Bretton Woods system\nEnglish Wikipedia\nhttps://en.wikipedia.org/w/index.php?oldid=1379208281\n[F3] Bretton Woods system\nEnglish Wikipedia · Rise of governmental intervention · Atlantic Charter\nhttps://en.wikipedia.org/w/index.php?oldid=1379208281",
+    "split": "diagnostic",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Parcialmente correcta",
+    "review_note": "Bretton Woods Conference §1 trata estabilidad y devaluaciones. La nueva F2 habla de reducir barreras, la respuesta dice eliminarlas."
+  },
+  {
+    "id": 6,
+    "question": "Cómo funcionaba la relación entre el dólar, el oro y las demás monedas en Bretton Woods?",
+    "original": "En Bretton Woods, el dólar funcionaba como moneda central vinculada al oro a un precio fijo, permitiendo a gobiernos y bancos centrales extranjeros convertir dólares en oro a ese tipo de cambio oficial [F1] [F3]. Simultáneamente, todos los países mantenían sus monedas dentro de bandas estrechas respecto al dólar, interviniendo en mercados de divisas para estabilizar los tipos de cambio [F1] [F3].\nFuentes\n[F1] Bretton Woods system\nEnglish Wikipedia · Fixed exchange rates\nhttps://en.wikipedia.org/w/index.php?oldid=1379208281\n[F3] Bretton Woods system\nEnglish Wikipedia · Previous regimes · Fixed exchange rates\nhttps://en.wikipedia.org/w/index.php?oldid=1379208281",
+    "split": "validation",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Bretton Woods system, Fixed exchange rates, y la Fed, p. 2, explican cambio, bandas y convertibilidad."
+  },
+  {
+    "id": 7,
+    "question": "Para qué se creó el Fondo Monetario Internacional?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Parcialmente correcta",
+    "review_note": "Clasificación numérica por el nombre del FMI. Bretton Woods Conference §2 describe su fin. La nueva F1 acredita prestamista actual, sin establecer que esa función fuera original."
+  },
+  {
+    "id": 8,
+    "question": "Cuál era la función original del Banco Internacional de Reconstrucción y Fomento?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Filtro de dominio. Bretton Woods Conference §2 y Bretton Woods system respaldan reconstrucción y financiación. La nueva cita permite identificar al BIRF."
+  },
+  {
+    "id": 9,
+    "question": "Qué decisión tomó Richard Nixon respecto al oro en agosto de 1971?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "validation",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Parcialmente correcta",
+    "review_note": "Filtro de dominio. Nixon shock §0 respalda fecha y decisión. La nueva respuesta fija el inicio de los canjes franceses en 1959 aunque F2 solo los sitúa durante una presidencia."
+  },
+  {
+    "id": 10,
+    "question": "Por qué se extendieron los tipos de cambio flotantes en 1973?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Posible falso rechazo",
+    "review_note": "Filtro de dominio. Bretton Woods system §31 y WESS 2017, pp. 65–66, explican la transición. La sonda V1 quedó fuera del top 5. Segunda revisión negativa."
+  },
+  {
+    "id": 11,
+    "question": "En qué consistieron las reformas económicas iniciadas en China en 1978?",
+    "original": "Las reformas económicas iniciadas en diciembre de 1978 transformaron el modelo de China de una economía socialista planificada a una economía mixta de mercado. El proceso incluyó la descolectivización de la agricultura, la apertura del país a la inversión extranjera y la permisión para que empresarios iniciaran negocios. Posteriormente se privatizaron industrias estatales, se eliminaron controles de precios y se crearon zonas económicas especiales [F4] [F5].\nEstas reformas permitieron que empresas privadas crecieran mientras muchas empresas estatales se redujeron o privatizaron. Se establecieron bolsas de valores y China se integró en organismos internacionales de comercio [F5].\nFuentes\n[F4] Reform and opening up\nEnglish Wikipedia · History of the reforms\nhttps://en.wikipedia.org/w/index.php?oldid=1383249876\n[F5] Reform and opening up\nEnglish Wikipedia\nhttps://en.wikipedia.org/w/index.php?oldid=1383249876",
+    "split": "validation",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Reform and opening up e Economic history of China describen reformas graduales y apertura."
+  },
+  {
+    "id": 12,
+    "question": "Qué características tenía la planificación central en la economía soviética?",
+    "original": "La planificación central soviética operaba mediante un sistema de planes quinquenales que fijaban objetivos de producción para toda la economía. El Estado, a través de organismos como Gosplan, establecía metas de producción para empresas estatales, granjas colectivas y granjas estatales, asumiendo que si cada unidad cumplía su plan, la oferta y demanda se equilibrarían automáticamente [F2].\nLos precios no respondían a mecanismos de mercado, sino que el gobierno los fijaba según criterios no económicos y el rol del producto en el plan. Este sistema generaba anomalías: el pan costaba menos que el trigo para producirlo, y los arriendos se mantenían artificialmente bajos, provocando escasez crónica de vivienda [F3].\nLa responsabilidad productiva fluía de arriba hacia abajo, con setenta ministerios nacionales supervisando sectores específicos. Los organismos regionales refinaban objetivos para unidades económicas concretas, cada una con su propio plan de producción detallado [F2].\nFuentes\n[F2] Economic history of the Russian Federation\nEnglish Wikipedia · Economic history of the Soviet Union\nhttps://en.wikipedia.org/w/index.php?oldid=1387115637\n[F3] Economic history of the Russian Federation\nEnglish Wikipedia · Economic history of the Soviet Union · Transition to market economy\nhttps://en.wikipedia.org/w/index.php?oldid=1387115637",
+    "split": "diagnostic",
+    "review_before": "Parcialmente correcta",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "El Word convierte unos setenta ministerios y comités en setenta ministerios. Economic history of the Russian Federation §3 permite corregir el matiz. Nueva explicación respaldada sobre objetivos y precios."
+  },
+  {
+    "id": 13,
+    "question": "Qué efectos económicos acompañaron la disolución de la Unión Soviética en 1991?",
+    "original": "La Federación Rusa heredó una deuda externa considerable y escasas reservas financieras, debilitando su posición económica inicial [F1]. El gobierno aplicó reformas de liberalización que desencadenaron recesión sostenida e hiperinflación en los primeros años noventa [F2] [F3].\nFuentes\n[F1] Economy of the Soviet Union\nEnglish Wikipedia · Planning\nhttps://en.wikipedia.org/w/index.php?oldid=1388178174\n[F2] Economic history of the Russian Federation\nEnglish Wikipedia · Economic history of the Russian Empire\nhttps://en.wikipedia.org/w/index.php?oldid=1387115637\n[F3] Economic history of the Russian Federation\nEnglish Wikipedia · Economic history of the Soviet Union · Transition to market economy\nhttps://en.wikipedia.org/w/index.php?oldid=1387115637",
+    "split": "diagnostic",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Posible falso rechazo",
+    "review_note": "Economy of the Soviet Union §0 y Economic history of the Russian Federation respaldan deuda y recesión. Regresión de verificación en el nuevo ensayo."
+  },
+  {
+    "id": 14,
+    "question": "Qué factores caracterizaron la industrialización de Corea del Sur durante la segunda mitad del siglo XX?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "validation",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "El filtro eliminó todos los resultados en ambas versiones pese a recuperar Economy of South Korea. La nueva F1 documenta incentivos a la exportación."
+  },
+  {
+    "id": 15,
+    "question": "Por qué Argentina afrontó una inflación elevada en 2022",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Posible falso rechazo",
+    "review_note": "IMF Argentina Third Review 2022, p. 28, documenta choques y demanda. Antes quedaban cinco resultados. La nueva evidencia sí llegó al ranking, con texto de gráficos mezclado. Segunda revisión negativa."
+  },
+  {
+    "id": 16,
+    "question": "Cuánto cayó el PIB real de España en 2020 según las cuentas nacionales de la ONU del proyecto?",
+    "original": "El PIB de España registró una variación del **−10,94 %** en 2020 [F1].\nFuentes\n[F1] Gross Domestic Product (GDP)\nDuckDB · United Nations",
+    "split": "validation",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "National Accounts de la ONU, PIB, variación anual de −10,94 % en 2020. Signo e indicador correctos."
+  },
+  {
+    "id": 17,
+    "question": "Cuál fue la inflación de precios de consumo de Argentina en 2022 según el Banco Mundial?",
+    "original": "La inflación de precios de consumo de Argentina en 2022 fue del **72,43 %** [F1].\nFuentes\n[F1] Inflation, consumer prices (annual %)\nDuckDB · World Bank",
+    "split": "diagnostic",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Banco Mundial FP.CPI.TOTL.ZG, 72,43 %. Misma unidad, año y país."
+  },
+  {
+    "id": 18,
+    "question": "Cuál fue la inflación de precios de consumo de Argentina en 2022",
+    "original": "La inflación de precios de consumo de Argentina en 2022 fue del **72,43 %** [F1].\nFuentes\n[F1] Inflation, consumer prices (annual %)\nDuckDB · World Bank",
+    "split": "diagnostic",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Misma serie y valor que la anterior con la fuente por defecto. Se conserva esta repetición del Word."
+  },
+  {
+    "id": 19,
+    "question": "Cuánto se contrajo aproximadamente el PIB mundial entre 1929 y 1932",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "validation",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "DuckDB no dio la estimación histórica. Great Depression §0 especifica contracción mundial aproximada del 15 %."
+  },
+  {
+    "id": 20,
+    "question": "Cuánto cayó el PIB estadounidense durante la Gran Depresión?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Parcialmente correcta",
+    "review_note": "DuckDB sin serie para el episodio. Great Depression §0 y la nueva F4 confirman el 30 % de PIB. F4 sitúa el descenso industrial de casi el 45 % en 1929–1932, no en 1929–1933 como sugiere la respuesta."
+  },
+  {
+    "id": 21,
+    "question": "Qué tasa aproximada de desempleo alcanzó Estados Unidos en 1933?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Posible falso rechazo",
+    "review_note": "DuckDB no devolvió el dato. Great Depression §0 sitúa la tasa en torno al 25 %. La sonda entró en candidatos de ambas colecciones y cayó en el reranking. Segunda revisión negativa."
+  },
+  {
+    "id": 22,
+    "question": "Cuántos países participaron en la conferencia de Bretton Woods de 1944?",
+    "original": "En la conferencia de Bretton Woods de 1944 participaron 44 países aliados. Un total de 730 delegados se reunieron en el Mount Washington Hotel en New Hampshire, Estados Unidos, del 1 al 22 de julio de 1944 para diseñar el nuevo sistema monetario y financiero internacional de la posguerra [F1].\nFuentes\n[F1] Bretton Woods Conference\nEnglish Wikipedia · Background\nhttps://en.wikipedia.org/w/index.php?oldid=1381262837",
+    "split": "validation",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Bretton Woods Conference y Creation of the Bretton Woods System, p. 1, respaldan 44 países."
+  },
+  {
+    "id": 23,
+    "question": "En qué años se introdujeron el euro y sus billetes y monedas?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "validation",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Parcialmente correcta",
+    "review_note": "Filtro de dominio. History of the euro §0 distingue 1999 y 2002. La nueva F3 confirma los años, pero la expresión «comenzó a circular» es ambigua para la etapa sin efectivo."
+  },
+  {
+    "id": 24,
+    "question": "En qué año comenzó la Gran Depresión y por qué las quiebras bancarias la agravaron",
+    "original": "La Gran Depresión comenzó en 1929 con el crash de Wall Street tras años de especulación bursátil [F1]. Las quiebras bancarias agravaron la crisis: depositantes asustados retiraban ahorros, forzando a los bancos a liquidar activos y reducir préstamos, contrayendo la oferta de dinero y profundizando la recesión [F2].\nFuentes\n[F1] Great Depression\nEnglish Wikipedia\nhttps://en.wikipedia.org/w/index.php?oldid=1387269236\n[F2] Great Depression in the United States\nEnglish Wikipedia · Monetary interpretations\nhttps://en.wikipedia.org/w/index.php?oldid=1389045891",
+    "split": "diagnostic",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Great Depression y Great Depression in the United States respaldan pánico y contracción del crédito. Se conservaron ambas partes."
+  },
+  {
+    "id": 25,
+    "question": "Qué ocurrió con el PIB estadounidense durante la Gran Depresión y por qué creció la carga real de deuda?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "diagnostic",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Posible falso rechazo",
+    "review_note": "La antigua ruta mixta exigía SQL. Great Depression §0 y §19 tratan por separado el PIB y la carga real. La respuesta conjunta tampoco pasó la segunda revisión."
+  },
+  {
+    "id": 26,
+    "question": "En qué año se firmaron los acuerdos de Bretton Woods y qué instituciones impulsaron?",
+    "original": "Los acuerdos de Bretton Woods se firmaron el 22 de julio de 1944, durante la conferencia celebrada en el Mount Washington Hotel en Nueva Hampshire. Esta reunión congregó a 730 delegados de 44 naciones aliadas [F1] [F3].\nLos acuerdos impulsaron la creación de dos instituciones principales: el Fondo Monetario Internacional (FMI), encargado de vigilar los tipos de cambio y prestar divisas de reserva a países con déficit de balanza de pagos, y el Banco Internacional de Reconstrucción y Desarrollo (BIRD), responsable de financiar la reconstrucción tras la Segunda Guerra Mundial y el desarrollo económico de países menos desarrollados [F4].\nFuentes\n[F1] Bretton Woods Conference\nEnglish Wikipedia · Background\nhttps://en.wikipedia.org/w/index.php?oldid=1381262837\n[F3] Bretton Woods system\nEnglish Wikipedia\nhttps://en.wikipedia.org/w/index.php?oldid=1379208281\n[F4] Creation of the Bretton Woods System _ Federal Reserve History.pdf\nfederal reserve · Página 2",
+    "split": "validation",
+    "review_before": "Correcta y fundamentada",
+    "review_after": "Correcta y fundamentada",
+    "review_note": "Bretton Woods Conference, Bretton Woods system y Creation of the Bretton Woods System, p. 2, respaldan año e instituciones."
+  },
+  {
+    "id": 27,
+    "question": "Por qué la crisis del petróleo de 1973 generó inflación y frenó la actividad?",
+    "original": "No dispongo de evidencia suficiente para responder",
+    "split": "validation",
+    "review_before": "Posible falso rechazo",
+    "review_after": "Posible falso rechazo",
+    "review_note": "Oil Shock of 1973-74, p. 2, explicita inflación y menor crecimiento. La sonda entró entre candidatos y quedó fuera del top 5 en ambas versiones. Segunda revisión negativa."
+  }
+]

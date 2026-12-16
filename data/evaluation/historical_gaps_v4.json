@@ -1,0 +1,1300 @@
+{
+  "claude_calls": 0,
+  "v1_collection": "economic_history_e5_v1",
+  "v4_collection": "economic_history_e5_v4_experimental",
+  "questions": [
+    {
+      "expected_document": "Cuban Missile Crisis",
+      "question": "Cuban Missile Crisis economic consequences and restrictions on trade",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_Ing_2020.pdf",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "Bretton Woods system",
+            "section": null
+          },
+          {
+            "document": "InfAnual_Ing_2020.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 3,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 3,
+        "reranker_target_rank": 5,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Kennedy presidency"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Economic impact"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Kennedy presidency"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": null
+          },
+          {
+            "document": "Cuban Missile Crisis",
+            "section": "Crisis deepens"
+          },
+          {
+            "document": "Cuban Missile Crisis",
+            "section": "Crisis continues"
+          },
+          {
+            "document": "Cuban Missile Crisis",
+            "section": "Cuba–Soviet relations"
+          },
+          {
+            "document": "Cuban Missile Crisis",
+            "section": "Missiles reported"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Financial impact"
+          },
+          {
+            "document": "Cuban Missile Crisis",
+            "section": "Possibility of nuclear launch"
+          }
+        ]
+      },
+      "expected_page_id": "6827"
+    },
+    {
+      "expected_document": "Cuban Revolution",
+      "question": "Cuban Revolution economic changes and trade restrictions",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "Economic history of France",
+            "section": null
+          },
+          {
+            "document": "Globalization",
+            "section": null
+          },
+          {
+            "document": "Washington Consensus",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "Economic history of Brazil",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 1,
+        "bm25_target_rank": 2,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Cuban Revolution",
+            "section": "Export economy, sugar, and investment"
+          },
+          {
+            "document": "Cuban Revolution",
+            "section": "Background"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": null
+          },
+          {
+            "document": "Cuban Revolution",
+            "section": "Relations with the Soviet Union"
+          },
+          {
+            "document": "Cuban Revolution",
+            "section": null
+          },
+          {
+            "document": "Cuban Revolution",
+            "section": "Relations with the Soviet Union"
+          },
+          {
+            "document": "Cuban Revolution",
+            "section": "Unemployment"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Increasing legislation"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Rapprochement with Cuba"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Renewed embargo"
+          }
+        ]
+      },
+      "expected_page_id": "268111"
+    },
+    {
+      "expected_document": "United States embargo against Cuba",
+      "question": "United States embargo against Cuba trade and economic effects",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "Economic history of the United States",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "1973 oil crisis",
+            "section": null
+          },
+          {
+            "document": "Economic history of the United States",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "1973 oil crisis",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 1,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "United States embargo against Cuba",
+            "section": null
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Economic impact"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Economic impact"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Political impact"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Financial impact"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Food and medicine"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Humanitarian impacts"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "\"Total pressure\" embargo"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Domestic"
+          },
+          {
+            "document": "United States embargo against Cuba",
+            "section": "Renewed embargo"
+          }
+        ]
+      },
+      "expected_page_id": "1105954"
+    },
+    {
+      "expected_document": "Vietnam War",
+      "question": "Vietnam War economic costs and consequences",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "War economy",
+            "section": null
+          },
+          {
+            "document": "Nixon shock",
+            "section": null
+          },
+          {
+            "document": "War economy",
+            "section": null
+          },
+          {
+            "document": "1973 oil crisis",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Hyperinflation in the Weimar Republic",
+            "section": null
+          },
+          {
+            "document": "1973 oil crisis",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Post–World War II economic expansion",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 1,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Vietnam War",
+            "section": "Financial cost"
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": "1954-1975"
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": "Subsidy period: 1976-1986"
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": null
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": "Economy of Dynastic Vietnam"
+          },
+          {
+            "document": "Vietnam War",
+            "section": null
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": "1954-1975"
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": "1986-2000"
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": null
+          },
+          {
+            "document": "Economic history of Vietnam",
+            "section": "1954-1975"
+          }
+        ]
+      },
+      "expected_page_id": "32611"
+    },
+    {
+      "expected_document": "Nuclear arms race",
+      "question": "nuclear arms race military spending and economic burden",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Economic history of the United States",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Aftermath of World War II",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 5,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Nuclear arms race",
+            "section": "Post–Cold War"
+          },
+          {
+            "document": "Nuclear arms race",
+            "section": null
+          },
+          {
+            "document": "Economic history of the United States",
+            "section": null
+          },
+          {
+            "document": "Nuclear arms race",
+            "section": "21st century nuclear arms race"
+          },
+          {
+            "document": "Nuclear arms race",
+            "section": "Treaties"
+          },
+          {
+            "document": "Nuclear arms race",
+            "section": "Treaties"
+          },
+          {
+            "document": "Nuclear arms race",
+            "section": null
+          },
+          {
+            "document": "Nuclear arms race",
+            "section": "See also"
+          },
+          {
+            "document": "Nuclear arms race",
+            "section": "21st century nuclear arms race"
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          }
+        ]
+      },
+      "expected_page_id": "585704"
+    },
+    {
+      "expected_document": "Chernobyl disaster",
+      "question": "Chernobyl disaster economic costs agriculture energy and public spending",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "1597339934.072.pdf",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          },
+          {
+            "document": "inf2009e.pdf",
+            "section": null
+          },
+          {
+            "document": "inf1999e.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "1597339934.072.pdf",
+            "section": null
+          },
+          {
+            "document": "Economic history of Portugal",
+            "section": null
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 2,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Chernobyl disaster",
+            "section": "Effects"
+          },
+          {
+            "document": "Chernobyl disaster",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Chernobyl disaster",
+            "section": "Recovery projects"
+          },
+          {
+            "document": "Energy crisis",
+            "section": "Social and economic effects"
+          },
+          {
+            "document": "Chernobyl disaster",
+            "section": "Official announcement"
+          },
+          {
+            "document": "Chernobyl disaster",
+            "section": "Area cleanup"
+          },
+          {
+            "document": "1597339934.072.pdf",
+            "section": null
+          },
+          {
+            "document": "Chernobyl disaster",
+            "section": "Nuclear debate"
+          },
+          {
+            "document": "Chernobyl disaster",
+            "section": "International response"
+          }
+        ]
+      },
+      "expected_page_id": "2589713"
+    },
+    {
+      "expected_document": "Fall of the Berlin Wall",
+      "question": "fall of the Berlin Wall economic consequences and German reunification",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Maastricht Treaty",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Maastricht Treaty",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Economic history of Germany",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Economic history of Germany",
+            "section": null
+          },
+          {
+            "document": "Economic history of Germany",
+            "section": null
+          },
+          {
+            "document": "Economic history of Germany",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 1,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": "Official demolition"
+          },
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": "International opposition"
+          },
+          {
+            "document": "Maastricht Treaty",
+            "section": null
+          },
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": "Political changes in East Germany"
+          },
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": null
+          },
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": "Celebrations and anniversaries"
+          },
+          {
+            "document": "Cold War",
+            "section": null
+          },
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": "Polling"
+          },
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": "Crowding of the border"
+          },
+          {
+            "document": "Fall of the Berlin Wall",
+            "section": "\"Wallpeckers\" demolition"
+          }
+        ]
+      },
+      "expected_page_id": "61917089"
+    },
+    {
+      "expected_document": "Dissolution of the Soviet Union",
+      "question": "dissolution of the Soviet Union economic consequences output and production",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 3,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Dissolution of the Soviet Union",
+            "section": "North Korea"
+          },
+          {
+            "document": "Dissolution of the Soviet Union",
+            "section": "Economic decline and excess mortality"
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Dissolution of the Soviet Union",
+            "section": "Economic decline and excess mortality"
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "Economy of the Soviet Union",
+            "section": null
+          },
+          {
+            "document": "E_3501_Rev.1--ST_ECA_68-EN.pdf",
+            "section": null
+          },
+          {
+            "document": "Dissolution of the Soviet Union",
+            "section": "Cuba"
+          },
+          {
+            "document": "Dissolution of the Soviet Union",
+            "section": "Post-Soviet conflicts"
+          }
+        ]
+      },
+      "expected_page_id": "40494892"
+    },
+    {
+      "expected_document": "Russo-Ukrainian war (2022–present)",
+      "question": "Russo-Ukrainian war economic consequences energy trade and sanctions",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Economic history of the Russian Federation",
+            "section": null
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          },
+          {
+            "document": "COVID-19 recession",
+            "section": null
+          },
+          {
+            "document": "Globalization",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "Economic history of the Russian Federation",
+            "section": null
+          },
+          {
+            "document": "Economic history of Italy",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2022_En.pdf",
+            "section": null
+          },
+          {
+            "document": "COVID-19 recession",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2022_En.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 6,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Russia"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Energy infrastructure"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "International reactions"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Energy infrastructure"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Others and sanction evasions"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": null
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Ukraine"
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Russia"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Ukrainian revolution"
+          }
+        ]
+      },
+      "expected_page_id": "70149799"
+    },
+    {
+      "expected_document": "Deglobalization",
+      "question": "deglobalization trade supply chains and economic effects",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Economic globalization",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "International trade",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP2021_FullReport.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 1,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Deglobalization",
+            "section": "Supply chain disruptions"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "Causes of deglobalization during COVID-19"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "Causes of deglobalization during COVID-19"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "Economic growth"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "COVID-19 and deglobalization"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "Risks of deglobalization"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "2008–Present: contemporary wave of deglobalization"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "1914–1945: first wave of deglobalization"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "Innovation and technological advancement"
+          },
+          {
+            "document": "Deglobalization",
+            "section": "Technology Flow"
+          }
+        ]
+      },
+      "expected_page_id": "4051392"
+    },
+    {
+      "expected_document": "Semiconductor industry",
+      "question": "semiconductor industry economic development technology and global trade",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          },
+          {
+            "document": "Economy of South Korea",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP2022_10Jan_FINAL.pdf",
+            "section": null
+          },
+          {
+            "document": "mb199.pdf",
+            "section": null
+          },
+          {
+            "document": "Economic globalization",
+            "section": null
+          },
+          {
+            "document": "Economic globalization",
+            "section": null
+          },
+          {
+            "document": "Economic history of Japan",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 1,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Semiconductor industry",
+            "section": "Industry structure"
+          },
+          {
+            "document": "Semiconductor industry",
+            "section": null
+          },
+          {
+            "document": "Economy of Singapore",
+            "section": "Semiconductor"
+          },
+          {
+            "document": "Semiconductor industry",
+            "section": null
+          },
+          {
+            "document": "Semiconductor industry",
+            "section": "Industry structure"
+          },
+          {
+            "document": "Semiconductor industry",
+            "section": "Sales"
+          },
+          {
+            "document": "Economy of Israel",
+            "section": "High technology"
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          },
+          {
+            "document": "Semiconductor industry",
+            "section": "See also"
+          }
+        ]
+      },
+      "expected_page_id": "612813"
+    },
+    {
+      "expected_document": "Artificial intelligence",
+      "question": "artificial intelligence productivity labor market and economic growth",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": null,
+        "bm25_target_rank": 2,
+        "rrf_target_rank": 7,
+        "reranker_target_rank": null,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2025_En.pdf",
+            "section": null
+          }
+        ]
+      },
+      "expected_page_id": "1164"
+    }
+  ],
+  "metrics": {
+    "v1": {
+      "vector": {
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "mrr_at_10": 0.0,
+        "retrieved_page_count": 0
+      },
+      "bm25": {
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "mrr_at_10": 0.0,
+        "retrieved_page_count": 0
+      },
+      "rrf": {
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "mrr_at_10": 0.0,
+        "retrieved_page_count": 0
+      },
+      "reranker": {
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "mrr_at_10": 0.0,
+        "retrieved_page_count": 0
+      },
+      "context_hit_rate": 0.0
+    },
+    "v4": {
+      "vector": {
+        "recall_at_5": 0.8333333333333334,
+        "recall_at_10": 0.9166666666666666,
+        "mrr_at_10": 0.6277777777777778,
+        "retrieved_page_count": 11
+      },
+      "bm25": {
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 0.9166666666666666,
+        "retrieved_page_count": 12
+      },
+      "rrf": {
+        "recall_at_5": 0.9166666666666666,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 0.873015873015873,
+        "retrieved_page_count": 12
+      },
+      "reranker": {
+        "recall_at_5": 0.9166666666666666,
+        "recall_at_10": 0.9166666666666666,
+        "mrr_at_10": 0.85,
+        "retrieved_page_count": 11
+      },
+      "context_hit_rate": 1.0
+    }
+  },
+  "evaluation_note": "This is a target-document coverage test for newly added page IDs. V1 contains none of those new IDs by design, so its zero baseline is not a general corpus-quality comparison."
+}

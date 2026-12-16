@@ -1,0 +1,1294 @@
+{
+  "v1": {
+    "2": {
+      "before": [
+        "wiki_19283335_c0_s0",
+        "wiki_67340_c10_s1",
+        "wiki_69415_c1_s1",
+        "wiki_19283335_c0_s1",
+        "wiki_19283335_c1_s1"
+      ],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_19283335_c20_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 7.419919490814209
+        },
+        {
+          "id": "wiki_19283335_c26_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 4.223010540008545
+        },
+        {
+          "id": "wiki_19283335_c17_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 3.931152105331421
+        },
+        {
+          "id": "wiki_1610496_c47_s1",
+          "document": "Economic history of the United States",
+          "page": null,
+          "section": null,
+          "score": 0.1620146632194519
+        },
+        {
+          "id": "wiki_2685269_c0_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": null,
+          "score": 0.007576742209494114
+        }
+      ]
+    },
+    "3": {
+      "before": [
+        "wiki_19283335_c8_s0",
+        "wiki_19283335_c0_s0"
+      ],
+      "pool": [
+        "wiki_19283335_c8_s0",
+        "wiki_19283335_c0_s1"
+      ],
+      "top": [
+        "wiki_19283335_c8_s0",
+        "wiki_19283335_c0_s1"
+      ],
+      "sources": [
+        {
+          "id": "wiki_19283335_c8_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": -0.1693781316280365
+        },
+        {
+          "id": "wiki_19283335_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": -1.7221829891204834
+        },
+        {
+          "id": "wiki_19283335_c8_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": -2.366680145263672
+        },
+        {
+          "id": "wiki_2685269_c19_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": null,
+          "score": -2.7410457134246826
+        },
+        {
+          "id": "e0fdb42837d15aea_p1_c0_s0",
+          "document": "The Great Depression _ Federal Reserve History.pdf",
+          "page": 1,
+          "section": null,
+          "score": -3.3739116191864014
+        }
+      ]
+    },
+    "7": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_15251_c0_s0",
+          "document": "International Monetary Fund",
+          "page": null,
+          "section": null,
+          "score": 5.400557041168213
+        },
+        {
+          "id": "wiki_22024384_c3_s1",
+          "document": "International monetary system",
+          "page": null,
+          "section": null,
+          "score": 3.202430009841919
+        },
+        {
+          "id": "wiki_15251_c12_s1",
+          "document": "International Monetary Fund",
+          "page": null,
+          "section": null,
+          "score": 2.348236083984375
+        },
+        {
+          "id": "wiki_15251_c6_s1",
+          "document": "International Monetary Fund",
+          "page": null,
+          "section": null,
+          "score": 2.450932264328003
+        },
+        {
+          "id": "wiki_395888_c9_s0",
+          "document": "Bretton Woods system",
+          "page": null,
+          "section": null,
+          "score": 1.1978347301483154
+        }
+      ]
+    },
+    "8": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_36752_c0_s0",
+          "document": "World Bank Group",
+          "page": null,
+          "section": null,
+          "score": 4.1057305335998535
+        },
+        {
+          "id": "wiki_395888_c12_s1",
+          "document": "Bretton Woods system",
+          "page": null,
+          "section": null,
+          "score": 1.6579599380493164
+        },
+        {
+          "id": "wiki_38055_c2_s1",
+          "document": "Bank for International Settlements",
+          "page": null,
+          "section": null,
+          "score": 0.05323296785354614
+        },
+        {
+          "id": "c5581b2e3e24ad53_p191_c0_s0",
+          "document": "inf2008e.pdf",
+          "page": 191,
+          "section": null,
+          "score": -1.054863452911377
+        },
+        {
+          "id": "1b0ba5691223e079_p198_c0_s1",
+          "document": "1597340148.7946.pdf",
+          "page": 198,
+          "section": null,
+          "score": -1.886458158493042
+        }
+      ]
+    },
+    "9": {
+      "before": [],
+      "pool": [
+        "wiki_3606600_c0_s0"
+      ],
+      "top": [
+        "wiki_3606600_c0_s0"
+      ],
+      "sources": [
+        {
+          "id": "wiki_37412_c19_s0",
+          "document": "Gold standard",
+          "page": null,
+          "section": null,
+          "score": 8.835604667663574
+        },
+        {
+          "id": "wiki_37412_c18_s1",
+          "document": "Gold standard",
+          "page": null,
+          "section": null,
+          "score": 8.687582969665527
+        },
+        {
+          "id": "wiki_395888_c19_s1",
+          "document": "Bretton Woods system",
+          "page": null,
+          "section": null,
+          "score": 7.503597736358643
+        },
+        {
+          "id": "wiki_3606600_c0_s0",
+          "document": "Nixon shock",
+          "page": null,
+          "section": null,
+          "score": 7.44111967086792
+        },
+        {
+          "id": "wiki_3606600_c2_s1",
+          "document": "Nixon shock",
+          "page": null,
+          "section": null,
+          "score": 5.69428014755249
+        }
+      ]
+    },
+    "10": {
+      "before": [],
+      "pool": [
+        "wiki_4394388_c1_s0",
+        "wiki_4394388_c0_s1"
+      ],
+      "top": [],
+      "sources": [
+        {
+          "id": "e5ea5cab19bb2c22_p66_c0_s0",
+          "document": "WESS_2017-FullReport.pdf",
+          "page": 66,
+          "section": null,
+          "score": 4.381877422332764
+        },
+        {
+          "id": "e5ea5cab19bb2c22_p65_c0_s1",
+          "document": "WESS_2017-FullReport.pdf",
+          "page": 65,
+          "section": null,
+          "score": 2.6241016387939453
+        },
+        {
+          "id": "e5ea5cab19bb2c22_p65_c0_s0",
+          "document": "WESS_2017-FullReport.pdf",
+          "page": 65,
+          "section": null,
+          "score": 2.4666683673858643
+        },
+        {
+          "id": "wiki_3606600_c2_s1",
+          "document": "Nixon shock",
+          "page": null,
+          "section": null,
+          "score": 1.8295576572418213
+        },
+        {
+          "id": "wiki_1817091_c0_s1",
+          "document": "Petrodollar recycling",
+          "page": null,
+          "section": null,
+          "score": 1.2133586406707764
+        }
+      ]
+    },
+    "14": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_27024_c1_s1",
+          "document": "Economy of South Korea",
+          "page": null,
+          "section": null,
+          "score": 0.22622805833816528
+        },
+        {
+          "id": "wiki_27024_c2_s0",
+          "document": "Economy of South Korea",
+          "page": null,
+          "section": null,
+          "score": -0.20816288888454437
+        },
+        {
+          "id": "e5ea5cab19bb2c22_p57_c0_s0",
+          "document": "WESS_2017-FullReport.pdf",
+          "page": 57,
+          "section": null,
+          "score": -1.8524693250656128
+        },
+        {
+          "id": "wiki_27024_c3_s1",
+          "document": "Economy of South Korea",
+          "page": null,
+          "section": null,
+          "score": -2.3629653453826904
+        },
+        {
+          "id": "wiki_4311656_c10_s0",
+          "document": "Economic history of Brazil",
+          "page": null,
+          "section": null,
+          "score": -4.321413516998291
+        }
+      ]
+    },
+    "15": {
+      "before": [
+        "6d8f780491fd2a9b_p14_c0_s0",
+        "cf127c4d0e4fa298_p28_c0_s0",
+        "6d8f780491fd2a9b_p103_c0_s0",
+        "cf127c4d0e4fa298_p28_c0_s1",
+        "cf127c4d0e4fa298_p95_c0_s0"
+      ],
+      "pool": [
+        "cf127c4d0e4fa298_p28_c0_s1",
+        "cf127c4d0e4fa298_p28_c0_s0"
+      ],
+      "top": [
+        "cf127c4d0e4fa298_p28_c0_s1",
+        "cf127c4d0e4fa298_p28_c0_s0"
+      ],
+      "sources": [
+        {
+          "id": "cf127c4d0e4fa298_p28_c0_s1",
+          "document": "IMF_Argentina_Third_Review_2022.pdf",
+          "page": 28,
+          "section": null,
+          "score": 5.349846363067627
+        },
+        {
+          "id": "cf127c4d0e4fa298_p69_c0_s0",
+          "document": "IMF_Argentina_Third_Review_2022.pdf",
+          "page": 69,
+          "section": null,
+          "score": 5.349416732788086
+        },
+        {
+          "id": "6d8f780491fd2a9b_p14_c0_s0",
+          "document": "IMF_Argentina_Second_Review_2022.pdf",
+          "page": 14,
+          "section": null,
+          "score": 4.476745128631592
+        },
+        {
+          "id": "wiki_69605317_c13_s1",
+          "document": "2021–2023 inflation surge",
+          "page": null,
+          "section": null,
+          "score": 4.057126522064209
+        },
+        {
+          "id": "cf127c4d0e4fa298_p28_c0_s0",
+          "document": "IMF_Argentina_Third_Review_2022.pdf",
+          "page": 28,
+          "section": null,
+          "score": 4.660254001617432
+        }
+      ]
+    },
+    "19": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_c0_s0",
+        "wiki_19283335_c0_s1"
+      ],
+      "top": [
+        "wiki_19283335_c0_s1",
+        "wiki_19283335_c0_s0"
+      ],
+      "sources": [
+        {
+          "id": "wiki_19283335_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 4.151745796203613
+        },
+        {
+          "id": "wiki_2685269_c18_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": null,
+          "score": 2.9106788635253906
+        },
+        {
+          "id": "wiki_4577825_c20_s0",
+          "document": "Economic history of Mexico",
+          "page": null,
+          "section": null,
+          "score": 0.4574472904205322
+        },
+        {
+          "id": "wiki_2685269_c17_s1",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": null,
+          "score": 0.31631016731262207
+        },
+        {
+          "id": "wiki_19283335_c0_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": -0.32467517256736755
+        }
+      ]
+    },
+    "20": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_c0_s1"
+      ],
+      "top": [
+        "wiki_19283335_c0_s1"
+      ],
+      "sources": [
+        {
+          "id": "wiki_19283335_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 3.9724175930023193
+        },
+        {
+          "id": "wiki_19283335_c16_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 3.161350965499878
+        },
+        {
+          "id": "wiki_19283335_c16_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 2.583165168762207
+        },
+        {
+          "id": "wiki_2685269_c17_s1",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": null,
+          "score": 1.2591911554336548
+        },
+        {
+          "id": "wiki_2685269_c20_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": null,
+          "score": 0.7964889407157898
+        }
+      ]
+    },
+    "21": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_c0_s0"
+      ],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_31741_c21_s1",
+          "document": "Unemployment",
+          "page": null,
+          "section": null,
+          "score": 4.5155463218688965
+        },
+        {
+          "id": "wiki_19283335_c24_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 4.177676677703857
+        },
+        {
+          "id": "wiki_1610496_c50_s1",
+          "document": "Economic history of the United States",
+          "page": null,
+          "section": null,
+          "score": 3.861175298690796
+        },
+        {
+          "id": "wiki_2685269_c5_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": null,
+          "score": 3.650965929031372
+        },
+        {
+          "id": "wiki_24292743_c0_s0",
+          "document": "1973–1975 recession",
+          "page": null,
+          "section": null,
+          "score": 2.0745487213134766
+        }
+      ]
+    },
+    "23": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "e2a21df8c0e81750_p9_c0_s0",
+          "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+          "page": 9,
+          "section": null,
+          "score": 0.23041991889476776
+        },
+        {
+          "id": "e2a21df8c0e81750_p26_c0_s0",
+          "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+          "page": 26,
+          "section": null,
+          "score": -0.7962159514427185
+        },
+        {
+          "id": "wiki_26267738_c1_s1",
+          "document": "Economic and Monetary Union of the European Union",
+          "page": null,
+          "section": null,
+          "score": -0.9253367781639099
+        },
+        {
+          "id": "e2a21df8c0e81750_p12_c0_s0",
+          "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+          "page": 12,
+          "section": null,
+          "score": -1.586748480796814
+        },
+        {
+          "id": "0a91212a6c8b8901_p165_c0_s0",
+          "document": "inf2007e.pdf",
+          "page": 165,
+          "section": null,
+          "score": -4.312258720397949
+        }
+      ]
+    },
+    "25": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_c12_s0"
+      ],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_939599_c0_s1",
+          "document": "1998–2002 Argentine great depression",
+          "page": null,
+          "section": null,
+          "score": 0.1707531213760376
+        },
+        {
+          "id": "wiki_19283335_c16_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": 0.11024569720029831
+        },
+        {
+          "id": "bbedb6c434c4333f_p10_c0_s0",
+          "document": "WESP2021_FullReport.pdf",
+          "page": 10,
+          "section": null,
+          "score": -0.2667728066444397
+        },
+        {
+          "id": "wiki_19283335_c14_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": -1.3211301565170288
+        },
+        {
+          "id": "wiki_19283335_c0_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": null,
+          "score": -1.2919976711273193
+        }
+      ]
+    },
+    "27": {
+      "before": [
+        "e5ea5cab19bb2c22_p66_c0_s0",
+        "wiki_24292743_c4_s0",
+        "9840a2e2ec3e02ba_p1_c1_s0",
+        "wiki_244180_c17_s0",
+        "9840a2e2ec3e02ba_p2_c0_s1"
+      ],
+      "pool": [
+        "9840a2e2ec3e02ba_p2_c0_s0"
+      ],
+      "top": [],
+      "sources": [
+        {
+          "id": "9840a2e2ec3e02ba_p2_c0_s1",
+          "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+          "page": 2,
+          "section": null,
+          "score": 5.2516188621521
+        },
+        {
+          "id": "wiki_244180_c17_s0",
+          "document": "1973 oil crisis",
+          "page": null,
+          "section": null,
+          "score": 4.95431661605835
+        },
+        {
+          "id": "wiki_244180_c10_s1",
+          "document": "1973 oil crisis",
+          "page": null,
+          "section": null,
+          "score": 3.731062650680542
+        },
+        {
+          "id": "wiki_24292743_c4_s0",
+          "document": "1973–1975 recession",
+          "page": null,
+          "section": null,
+          "score": 4.337040901184082
+        },
+        {
+          "id": "9840a2e2ec3e02ba_p1_c1_s0",
+          "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+          "page": 1,
+          "section": null,
+          "score": 2.834198236465454
+        }
+      ]
+    }
+  },
+  "v2": {
+    "2": {
+      "before": [
+        "wiki_19283335_s0_c0_s0",
+        "wiki_67340_s10_c0_s1",
+        "wiki_19283335_s33_c0_s0",
+        "wiki_67340_s10_c0_s0",
+        "wiki_19283335_s0_c0_s1"
+      ],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_19283335_s33_c0_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": 33,
+          "score": 5.408140659332275
+        },
+        {
+          "id": "wiki_19283335_s38_c0_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": 38,
+          "score": 4.469992160797119
+        },
+        {
+          "id": "wiki_33643110_s18_c0_s0",
+          "document": "Economic history of the United Kingdom",
+          "page": null,
+          "section": 18,
+          "score": 4.2236762046813965
+        },
+        {
+          "id": "wiki_19283335_s56_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": 56,
+          "score": 3.713291883468628
+        },
+        {
+          "id": "wiki_67340_s10_c0_s0",
+          "document": "Economic history of Argentina",
+          "page": null,
+          "section": 10,
+          "score": 3.1088311672210693
+        }
+      ]
+    },
+    "3": {
+      "before": [
+        "wiki_19283335_s12_c0_s0",
+        "wiki_19283335_s0_c0_s0",
+        "wiki_24854552_s0_c0_s0"
+      ],
+      "pool": [
+        "wiki_19283335_s12_c0_s0",
+        "wiki_19283335_s0_c0_s1"
+      ],
+      "top": [
+        "wiki_19283335_s12_c0_s0",
+        "wiki_19283335_s0_c0_s1"
+      ],
+      "sources": [
+        {
+          "id": "wiki_19283335_s12_c0_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": 12,
+          "score": 1.801536202430725
+        },
+        {
+          "id": "wiki_7881361_s70_c0_s0",
+          "document": "History of economic thought",
+          "page": null,
+          "section": 70,
+          "score": -1.7314248085021973
+        },
+        {
+          "id": "wiki_19283335_s0_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": 0,
+          "score": -1.9113988876342773
+        },
+        {
+          "id": "wiki_2685269_s19_c0_s1",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": 19,
+          "score": -3.0533995628356934
+        },
+        {
+          "id": "wiki_19283335_s52_c0_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": 52,
+          "score": -3.2594125270843506
+        }
+      ]
+    },
+    "7": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_395888_s12_c0_s0",
+          "document": "Bretton Woods system",
+          "page": null,
+          "section": 12,
+          "score": 6.493036270141602
+        },
+        {
+          "id": "wiki_15251_s0_c0_s0",
+          "document": "International Monetary Fund",
+          "page": null,
+          "section": 0,
+          "score": 5.4464430809021
+        },
+        {
+          "id": "wiki_15251_s11_c0_s0",
+          "document": "International Monetary Fund",
+          "page": null,
+          "section": 11,
+          "score": 2.9141533374786377
+        },
+        {
+          "id": "wiki_22024384_s0_c0_s0",
+          "document": "International monetary system",
+          "page": null,
+          "section": 0,
+          "score": 2.756359100341797
+        },
+        {
+          "id": "wiki_193778_s1_c0_s1",
+          "document": "Bretton Woods Conference",
+          "page": null,
+          "section": 1,
+          "score": 1.7599287033081055
+        }
+      ]
+    },
+    "8": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_395888_s18_c0_s0",
+          "document": "Bretton Woods system",
+          "page": null,
+          "section": 18,
+          "score": 5.353748798370361
+        },
+        {
+          "id": "wiki_36752_s0_c0_s0",
+          "document": "World Bank Group",
+          "page": null,
+          "section": 0,
+          "score": 4.015720844268799
+        },
+        {
+          "id": "wiki_38055_s3_c0_s1",
+          "document": "Bank for International Settlements",
+          "page": null,
+          "section": 3,
+          "score": 0.9655988812446594
+        },
+        {
+          "id": "c5581b2e3e24ad53_p191_c0_s0",
+          "document": "inf2008e.pdf",
+          "page": 191,
+          "section": null,
+          "score": -1.054863452911377
+        },
+        {
+          "id": "1b0ba5691223e079_p198_c0_s1",
+          "document": "1597340148.7946.pdf",
+          "page": 198,
+          "section": null,
+          "score": -1.886458158493042
+        }
+      ]
+    },
+    "9": {
+      "before": [],
+      "pool": [
+        "wiki_3606600_s0_c0_s0"
+      ],
+      "top": [
+        "wiki_3606600_s0_c0_s0"
+      ],
+      "sources": [
+        {
+          "id": "wiki_37412_s22_c0_s1",
+          "document": "Gold standard",
+          "page": null,
+          "section": 22,
+          "score": 9.244490623474121
+        },
+        {
+          "id": "wiki_395888_s30_c0_s0",
+          "document": "Bretton Woods system",
+          "page": null,
+          "section": 30,
+          "score": 8.051729202270508
+        },
+        {
+          "id": "wiki_3606600_s0_c0_s0",
+          "document": "Nixon shock",
+          "page": null,
+          "section": 0,
+          "score": 7.413602352142334
+        },
+        {
+          "id": "wiki_3606600_s4_c0_s0",
+          "document": "Nixon shock",
+          "page": null,
+          "section": 4,
+          "score": 7.394622802734375
+        },
+        {
+          "id": "wiki_3606600_s8_c0_s0",
+          "document": "Nixon shock",
+          "page": null,
+          "section": 8,
+          "score": 5.429819583892822
+        }
+      ]
+    },
+    "10": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "e5ea5cab19bb2c22_p66_c0_s0",
+          "document": "WESS_2017-FullReport.pdf",
+          "page": 66,
+          "section": null,
+          "score": 4.3818793296813965
+        },
+        {
+          "id": "wiki_3606600_s8_c0_s0",
+          "document": "Nixon shock",
+          "page": null,
+          "section": 8,
+          "score": 3.080563545227051
+        },
+        {
+          "id": "e5ea5cab19bb2c22_p65_c0_s1",
+          "document": "WESS_2017-FullReport.pdf",
+          "page": 65,
+          "section": null,
+          "score": 2.6241016387939453
+        },
+        {
+          "id": "e5ea5cab19bb2c22_p65_c0_s0",
+          "document": "WESS_2017-FullReport.pdf",
+          "page": 65,
+          "section": null,
+          "score": 2.466670274734497
+        },
+        {
+          "id": "wiki_1817091_s3_c0_s0",
+          "document": "Petrodollar recycling",
+          "page": null,
+          "section": 3,
+          "score": 1.9562020301818848
+        }
+      ]
+    },
+    "14": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_27024_s3_c0_s1",
+          "document": "Economy of South Korea",
+          "page": null,
+          "section": 3,
+          "score": 0.29349276423454285
+        },
+        {
+          "id": "wiki_27024_s3_c0_s0",
+          "document": "Economy of South Korea",
+          "page": null,
+          "section": 3,
+          "score": 0.3439894914627075
+        },
+        {
+          "id": "wiki_27024_s8_c0_s0",
+          "document": "Economy of South Korea",
+          "page": null,
+          "section": 8,
+          "score": -0.8569432497024536
+        },
+        {
+          "id": "wiki_495103_s28_c0_s1",
+          "document": "Economic history of Japan",
+          "page": null,
+          "section": 28,
+          "score": -3.987156629562378
+        },
+        {
+          "id": "10068e5b110eeb3b_p290_c0_s0",
+          "document": "InfAnual_Ing_2020.pdf",
+          "page": 290,
+          "section": null,
+          "score": -5.696949481964111
+        }
+      ]
+    },
+    "15": {
+      "before": [
+        "6d8f780491fd2a9b_p14_c0_s0",
+        "cf127c4d0e4fa298_p28_c0_s0",
+        "6d8f780491fd2a9b_p103_c0_s0",
+        "cf127c4d0e4fa298_p28_c0_s1",
+        "cf127c4d0e4fa298_p95_c0_s0"
+      ],
+      "pool": [
+        "cf127c4d0e4fa298_p28_c0_s1",
+        "cf127c4d0e4fa298_p28_c0_s0"
+      ],
+      "top": [
+        "cf127c4d0e4fa298_p28_c0_s1",
+        "cf127c4d0e4fa298_p28_c0_s0"
+      ],
+      "sources": [
+        {
+          "id": "cf127c4d0e4fa298_p28_c0_s1",
+          "document": "IMF_Argentina_Third_Review_2022.pdf",
+          "page": 28,
+          "section": null,
+          "score": 5.349846363067627
+        },
+        {
+          "id": "cf127c4d0e4fa298_p69_c0_s0",
+          "document": "IMF_Argentina_Third_Review_2022.pdf",
+          "page": 69,
+          "section": null,
+          "score": 5.349416732788086
+        },
+        {
+          "id": "6d8f780491fd2a9b_p14_c0_s0",
+          "document": "IMF_Argentina_Second_Review_2022.pdf",
+          "page": 14,
+          "section": null,
+          "score": 4.476743221282959
+        },
+        {
+          "id": "cf127c4d0e4fa298_p28_c0_s0",
+          "document": "IMF_Argentina_Third_Review_2022.pdf",
+          "page": 28,
+          "section": null,
+          "score": 4.660254001617432
+        },
+        {
+          "id": "wiki_69605317_s23_c0_s0",
+          "document": "2021–2023 inflation surge",
+          "page": null,
+          "section": 23,
+          "score": 3.5897176265716553
+        }
+      ]
+    },
+    "19": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_s0_c0_s0",
+        "wiki_19283335_s0_c0_s1"
+      ],
+      "top": [
+        "wiki_19283335_s0_c0_s1",
+        "wiki_19283335_s0_c0_s0"
+      ],
+      "sources": [
+        {
+          "id": "wiki_19283335_s0_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": 0,
+          "score": 4.277881145477295
+        },
+        {
+          "id": "wiki_2685269_s21_c0_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": 21,
+          "score": 1.226715087890625
+        },
+        {
+          "id": "wiki_4577825_s13_c1_s0",
+          "document": "Economic history of Mexico",
+          "page": null,
+          "section": 13,
+          "score": 0.772447943687439
+        },
+        {
+          "id": "wiki_4577825_s13_c0_s1",
+          "document": "Economic history of Mexico",
+          "page": null,
+          "section": 13,
+          "score": 0.6067880988121033
+        },
+        {
+          "id": "wiki_19283335_s0_c0_s0",
+          "document": "Great Depression",
+          "page": null,
+          "section": 0,
+          "score": -0.3186933994293213
+        }
+      ]
+    },
+    "20": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_s0_c0_s1"
+      ],
+      "top": [
+        "wiki_19283335_s0_c0_s1"
+      ],
+      "sources": [
+        {
+          "id": "wiki_19283335_s0_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": 0,
+          "score": 3.9067347049713135
+        },
+        {
+          "id": "wiki_4577825_s13_c1_s0",
+          "document": "Economic history of Mexico",
+          "page": null,
+          "section": 13,
+          "score": 0.8960704803466797
+        },
+        {
+          "id": "wiki_4577825_s13_c0_s1",
+          "document": "Economic history of Mexico",
+          "page": null,
+          "section": 13,
+          "score": 0.2693862318992615
+        },
+        {
+          "id": "wiki_19283335_s57_c1_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": 57,
+          "score": 0.9915755391120911
+        },
+        {
+          "id": "wiki_2685269_s25_c0_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": 25,
+          "score": 0.10145269334316254
+        }
+      ]
+    },
+    "21": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_s0_c0_s0"
+      ],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_31741_s34_c0_s0",
+          "document": "Unemployment",
+          "page": null,
+          "section": 34,
+          "score": 5.484744548797607
+        },
+        {
+          "id": "wiki_1610496_s103_c0_s1",
+          "document": "Economic history of the United States",
+          "page": null,
+          "section": 103,
+          "score": 4.318302154541016
+        },
+        {
+          "id": "wiki_19283335_s57_c1_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": 57,
+          "score": 4.283680438995361
+        },
+        {
+          "id": "wiki_2685269_s7_c0_s0",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": 7,
+          "score": 4.233099460601807
+        },
+        {
+          "id": "wiki_33643110_s36_c0_s1",
+          "document": "Economic history of the United Kingdom",
+          "page": null,
+          "section": 36,
+          "score": 3.7987678050994873
+        }
+      ]
+    },
+    "23": {
+      "before": [],
+      "pool": [],
+      "top": [],
+      "sources": [
+        {
+          "id": "wiki_184391_s2_c0_s0",
+          "document": "Eurozone",
+          "page": null,
+          "section": 2,
+          "score": 3.9583048820495605
+        },
+        {
+          "id": "e2a21df8c0e81750_p9_c0_s0",
+          "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+          "page": 9,
+          "section": null,
+          "score": 0.23041991889476776
+        },
+        {
+          "id": "e2a21df8c0e81750_p26_c0_s0",
+          "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+          "page": 26,
+          "section": null,
+          "score": -0.7962159514427185
+        },
+        {
+          "id": "wiki_8459263_s18_c0_s0",
+          "document": "History of the euro",
+          "page": null,
+          "section": 18,
+          "score": -0.9327501058578491
+        },
+        {
+          "id": "e2a21df8c0e81750_p12_c0_s0",
+          "document": "Money in Spain. New historical statistics (1830–1998).pdf",
+          "page": 12,
+          "section": null,
+          "score": -1.586748480796814
+        }
+      ]
+    },
+    "25": {
+      "before": [],
+      "pool": [
+        "wiki_19283335_s19_c0_s1"
+      ],
+      "top": [
+        "wiki_19283335_s19_c0_s1"
+      ],
+      "sources": [
+        {
+          "id": "wiki_1610496_s99_c0_s0",
+          "document": "Economic history of the United States",
+          "page": null,
+          "section": 99,
+          "score": 1.6521196365356445
+        },
+        {
+          "id": "wiki_19283335_s19_c0_s1",
+          "document": "Great Depression",
+          "page": null,
+          "section": 19,
+          "score": 0.23864957690238953
+        },
+        {
+          "id": "wiki_939599_s1_c0_s0",
+          "document": "1998–2002 Argentine great depression",
+          "page": null,
+          "section": 1,
+          "score": -0.3651925325393677
+        },
+        {
+          "id": "wiki_939599_s12_c0_s0",
+          "document": "1998–2002 Argentine great depression",
+          "page": null,
+          "section": 12,
+          "score": -0.8654789328575134
+        },
+        {
+          "id": "wiki_2685269_s5_c0_s1",
+          "document": "Great Depression in the United States",
+          "page": null,
+          "section": 5,
+          "score": -0.7108147740364075
+        }
+      ]
+    },
+    "27": {
+      "before": [
+        "e5ea5cab19bb2c22_p66_c0_s0",
+        "wiki_24292743_s7_c0_s0",
+        "wiki_244180_s19_c0_s0",
+        "9840a2e2ec3e02ba_p1_c1_s0",
+        "9840a2e2ec3e02ba_p2_c0_s1"
+      ],
+      "pool": [
+        "9840a2e2ec3e02ba_p2_c0_s0"
+      ],
+      "top": [],
+      "sources": [
+        {
+          "id": "9840a2e2ec3e02ba_p2_c0_s1",
+          "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+          "page": 2,
+          "section": null,
+          "score": 5.251618385314941
+        },
+        {
+          "id": "wiki_244180_s19_c0_s0",
+          "document": "1973 oil crisis",
+          "page": null,
+          "section": 19,
+          "score": 4.249253749847412
+        },
+        {
+          "id": "wiki_244180_s32_c0_s0",
+          "document": "1973 oil crisis",
+          "page": null,
+          "section": 32,
+          "score": 3.8946290016174316
+        },
+        {
+          "id": "wiki_244180_s13_c0_s0",
+          "document": "1973 oil crisis",
+          "page": null,
+          "section": 13,
+          "score": 3.020085334777832
+        },
+        {
+          "id": "9840a2e2ec3e02ba_p1_c1_s0",
+          "document": "Oil Shock of 1973-74 _ Federal Reserve History.pdf",
+          "page": 1,
+          "section": null,
+          "score": 2.834198236465454
+        }
+      ]
+    }
+  }
+}

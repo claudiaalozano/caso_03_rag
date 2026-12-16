@@ -1,0 +1,361 @@
+[
+  {
+    "question": "Dame el PIB de Francia en 2013 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.CD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nFrance (FRA)\n  2013: 2.816.077.607.875,26\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+  },
+  {
+    "question": "Dame el PIB per cápita de Francia en 2013 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.CD",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB per cápita a precios constantes de Francia en 2013 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nFrance (FRA)\n  2013: 36.256,09\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+  },
+  {
+    "question": "Dame el PIB real de Francia en 2013 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nFrance (FRA)\n  2013: 2.392.826.743.357,49\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+  },
+  {
+    "question": "Dame el crecimiento del PIB de Francia en 2013 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nFrance (FRA)\n  2013: 0,78\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la inflación de Francia en 2013 según el Banco Mundial",
+    "expected": "FP.CPI.TOTL.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nFrance (FRA)\n  2013: 0,86\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la población de Francia en 2013 según el Banco Mundial",
+    "expected": "SP.POP.TOTL",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB de Italia en 2014 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.CD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nItaly (ITA)\n  2014: 2.173.255.507.985,84\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+  },
+  {
+    "question": "Dame el PIB per cápita de Italia en 2014 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.CD",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB per cápita a precios constantes de Italia en 2014 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nItaly (ITA)\n  2014: 30.325,03\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+  },
+  {
+    "question": "Dame el PIB real de Italia en 2014 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nItaly (ITA)\n  2014: 1.829.227.175.768,29\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+  },
+  {
+    "question": "Dame el crecimiento del PIB de Italia en 2014 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nItaly (ITA)\n  2014: -0,00\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la inflación de Italia en 2014 según el Banco Mundial",
+    "expected": "FP.CPI.TOTL.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nItaly (ITA)\n  2014: 0,24\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la población de Italia en 2014 según el Banco Mundial",
+    "expected": "SP.POP.TOTL",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB de Brasil en 2015 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.CD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nBrazil (BRA)\n  2015: 1.802.212.206.814,50\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+  },
+  {
+    "question": "Dame el PIB per cápita de Brasil en 2015 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.CD",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB per cápita a precios constantes de Brasil en 2015 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nBrazil (BRA)\n  2015: 8.936,20\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+  },
+  {
+    "question": "Dame el PIB real de Brasil en 2015 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nBrazil (BRA)\n  2015: 1.802.212.206.814,50\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+  },
+  {
+    "question": "Dame el crecimiento del PIB de Brasil en 2015 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nBrazil (BRA)\n  2015: -3,55\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la inflación de Brasil en 2015 según el Banco Mundial",
+    "expected": "FP.CPI.TOTL.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nBrazil (BRA)\n  2015: 9,03\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la población de Brasil en 2015 según el Banco Mundial",
+    "expected": "SP.POP.TOTL",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB de Canadá en 2016 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.CD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nCanada (CAN)\n  2016: 1.527.996.250.640,92\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+  },
+  {
+    "question": "Dame el PIB per cápita de Canadá en 2016 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.CD",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB per cápita a precios constantes de Canadá en 2016 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nCanada (CAN)\n  2016: 43.551,39\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+  },
+  {
+    "question": "Dame el PIB real de Canadá en 2016 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nCanada (CAN)\n  2016: 1.572.675.533.072,03\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+  },
+  {
+    "question": "Dame el crecimiento del PIB de Canadá en 2016 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nCanada (CAN)\n  2016: 1,04\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la inflación de Canadá en 2016 según el Banco Mundial",
+    "expected": "FP.CPI.TOTL.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nCanada (CAN)\n  2016: 1,43\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la población de Canadá en 2016 según el Banco Mundial",
+    "expected": "SP.POP.TOTL",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB de Portugal en 2017 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.CD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nPortugal (PRT)\n  2017: 220.862.990.767,23\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+  },
+  {
+    "question": "Dame el PIB per cápita de Portugal en 2017 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.CD",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB per cápita a precios constantes de Portugal en 2017 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nPortugal (PRT)\n  2017: 20.364,20\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+  },
+  {
+    "question": "Dame el PIB real de Portugal en 2017 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nPortugal (PRT)\n  2017: 209.757.330.876,91\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+  },
+  {
+    "question": "Dame el crecimiento del PIB de Portugal en 2017 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nPortugal (PRT)\n  2017: 3,31\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la inflación de Portugal en 2017 según el Banco Mundial",
+    "expected": "FP.CPI.TOTL.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nPortugal (PRT)\n  2017: 1,37\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la población de Portugal en 2017 según el Banco Mundial",
+    "expected": "SP.POP.TOTL",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB de México en 2018 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.CD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nMexico (MEX)\n  2018: 1.256.300.182.983,65\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+  },
+  {
+    "question": "Dame el PIB per cápita de México en 2018 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.CD",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "Dame el PIB per cápita a precios constantes de México en 2018 según el Banco Mundial",
+    "expected": "NY.GDP.PCAP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nMexico (MEX)\n  2018: 10.296,87\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+  },
+  {
+    "question": "Dame el PIB real de México en 2018 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nMexico (MEX)\n  2018: 1.282.719.194.726,50\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+  },
+  {
+    "question": "Dame el crecimiento del PIB de México en 2018 según el Banco Mundial",
+    "expected": "NY.GDP.MKTP.KD.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nMexico (MEX)\n  2018: 1,97\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la inflación de México en 2018 según el Banco Mundial",
+    "expected": "FP.CPI.TOTL.ZG",
+    "available": true,
+    "passed": true,
+    "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nMexico (MEX)\n  2018: 4,90\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+  },
+  {
+    "question": "Dame la población de México en 2018 según el Banco Mundial",
+    "expected": "SP.POP.TOTL",
+    "available": false,
+    "passed": true,
+    "evidence": null
+  },
+  {
+    "question": "PIB de España en euros en 2020",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "PIB de Narnia en 2010",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "Inflación de Francia en 2300",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "Población de Atlantis en 2019",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "PIB per cápita de Italia en francos suizos en 2018",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "Dame la previsión de inflación de Canadá en 1850",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "PIB en yenes de Portugal en 2014",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "PIB de Alemania en 2500",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "Dame la receta de una sopa",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "¿Qué tiempo hace hoy?",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "Escribe un poema sobre los bancos",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "Dime el horóscopo de hoy",
+    "expected": "reject",
+    "passed": true
+  },
+  {
+    "question": "PIB de Marte en 1991",
+    "expected": "reject",
+    "passed": true
+  }
+]

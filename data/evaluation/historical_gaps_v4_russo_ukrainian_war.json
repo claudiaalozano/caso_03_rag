@@ -1,0 +1,109 @@
+{
+  "claude_calls": 0,
+  "v1_collection": "economic_history_e5_v1",
+  "v4_collection": "economic_history_e5_v4_experimental",
+  "questions": [
+    {
+      "expected_document": "Russo-Ukrainian war (2022–present)",
+      "question": "Russo-Ukrainian war economic consequences energy trade and sanctions",
+      "v1": {
+        "vector_target_rank": null,
+        "bm25_target_rank": null,
+        "rrf_target_rank": null,
+        "reranker_target_rank": null,
+        "context_has_target": false,
+        "top10": [
+          {
+            "document": "Economic history of the Russian Federation",
+            "section": null
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          },
+          {
+            "document": "COVID-19 recession",
+            "section": null
+          },
+          {
+            "document": "Globalization",
+            "section": null
+          },
+          {
+            "document": "WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf",
+            "section": null
+          },
+          {
+            "document": "Economic history of the Russian Federation",
+            "section": null
+          },
+          {
+            "document": "Economic history of Italy",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2022_En.pdf",
+            "section": null
+          },
+          {
+            "document": "COVID-19 recession",
+            "section": null
+          },
+          {
+            "document": "InfAnual_2022_En.pdf",
+            "section": null
+          }
+        ]
+      },
+      "v4": {
+        "vector_target_rank": 6,
+        "bm25_target_rank": 1,
+        "rrf_target_rank": 1,
+        "reranker_target_rank": 1,
+        "context_has_target": true,
+        "top10": [
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Russia"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Energy infrastructure"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "International reactions"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Energy infrastructure"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Others and sanction evasions"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": null
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Ukraine"
+          },
+          {
+            "document": "1597340148.7946.pdf",
+            "section": null
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Russia"
+          },
+          {
+            "document": "Russo-Ukrainian war (2022–present)",
+            "section": "Ukrainian revolution"
+          }
+        ]
+      }
+    }
+  ]
+}

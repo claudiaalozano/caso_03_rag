@@ -243,6 +243,10 @@ def detect_indicator(question):
     # 6. Crecimiento del PIB real.
     growth_terms = [
         "crecimiento",
+        "crecio el pib",
+        "cayo el pib",
+        "aumento el pib",
+        "disminuyo el pib",
         "tasa de crecimiento",
         "variacion del pib",
         "growth"

@@ -1,5 +1,6 @@
 """Compara el recuperador documental de producción sin inicializar el generador."""
 import ast
+import importlib.util
 import json
 import os
 import re
@@ -40,7 +41,10 @@ QUESTIONS = [
 def production():
     # Cargar las definiciones originales, omitiendo los efectos de importar el módulo
     # (clientes de Claude y Chroma, variables de entorno y capa de consultas SQL).
-    env = dict(re=re, unicodedata=unicodedata, lru_cache=lru_cache, DEBUG=False)
+    spec = importlib.util.spec_from_file_location('hybrid', ROOT / 'src/hybrid.py')
+    hybrid = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(hybrid)
+    env = dict(re=re, unicodedata=unicodedata, lru_cache=lru_cache, DEBUG=False, hybrid=hybrid)
     for filename in ("consultas_un_accounts.py", "rag_documental.py"):
         path = ROOT / "src" / filename
         tree = ast.parse(path.read_text(encoding="utf-8-sig"))
@@ -80,7 +84,7 @@ def trial(env, question):
         raise ValueError("Selección distinta de la de producción")
     queries = list(dict.fromkeys([question, env["english_query"](question)]))
     # El 1.0 de un candidato exclusivamente léxico es un marcador, no una distancia.
-    lexical = [r for r in top if not r["rrf_score"]]
+    lexical = [r for r in top if 'vector' not in r['ranks']]
     if lexical:
         q = env["embedding_model"].encode(["query: " + s for s in queries], normalize_embeddings=True)
         got = env["collection"].get(ids=[r["id"] for r in lexical], include=["embeddings"])
@@ -88,7 +92,7 @@ def trial(env, question):
             v = got["embeddings"][got["ids"].index(r["id"])]
             r["cosine_posthoc"] = float(1 - max(q @ v / np.linalg.norm(v)))
     return dict(question=question, queries=queries, countries=sorted(env["detect_target_countries"](question)),
-                dedicated=env["dedicated_document_titles"](question), context=context,
+                dedicated=[], context=context,
                 top=[r["id"] for r in top], candidates=ranked)
 
 
@@ -109,7 +113,6 @@ def run(db_dir):
         if collection.count() != count:
             raise ValueError(collection.name)
         env["collection"] = collection
-        env["document_inventory"].cache_clear()
         with (OUT / f"{version}.jsonl").open("w", encoding="utf-8") as file:
             for i, question in enumerate(QUESTIONS, 1):
                 result = trial(env, question)

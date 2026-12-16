@@ -139,8 +139,8 @@ def detectar_indicador(pregunta, indicadores):
             else "NY.GDP.PCAP.CD"
         )
 
-    elif "crecimiento del pib" in texto or \
-         "tasa de crecimiento del pib" in texto:
+    elif re.search(r"\b(?:(?:crecimiento|variacion)(?: anual)? del|"
+                   r"(?:crecio|cayo|aumento|disminuyo) el) pib\b", texto):
         codigo = "NY.GDP.MKTP.KD.ZG"
 
     elif any(x in texto for x in [
