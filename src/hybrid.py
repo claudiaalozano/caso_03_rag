@@ -187,7 +187,9 @@ def select_diverse(candidates, limit, per_document=2, per_section=1):
                 continue
             terms=set(tokens(item['text']))
             redundancy=max((len(terms&s)/max(1,len(terms|s)) for s in token_sets),default=0)
-            complement=sum(1 for t in terms if all(t not in s for s in token_sets))
+            # La bonificación debe estar acotada, incluso para bibliografías
+            # extensas con muchos nombres propios, fechas e identificadores.
+            complement=sum(1 for t in terms if all(t not in s for s in token_sets))/max(1,len(terms))
             utility=item.get('total_score',0)+.35*complement-2*redundancy
             options.append((utility,item,doc,section,terms))
         if not options:break

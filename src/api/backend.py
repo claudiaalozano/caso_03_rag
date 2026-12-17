@@ -95,9 +95,11 @@ def answer(question):
         text, selected, cited = rag.ask_rag(question)
     refusal = {"text": rag.REFUSAL, "passages": []}
     if not cited or public_text(text) != text:
+        rag.debug('Sin citas aprobadas' if not cited else 'Texto no publicable en Flask')
         return refusal
     validated, checked = rag.validate_citations(text, selected)
     if validated == rag.REFUSAL or checked != cited:
+        rag.debug('Las referencias finales no coinciden en Flask')
         return refusal
     passages = []
     for i, item in enumerate(selected, 1):
@@ -108,6 +110,7 @@ def answer(question):
         source = citation(meta, item["text"])
         excerpt = public_text(item["text"])
         if not source["title"] or not excerpt:
+            rag.debug('Fuente sin título o pasaje publicable:', label)
             return refusal
         passages.append({"id": label, "text": excerpt, "sources": [source],
                          "kind": meta.get("document_type", "")})

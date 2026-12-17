@@ -179,7 +179,8 @@ def bibliography_like(text):
     t = normalize(text)
     if 'references' in t[:150] or 'bibliography' in t[:150] or 'bibliografia' in t[:150]:
         return True
-    return len(re.findall(r'\b(?:19|20)\d{2}[a-z]?\)', t)) >= 8
+    years = re.findall(r'\b(?:19|20)\d{2}[a-z]?\)', t)
+    return len(years) >= 8 or (len(years) >= 4 and len(re.findall(r'\bisbn\b', t)) >= 2)
 
 
 def retrieve_multi_query(question, numeric_question=None, explanatory_question=None, *, retry=False):
@@ -524,15 +525,14 @@ def verify_documentary_answer(question, answer, selected):
     corrected, corrected_ids = validate_citations(prepare_draft(corrected.strip()), selected)
     if corrected == REFUSAL:
         debug('No se pudo rescatar una respuesta con citas válidas.')
-        return REFUSAL, set()
-
-    debug('Respuesta recortada:', corrected)
-    second = _review_documentary_answer(question, corrected, selected)
-    if second['supported'] is True:
-        return corrected, corrected_ids
-
-    debug('La versión recortada tampoco superó la revisión:',
-          second.get('reason') if second else 'respuesta del auditor inválida')
+    else:
+        debug('Respuesta recortada:', corrected)
+        second = _review_documentary_answer(question, corrected, selected)
+        if second['supported'] is True:
+            return corrected, corrected_ids
+        debug('La versión recortada tampoco superó la revisión:', second.get('reason'))
+    # También si el recorte pierde las citas, exigir una nueva afirmación
+    # con ancla literal y auditoría independiente antes de publicarla.
     if documentary:
         recovered, refs = recover_grounded_claim(question, selected)
         if refs and subqueries(question):
@@ -572,6 +572,7 @@ def generate_answer(question, selected):
     debug('Respuesta original de Claude:', answer)
     validated, _ = validate_citations(prepare_draft(answer), selected)
     if validated == REFUSAL:
+        debug('Rechazo en borrador o formato' if answer == REFUSAL else 'Citas o cifras inválidas')
         return REFUSAL, set()
     return verify_documentary_answer(question, validated, selected)
 
@@ -590,9 +591,10 @@ def draft_documentary_answer(question, context):
         )
     elif re.search(r'\b(causas?|por que|que provoco|que origino|factores)\b', q):
         focus = (
-            'Explica el origen. Empieza por el detonante o la interpretación '
-            'principal, con la cautela que corresponda. Separa los antecedentes '
-            'de lo que agravó el problema después. Omite cronologías y cotizaciones.'
+            'Si las fuentes discrepan sobre el origen, explica las interpretaciones '
+            'como tales, sin elegir una como definitiva. Distingue el inicio de '
+            'la gravedad o duración posterior en bloques separados, cada uno '
+            'con su cita. Omite mecanismos sin respaldo directo y bibliografías.'
         )
     elif re.search(r'\b(consecuencias|efectos|impacto)\b', q):
         focus = (
@@ -899,6 +901,8 @@ def ask_rag(question):
         return rejected
     docs = collect_documents(question, parts) if parts or not series else []
     selected = ([series] if series else []) + docs
+    debug('Contexto final:', [(f'F{i}', d.get('id'), d['metadata'].get('document'))
+                              for i, d in enumerate(selected, 1)])
     if not selected:
         return rejected
     prompt = question
@@ -915,6 +919,7 @@ def ask_rag(question):
         answer, cited = generate_answer(focus, selected)
         missing = 'Falta respaldo suficiente para verificar la explicación.'
     if answer == REFUSAL:
+        debug('No se obtuvo una respuesta verificada.')
         return rejected
     return answer + ('\n\n' + missing if missing else ''), selected, cited
 
