@@ -9,7 +9,6 @@ from src.embeddings import rebuild_chroma as rebuild
 from src.embeddings import generate_catalogo_e5 as additions
 from src.embeddings import generate_embeddings_v2 as base
 from src.embeddings.catalogo_inputs import prepare
-from src.ingestion import ampliar_historia as history
 from src.ingestion import fuentes_catalogo as catalog
 
 
@@ -76,7 +75,7 @@ def new_records():
 
 def combined():
     seen=set()
-    inputs={**rebuild.INPUTS,history.VECTORS:(history.ADDITIONS,)}
+    inputs={**rebuild.INPUTS,'embeddings_historia':('wikipedia_historia_adiciones.jsonl',)}
     for stream in (rebuild.records(inputs),new_records()):
         for row in stream:
             if row[0] in seen:

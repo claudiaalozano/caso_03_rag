@@ -1,36 +1,54 @@
-# Economic History AI
+# Aplicación local
 
-## Arranque desde VS Code
-
-Abre la carpeta del proyecto y ejecuta estos comandos en la terminal PowerShell de VS Code.
+Desde la raíz del proyecto, en PowerShell:
 
 ```powershell
-Set-Location C:\Dev\caso_03_rag
+.\.venv\Scripts\python.exe -m src.api.main --build historia_04 --port 8005
+```
+
+Espera a que aparezca `Running on http://127.0.0.1:8005` y abre
+http://127.0.0.1:8005/. Mantén la terminal abierta. Ctrl+C detiene el servidor.
+La carga inicial de los modelos puede tardar.
+
+Sin `--build`, la aplicación mantiene V1 y el puerto 8000 por defecto:
+
+```powershell
 .\.venv\Scripts\python.exe -m src.api.main
 ```
 
-Abre [Economic History AI](http://127.0.0.1:8000/) en Chrome. Si tenías abierta la versión anterior, recarga la pestaña. Mantén la terminal abierta y pulsa Ctrl+C para detener Flask. El servidor de desarrollo solo escucha en este equipo.
+GET /api/health muestra la colección configurada. La selección de otra base se
+hace al arrancar un proceso nuevo; no cambia el valor por defecto ni reconstruye
+colecciones. El antiguo comando `src.evaluation.inspect_rag` se sustituye por
+`src.api.main --build NOMBRE --port PUERTO`.
 
-Para instalar las dependencias de la aplicación en el entorno existente del RAG ejecuta una vez `.\.venv\Scripts\python.exe -m pip install -r requirements-app.txt`. La clave de Anthropic se carga desde el entorno o el archivo local `.env`. No la incluyas en el frontend.
+## Organización
 
-## Consultas y privacidad
+La interfaz está en `src/frontend`, el servidor en `src/api`, el motor RAG en
+`src/rag` y las consultas estadísticas en `src/economics`.
 
-- Envía con Enter. Shift+Enter añade una línea.
-- La web guarda los chats en el almacenamiento local del navegador. Otras personas con acceso al mismo perfil pueden leerlos. Si cambias de puerto, host o navegador, el historial visible cambia.
-- El servidor recibe solo la pregunta actual. Incluye país, periodo e indicador en cada consulta.
-- La primera consulta documental carga los modelos locales y crea una copia temporal privada del directorio vectorial para que Chroma no escriba en los originales. Se necesita espacio libre para la copia. Mantén el índice en reposo durante la copia y reinicia el servidor si cambia.
-- El servidor consulta la colección `economic_history_e5_v1`. Usa un máximo de cinco fragmentos después del reranking. Si faltan secciones en V1, solo muestra los encabezados que coinciden con el título, la revisión y una ubicación inequívoca del pasaje en los JSON locales.
-- Pulsa una cita para desplegar su fragmento. Los enlaces los proporciona la ficha de la fuente. Copiar una respuesta incluye las referencias y evita copiar los fragmentos extensos de la evidencia.
-- Para las cifras usa los resolutores de DuckDB en modo lectura. En consultas numéricas y mixtas la serie estadística tiene la referencia [F1]. En las mixtas, los documentos empiezan en [F2].
-- Solo con evidencia previa, el backend envía a Claude la pregunta, los textos seleccionados y sus referencias. Para verificar también envía el borrador. Cada consulta respaldada puede consumir varias llamadas de pago. No envía el historial ni los vectores.
-- El servidor comprueba referencias, cifras de la serie y validación del verificador. La revisión de significado mediante un modelo puede equivocarse. Consulta los fragmentos citados para contrastar la interpretación. Los rechazos previos a la generación no consumen llamadas de Claude.
+Para usar el motor desde Python:
 
-## API y pruebas
+```python
+from src.rag.rag_documental import ask_rag
+```
 
-`GET /api/health` indica si Flask responde y muestra el nombre de la colección configurada. La disponibilidad de los modelos y de Claude se comprueba al consultar.
+## Datos y seguridad
 
-`POST /api/question` recibe un objeto JSON con una única clave `question` y devuelve `text` y `passages`. Límite de 1.500 caracteres y 12 KiB por cuerpo JSON.
+La configuración de Anthropic se lee del entorno o del archivo local `.env`.
+La clave no se envía al navegador. Las dependencias se conservan en
+`requirements.txt`; no es necesario reinstalarlas para esta reorganización.
 
-Para probar Flask sin llamadas de pago ejecuta `.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_api.py -v`. Las pruebas usan el cliente de Flask, DuckDB real y simulaciones de la recuperación documental y de Claude.
+Las consultas utilizan DuckDB en modo lectura. Chroma se consulta sobre una
+copia temporal para evitar escrituras en las bases originales. Los modelos
+locales se cargan una vez por proceso. Claude recibe la pregunta y la evidencia
+seleccionada; la generación y la verificación pueden consumir varias llamadas
+de pago. No recibe todos los vectores.
 
-La interfaz sirve copias locales de markdown-it 15.1.0 y DOMPurify 3.5.1 con sus licencias en `frontend/vendor/`. Desactiva el HTML incrustado, los enlaces y las imágenes del Markdown. Después filtra el resultado a una lista de etiquetas sin atributos y construye las citas como botones desde las fuentes verificadas. Para probar el formato y la sanitización en Chrome ejecuta `.\.venv\Scripts\python.exe tests\check_markdown_browser.py`.
+El historial se conserva en el navegador y depende del origen, incluido el puerto.
+Cada petición contiene solo la pregunta actual. El backend no mantiene contexto
+conversacional entre preguntas.
+
+POST /api/question acepta una única clave `question`, con un máximo de 1.500
+caracteres y 12 KiB por cuerpo JSON. Las fuentes publicadas corresponden a las
+citas verificadas. La interfaz mantiene Markdown seguro y sus dependencias
+locales con licencias en `src/frontend/vendor`.

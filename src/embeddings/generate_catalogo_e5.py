@@ -7,7 +7,7 @@ from itertools import zip_longest
 import numpy as np
 
 from src.embeddings.catalogo_inputs import prepare
-from src.embeddings.generate_wikipedia_embeddings_v3 import load_base
+from src.embeddings.e5_base import load_base
 from src.ingestion import fuentes_catalogo as catalog
 from src.chunking.create_fuentes_catalogo_chunks import OUTPUT as CHUNKS
 

@@ -6,7 +6,7 @@ from pathlib import Path, PureWindowsPath
 from threading import Lock
 from urllib.parse import urlsplit
 
-from src import rag_documental as rag
+from src.rag import rag_documental as rag
 
 MAX_QUESTION = 1500
 _lock = Lock()

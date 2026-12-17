@@ -40,7 +40,7 @@ se extraen con nombres internos seguros, conservando el nombre original en el re
 
 Los documentos y las series necesitan procesamiento y validación posteriores.
 Un archivo descargado no demuestra que ya pueda responderlo el RAG. No se han modificado
-DuckDB, ChromaDB, los chunks ni la generación de Qwen3.
+DuckDB, ChromaDB ni los chunks durante la descarga.
 
 ## Pruebas ejecutadas
 
@@ -59,4 +59,19 @@ El registro contiene 272 entradas de descarga. Se han comprobado 294 archivos ú
 incluidos los CSV extraídos de los ZIP, sin archivos ausentes ni discrepancias SHA-256.
 El registro cuenta 204 TXT, 15 HTML, 28 PDF, 10 ZIP, 8 JSON, 5 CSV y 2 XLSX. Las referencias
 comparten algunos archivos y URLs, por lo que 399 no es el número de documentos nuevos.
-Las nuevas descargas aún requieren extracción e integración posteriores para ser consultables.
+Posteriormente se extrajeron y validaron 247 documentos, que generaron 9.655 chunks
+y 14.510 segmentos E5. La reconstrucción independiente `historia_04` reúne 35.665
+segmentos del corpus anterior y de esta ampliación. Las series estadísticas
+descargadas no se incorporan a DuckDB por el mero hecho de descargarlas.
+
+## Procesamiento actual
+
+Los comandos vigentes están en el README de la raíz. La aplicación se arranca con:
+
+```powershell
+python -u -m src.api.main --build historia_04 --port 8005
+```
+
+Los tests y las evaluaciones puntuales mencionados en el historial de esta guía
+se retiraron durante la limpieza del repositorio. Los validadores del pipeline
+documental se mantienen en `src/preprocessing` y `src/chunking`.

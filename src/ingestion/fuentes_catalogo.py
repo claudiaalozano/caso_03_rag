@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlsplit, urlunsplit
 
-from src.ingestion.download_wikipedia_expansion import session
+from src.ingestion.wikipedia_client import session
 
 ROOT = Path(__file__).resolve().parents[2]
 WORK = ROOT / 'data/experiments/fuentes_catalogo'

@@ -4,9 +4,9 @@ from pathlib import Path
 from flask import Flask, request
 
 from . import backend
-from src import temporal_analysis as temporal
+from src.economics import temporal_analysis as temporal
 
-FRONTEND = Path(__file__).resolve().parents[2] / "frontend"
+FRONTEND = Path(__file__).resolve().parents[1] / "frontend"
 MAX_BODY = 12 * 1024
 app = Flask(__name__, static_folder=str(FRONTEND), static_url_path="")
 app.config.update(MAX_CONTENT_LENGTH=MAX_BODY, TRUSTED_HOSTS=["localhost", "127.0.0.1"])
@@ -280,5 +280,22 @@ def visualize():
             connection.close()
 
 
-if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=8000, debug=False, use_reloader=False)
+def main():
+    import argparse
+    from .configuration import select_build
+
+    parser = argparse.ArgumentParser(description="Economic History AI · servidor Flask local")
+    parser.add_argument('--build', help="Reconstrucción independiente; por defecto utiliza V1")
+    parser.add_argument('--port', type=int, default=8000)
+    args = parser.parse_args()
+    if not 1 <= args.port <= 65535:
+        parser.error('El puerto debe estar entre 1 y 65535')
+    if args.build:
+        print('Comprobando la colección y cargando los modelos locales…', flush=True)
+        select_build(args.build)
+    print('Colección:', backend.rag.COLLECTION_NAME, flush=True)
+    app.run(host='127.0.0.1', port=args.port, debug=False, use_reloader=False)
+
+
+if __name__ == '__main__':
+    main()
