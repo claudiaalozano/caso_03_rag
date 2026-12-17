@@ -225,7 +225,6 @@ __marimo__/
 
 
 # Datos originales y procesados
-/data/raw/**
 /data/processed/**
 
 # Bases de datos generadas
