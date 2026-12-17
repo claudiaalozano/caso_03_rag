@@ -1,6 +1,7 @@
 """Genera vectores Qwen3 en lotes, sin abrir ni modificar ChromaDB."""
 import argparse
 import json
+import re
 from pathlib import Path
 
 import numpy as np
@@ -48,15 +49,17 @@ def input_records():
         print(f'{folder}: {count} segmentos', flush=True)
 
 
-def generate(rows):
+def generate(rows, device='cpu'):
     import torch
     from huggingface_hub import snapshot_download
     from sentence_transformers import SentenceTransformer
 
+    if device == 'cuda' and not torch.cuda.is_available():
+        raise RuntimeError('CUDA no está disponible en este entorno de PyTorch')
     snapshot = Path(snapshot_download(MODEL, local_files_only=True))
     torch.set_num_threads(min(6, torch.get_num_threads()))
-    print('Cargando Qwen3 en CPU…', flush=True)
-    model = SentenceTransformer(str(snapshot), device='cpu', local_files_only=True,
+    print(f'Cargando Qwen3 en {device.upper()}…', flush=True)
+    model = SentenceTransformer(str(snapshot), device=device, local_files_only=True,
                                 model_kwargs={'dtype': torch.float32})
     if model.get_embedding_dimension() != 1024:
         raise ValueError('Dimensión inesperada')
@@ -103,7 +106,7 @@ def generate(rows):
             manifest.flush()
             print(f'{first + len(batch)}/{len(rows)} segmentos', flush=True)
     pending.replace(OUT / 'manifest.jsonl')
-    summary = {'model': MODEL, 'revision': snapshot.name, 'dimension': 1024,
+    summary = {'model': MODEL, 'revision': snapshot.name, 'dimension': 1024, 'device': device,
                'normalized': True, 'count': len(rows), 'batch_size': BATCH,
                'manifest_sha256': base.digest((OUT / 'manifest.jsonl').read_bytes())}
     (OUT / 'summary.json').write_text(json.dumps(summary, indent=2), encoding='utf-8')
@@ -111,14 +114,23 @@ def generate(rows):
 
 
 def main():
+    global OUT
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--generar', action='store_true', help='Genera vectores en CPU')
+    parser.add_argument('--generar', action='store_true', help='Genera vectores')
+    parser.add_argument('--dispositivo', choices=('cpu', 'cuda'), default='cpu')
+    parser.add_argument('--salida', default='embeddings_qwen3',
+                        help='Nombre de carpeta dentro de data/processed')
     args = parser.parse_args()
+    if not re.fullmatch(r'embeddings_qwen3(?:_[a-z0-9_]+)?', args.salida):
+        parser.error('Usa embeddings_qwen3 o un sufijo con letras minúsculas, números y guiones bajos')
+    if args.dispositivo == 'cuda' and args.salida == 'embeddings_qwen3':
+        parser.error('Usa una salida independiente para CUDA, por ejemplo --salida embeddings_qwen3_gpu')
+    OUT = base.DATA / args.salida
     print('Comprobando entradas y metadatos…', flush=True)
     rows = list(input_records())
     print(f'Total de segmentos únicos: {len(rows)}', flush=True)
     if args.generar:
-        generate(rows)
+        generate(rows, device=args.dispositivo)
     else:
         print('Comprobación completada. No se han generado vectores.', flush=True)
 

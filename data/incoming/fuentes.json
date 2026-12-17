@@ -1,0 +1,3831 @@
+{
+  "proyecto": "La memoria económica · RAG de historia económica (UAX, caso 03)",
+  "descripcion": "Todas las fuentes incorporadas al corpus, con su URL de origen y fecha de descarga. Generado a partir de data/inventario_fuentes.json.",
+  "generado": "2026-12-17",
+  "totales": {
+    "archivos": 409,
+    "urls_distintas": 387,
+    "documentos": 355,
+    "archivos_de_series": 54
+  },
+  "resumen": {
+    "Wikipedia en inglés": 278,
+    "Wikipedia en español": 27,
+    "Federal Reserve History (ensayos web)": 21,
+    "Informes en PDF de organismos": 29,
+    "Banco Mundial · World Development Indicators": 30,
+    "FMI · World Economic Outlook (DataMapper)": 9,
+    "Eurostat": 8,
+    "FRED · Reserva Federal de St. Louis": 5,
+    "Maddison Project Database 2023": 1,
+    "Jordà-Schularick-Taylor Macrohistory Database": 1
+  },
+  "documentos": {
+    "wikipedia_en": {
+      "fuente": "Wikipedia en inglés",
+      "archivos": 278,
+      "enlaces": [
+        {
+          "titulo": "1973 oil crisis",
+          "url": "https://en.wikipedia.org/wiki/1973_oil_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:29",
+          "archivo_local": "data/documentos/wikipedia_en/1973-oil-crisis.txt"
+        },
+        {
+          "titulo": "1973–1975 recession",
+          "url": "https://en.wikipedia.org/wiki/1973%E2%80%931975_recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:32",
+          "archivo_local": "data/documentos/wikipedia_en/19731975-recession.txt"
+        },
+        {
+          "titulo": "1976 sterling crisis",
+          "url": "https://en.wikipedia.org/wiki/1976_sterling_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:33",
+          "archivo_local": "data/documentos/wikipedia_en/1976-imf-crisis.txt"
+        },
+        {
+          "titulo": "1979 oil crisis",
+          "url": "https://en.wikipedia.org/wiki/1979_oil_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:29",
+          "archivo_local": "data/documentos/wikipedia_en/1979-oil-crisis.txt"
+        },
+        {
+          "titulo": "1980s oil glut",
+          "url": "https://en.wikipedia.org/wiki/1980s_oil_glut",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:30",
+          "archivo_local": "data/documentos/wikipedia_en/1980s-oil-glut.txt"
+        },
+        {
+          "titulo": "1997 Asian financial crisis",
+          "url": "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:10",
+          "archivo_local": "data/documentos/wikipedia_en/1997-asian-financial-crisis.txt"
+        },
+        {
+          "titulo": "1998 Russian financial crisis",
+          "url": "https://en.wikipedia.org/wiki/1998_Russian_financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:11",
+          "archivo_local": "data/documentos/wikipedia_en/1998-russian-financial-crisis.txt"
+        },
+        {
+          "titulo": "1998–2002 Argentine great depression",
+          "url": "https://en.wikipedia.org/wiki/1998%E2%80%932002_Argentine_great_depression",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:20",
+          "archivo_local": "data/documentos/wikipedia_en/19982002-argentine-great-depression.txt"
+        },
+        {
+          "titulo": "2000s commodities boom",
+          "url": "https://en.wikipedia.org/wiki/2000s_commodities_boom",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:25",
+          "archivo_local": "data/documentos/wikipedia_en/2000s-commodities-boom.txt"
+        },
+        {
+          "titulo": "2000s United States housing bubble",
+          "url": "https://en.wikipedia.org/wiki/2000s_United_States_housing_bubble",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:26",
+          "archivo_local": "data/documentos/wikipedia_en/united-states-housing-bubble.txt"
+        },
+        {
+          "titulo": "2001 Turkish economic crisis",
+          "url": "https://en.wikipedia.org/wiki/2001_Turkish_economic_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:22",
+          "archivo_local": "data/documentos/wikipedia_en/2001-turkish-economic-crisis.txt"
+        },
+        {
+          "titulo": "2008 financial crisis",
+          "url": "https://en.wikipedia.org/wiki/2008_financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:28",
+          "archivo_local": "data/documentos/wikipedia_en/20072008-financial-crisis.txt"
+        },
+        {
+          "titulo": "2008 G20 Washington summit",
+          "url": "https://en.wikipedia.org/wiki/2008_G20_Washington_summit",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:34",
+          "archivo_local": "data/documentos/wikipedia_en/2008-g20-washington-summit.txt"
+        },
+        {
+          "titulo": "2008–2011 Icelandic financial crisis",
+          "url": "https://en.wikipedia.org/wiki/2008%E2%80%932011_Icelandic_financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:37",
+          "archivo_local": "data/documentos/wikipedia_en/20082011-icelandic-financial-crisis.txt"
+        },
+        {
+          "titulo": "2008–2014 Spanish financial crisis",
+          "url": "https://en.wikipedia.org/wiki/2008%E2%80%932014_Spanish_financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:47",
+          "archivo_local": "data/documentos/wikipedia_en/20082014-spanish-financial-crisis.txt"
+        },
+        {
+          "titulo": "2010–2014 Portuguese financial crisis",
+          "url": "https://en.wikipedia.org/wiki/2010%E2%80%932014_Portuguese_financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:46",
+          "archivo_local": "data/documentos/wikipedia_en/20102014-portuguese-financial-crisis.txt"
+        },
+        {
+          "titulo": "2012–2013 Cypriot financial crisis",
+          "url": "https://en.wikipedia.org/wiki/2012%E2%80%932013_Cypriot_financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:47",
+          "archivo_local": "data/documentos/wikipedia_en/20122013-cypriot-financial-crisis.txt"
+        },
+        {
+          "titulo": "2015–2016 Chinese stock market turbulence",
+          "url": "https://en.wikipedia.org/wiki/2015%E2%80%932016_Chinese_stock_market_turbulence",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:54",
+          "archivo_local": "data/documentos/wikipedia_en/20152016-chinese-stock-market-turbulence.txt"
+        },
+        {
+          "titulo": "2020s energy crisis",
+          "url": "https://en.wikipedia.org/wiki/2020s_energy_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:05",
+          "archivo_local": "data/documentos/wikipedia_en/20212023-global-energy-crisis.txt"
+        },
+        {
+          "titulo": "2021–2023 global supply chain crisis",
+          "url": "https://en.wikipedia.org/wiki/2021%E2%80%932023_global_supply_chain_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:03",
+          "archivo_local": "data/documentos/wikipedia_en/20212023-global-supply-chain-crisis.txt"
+        },
+        {
+          "titulo": "2021–2023 inflation surge",
+          "url": "https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation_surge",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:04",
+          "archivo_local": "data/documentos/wikipedia_en/20212023-inflation-surge.txt"
+        },
+        {
+          "titulo": "2022–2023 Russia–European Union gas dispute",
+          "url": "https://en.wikipedia.org/wiki/2022%E2%80%932023_Russia%E2%80%93European_Union_gas_dispute",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:07",
+          "archivo_local": "data/documentos/wikipedia_en/2022-russiaeuropean-union-gas-dispute.txt"
+        },
+        {
+          "titulo": "2023 United States banking crisis",
+          "url": "https://en.wikipedia.org/wiki/2023_United_States_banking_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:10",
+          "archivo_local": "data/documentos/wikipedia_en/2023-united-states-banking-crisis.txt"
+        },
+        {
+          "titulo": "Abenomics",
+          "url": "https://en.wikipedia.org/wiki/Abenomics",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:53",
+          "archivo_local": "data/documentos/wikipedia_en/abenomics.txt"
+        },
+        {
+          "titulo": "Acquisition of Credit Suisse by UBS",
+          "url": "https://en.wikipedia.org/wiki/Acquisition_of_Credit_Suisse_by_UBS",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:11",
+          "archivo_local": "data/documentos/wikipedia_en/acquisition-of-credit-suisse-by-ubs.txt"
+        },
+        {
+          "titulo": "Aftermath of World War II",
+          "url": "https://en.wikipedia.org/wiki/Aftermath_of_World_War_II",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:00",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-world-war-ii.txt"
+        },
+        {
+          "titulo": "Agricultural Adjustment Act",
+          "url": "https://en.wikipedia.org/wiki/Agricultural_Adjustment_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:51",
+          "archivo_local": "data/documentos/wikipedia_en/agricultural-adjustment-act.txt"
+        },
+        {
+          "titulo": "American International Group",
+          "url": "https://en.wikipedia.org/wiki/American_International_Group",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:31",
+          "archivo_local": "data/documentos/wikipedia_en/american-international-group.txt"
+        },
+        {
+          "titulo": "American Recovery and Reinvestment Act of 2009",
+          "url": "https://en.wikipedia.org/wiki/American_Recovery_and_Reinvestment_Act_of_2009",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:34",
+          "archivo_local": "data/documentos/wikipedia_en/american-recovery-and-reinvestment-act-of-2009.txt"
+        },
+        {
+          "titulo": "American Rescue Plan Act of 2021",
+          "url": "https://en.wikipedia.org/wiki/American_Rescue_Plan_Act_of_2021",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:03",
+          "archivo_local": "data/documentos/wikipedia_en/american-rescue-plan-act-of-2021.txt"
+        },
+        {
+          "titulo": "Argentine debt restructuring",
+          "url": "https://en.wikipedia.org/wiki/Argentine_debt_restructuring",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:21",
+          "archivo_local": "data/documentos/wikipedia_en/argentine-debt-restructuring.txt"
+        },
+        {
+          "titulo": "Austerity",
+          "url": "https://en.wikipedia.org/wiki/Austerity",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:50",
+          "archivo_local": "data/documentos/wikipedia_en/austerity.txt"
+        },
+        {
+          "titulo": "Baker Plan",
+          "url": "https://en.wikipedia.org/wiki/Baker_Plan",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:46",
+          "archivo_local": "data/documentos/wikipedia_en/baker-plan.txt"
+        },
+        {
+          "titulo": "Balance of payments",
+          "url": "https://en.wikipedia.org/wiki/Balance_of_payments",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:28",
+          "archivo_local": "data/documentos/wikipedia_en/balance-of-payments.txt"
+        },
+        {
+          "titulo": "Balcerowicz Plan",
+          "url": "https://en.wikipedia.org/wiki/Balcerowicz_Plan",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:57",
+          "archivo_local": "data/documentos/wikipedia_en/balcerowicz-plan.txt"
+        },
+        {
+          "titulo": "Bank for International Settlements",
+          "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:45",
+          "archivo_local": "data/documentos/wikipedia_en/bank-for-international-settlements.txt"
+        },
+        {
+          "titulo": "Bank run",
+          "url": "https://en.wikipedia.org/wiki/Bank_run",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:24",
+          "archivo_local": "data/documentos/wikipedia_en/bank-run.txt"
+        },
+        {
+          "titulo": "Bankruptcy of Lehman Brothers",
+          "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:31",
+          "archivo_local": "data/documentos/wikipedia_en/bankruptcy-of-lehman-brothers.txt"
+        },
+        {
+          "titulo": "Basel III",
+          "url": "https://en.wikipedia.org/wiki/Basel_III",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:42",
+          "archivo_local": "data/documentos/wikipedia_en/basel-iii.txt"
+        },
+        {
+          "titulo": "Bear Stearns",
+          "url": "https://en.wikipedia.org/wiki/Bear_Stearns",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:29",
+          "archivo_local": "data/documentos/wikipedia_en/bear-stearns.txt"
+        },
+        {
+          "titulo": "Beggar thy neighbour",
+          "url": "https://en.wikipedia.org/wiki/Beggar_thy_neighbour",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:44",
+          "archivo_local": "data/documentos/wikipedia_en/beggar-thy-neighbour.txt"
+        },
+        {
+          "titulo": "Belt and Road Initiative",
+          "url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:54",
+          "archivo_local": "data/documentos/wikipedia_en/belt-and-road-initiative.txt"
+        },
+        {
+          "titulo": "Big Bang (financial markets)",
+          "url": "https://en.wikipedia.org/wiki/Big_Bang_(financial_markets)",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:45",
+          "archivo_local": "data/documentos/wikipedia_en/big-bang-financial-markets.txt"
+        },
+        {
+          "titulo": "Black Monday (1987)",
+          "url": "https://en.wikipedia.org/wiki/Black_Monday_(1987)",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:50",
+          "archivo_local": "data/documentos/wikipedia_en/black-monday-1987.txt"
+        },
+        {
+          "titulo": "Black Wednesday",
+          "url": "https://en.wikipedia.org/wiki/Black_Wednesday",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:01",
+          "archivo_local": "data/documentos/wikipedia_en/black-wednesday.txt"
+        },
+        {
+          "titulo": "Brady Bonds",
+          "url": "https://en.wikipedia.org/wiki/Brady_Bonds",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:47",
+          "archivo_local": "data/documentos/wikipedia_en/brady-plan.txt"
+        },
+        {
+          "titulo": "Brazilian Miracle",
+          "url": "https://en.wikipedia.org/wiki/Brazilian_Miracle",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:21",
+          "archivo_local": "data/documentos/wikipedia_en/brazilian-economic-miracle.txt"
+        },
+        {
+          "titulo": "Bretton Woods Conference",
+          "url": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:01",
+          "archivo_local": "data/documentos/wikipedia_en/bretton-woods-conference.txt"
+        },
+        {
+          "titulo": "Bretton Woods system",
+          "url": "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:02",
+          "archivo_local": "data/documentos/wikipedia_en/bretton-woods-system.txt"
+        },
+        {
+          "titulo": "Brexit",
+          "url": "https://en.wikipedia.org/wiki/Brexit",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:56",
+          "archivo_local": "data/documentos/wikipedia_en/brexit.txt"
+        },
+        {
+          "titulo": "BRICS",
+          "url": "https://en.wikipedia.org/wiki/BRICS",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:24",
+          "archivo_local": "data/documentos/wikipedia_en/brics.txt"
+        },
+        {
+          "titulo": "Business cycle",
+          "url": "https://en.wikipedia.org/wiki/Business_cycle",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:20",
+          "archivo_local": "data/documentos/wikipedia_en/business-cycle.txt"
+        },
+        {
+          "titulo": "CARES Act",
+          "url": "https://en.wikipedia.org/wiki/CARES_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:00",
+          "archivo_local": "data/documentos/wikipedia_en/cares-act.txt"
+        },
+        {
+          "titulo": "Causes of the Great Depression",
+          "url": "https://en.wikipedia.org/wiki/Causes_of_the_Great_Depression",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:40",
+          "archivo_local": "data/documentos/wikipedia_en/causes-of-the-great-depression.txt"
+        },
+        {
+          "titulo": "Causes of the Great Recession",
+          "url": "https://en.wikipedia.org/wiki/Causes_of_the_Great_Recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:23",
+          "archivo_local": "data/documentos/wikipedia_en/causes-of-the-great-recession.txt"
+        },
+        {
+          "titulo": "Central bank",
+          "url": "https://en.wikipedia.org/wiki/Central_bank",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:21",
+          "archivo_local": "data/documentos/wikipedia_en/central-bank.txt"
+        },
+        {
+          "titulo": "Chicago Boys",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Boys",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:36",
+          "archivo_local": "data/documentos/wikipedia_en/chicago-boys.txt"
+        },
+        {
+          "titulo": "China and the World Trade Organization",
+          "url": "https://en.wikipedia.org/wiki/China_and_the_World_Trade_Organization",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:22",
+          "archivo_local": "data/documentos/wikipedia_en/china-and-the-world-trade-organization.txt"
+        },
+        {
+          "titulo": "China shock",
+          "url": "https://en.wikipedia.org/wiki/China_shock",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:22",
+          "archivo_local": "data/documentos/wikipedia_en/china-shock.txt"
+        },
+        {
+          "titulo": "China–United States trade war",
+          "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:57",
+          "archivo_local": "data/documentos/wikipedia_en/chinaunited-states-trade-war.txt"
+        },
+        {
+          "titulo": "Collapse of Silicon Valley Bank",
+          "url": "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:10",
+          "archivo_local": "data/documentos/wikipedia_en/collapse-of-silicon-valley-bank.txt"
+        },
+        {
+          "titulo": "Collateralized debt obligation",
+          "url": "https://en.wikipedia.org/wiki/Collateralized_debt_obligation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:40",
+          "archivo_local": "data/documentos/wikipedia_en/collateralized-debt-obligation.txt"
+        },
+        {
+          "titulo": "Collectivization in the Soviet Union",
+          "url": "https://en.wikipedia.org/wiki/Collectivization_in_the_Soviet_Union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:58",
+          "archivo_local": "data/documentos/wikipedia_en/collectivization-in-the-soviet-union.txt"
+        },
+        {
+          "titulo": "Comecon",
+          "url": "https://en.wikipedia.org/wiki/Comecon",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:17",
+          "archivo_local": "data/documentos/wikipedia_en/comecon.txt"
+        },
+        {
+          "titulo": "Commodity Futures Modernization Act of 2000",
+          "url": "https://en.wikipedia.org/wiki/Commodity_Futures_Modernization_Act_of_2000",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:14",
+          "archivo_local": "data/documentos/wikipedia_en/commodity-futures-modernization-act-of-2000.txt"
+        },
+        {
+          "titulo": "Corralito",
+          "url": "https://en.wikipedia.org/wiki/Corralito",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:20",
+          "archivo_local": "data/documentos/wikipedia_en/corralito.txt"
+        },
+        {
+          "titulo": "COVID-19 recession",
+          "url": "https://en.wikipedia.org/wiki/COVID-19_recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:59",
+          "archivo_local": "data/documentos/wikipedia_en/covid-19-recession.txt"
+        },
+        {
+          "titulo": "Credit default swap",
+          "url": "https://en.wikipedia.org/wiki/Credit_default_swap",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:41",
+          "archivo_local": "data/documentos/wikipedia_en/credit-default-swap.txt"
+        },
+        {
+          "titulo": "Creditanstalt",
+          "url": "https://en.wikipedia.org/wiki/Creditanstalt",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:43",
+          "archivo_local": "data/documentos/wikipedia_en/creditanstalt.txt"
+        },
+        {
+          "titulo": "Currency crisis",
+          "url": "https://en.wikipedia.org/wiki/Currency_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:26",
+          "archivo_local": "data/documentos/wikipedia_en/currency-crisis.txt"
+        },
+        {
+          "titulo": "Dawes Plan",
+          "url": "https://en.wikipedia.org/wiki/Dawes_Plan",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:37",
+          "archivo_local": "data/documentos/wikipedia_en/dawes-plan.txt"
+        },
+        {
+          "titulo": "Decolonization",
+          "url": "https://en.wikipedia.org/wiki/Decolonization",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:24",
+          "archivo_local": "data/documentos/wikipedia_en/decolonization.txt"
+        },
+        {
+          "titulo": "Deflation",
+          "url": "https://en.wikipedia.org/wiki/Deflation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:17",
+          "archivo_local": "data/documentos/wikipedia_en/deflation.txt"
+        },
+        {
+          "titulo": "Deng Xiaoping",
+          "url": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:38",
+          "archivo_local": "data/documentos/wikipedia_en/deng-xiaoping.txt"
+        },
+        {
+          "titulo": "Dependency theory",
+          "url": "https://en.wikipedia.org/wiki/Dependency_theory",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:19",
+          "archivo_local": "data/documentos/wikipedia_en/dependency-theory.txt"
+        },
+        {
+          "titulo": "Deutsche Mark",
+          "url": "https://en.wikipedia.org/wiki/Deutsche_Mark",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:12",
+          "archivo_local": "data/documentos/wikipedia_en/deutsche-mark.txt"
+        },
+        {
+          "titulo": "Dissolution of the Soviet Union",
+          "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:56",
+          "archivo_local": "data/documentos/wikipedia_en/dissolution-of-the-soviet-union.txt"
+        },
+        {
+          "titulo": "Dodd–Frank Act",
+          "url": "https://en.wikipedia.org/wiki/Dodd%E2%80%93Frank_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:42",
+          "archivo_local": "data/documentos/wikipedia_en/doddfrank-wall-street-reform-and-consumer-protection-act.txt"
+        },
+        {
+          "titulo": "Doha Development Round",
+          "url": "https://en.wikipedia.org/wiki/Doha_Development_Round",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:23",
+          "archivo_local": "data/documentos/wikipedia_en/doha-development-round.txt"
+        },
+        {
+          "titulo": "Dot-com bubble",
+          "url": "https://en.wikipedia.org/wiki/Dot-com_bubble",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:13",
+          "archivo_local": "data/documentos/wikipedia_en/dot-com-bubble.txt"
+        },
+        {
+          "titulo": "Early 1980s recession",
+          "url": "https://en.wikipedia.org/wiki/Early_1980s_recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:41",
+          "archivo_local": "data/documentos/wikipedia_en/early-1980s-recession.txt"
+        },
+        {
+          "titulo": "Early 1980s recession in the United States",
+          "url": "https://en.wikipedia.org/wiki/Early_1980s_recession_in_the_United_States",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:42",
+          "archivo_local": "data/documentos/wikipedia_en/early-1980s-recession-in-the-united-states.txt"
+        },
+        {
+          "titulo": "Early 1990s recession",
+          "url": "https://en.wikipedia.org/wiki/Early_1990s_recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:01",
+          "archivo_local": "data/documentos/wikipedia_en/early-1990s-recession.txt"
+        },
+        {
+          "titulo": "Early 2000s recession",
+          "url": "https://en.wikipedia.org/wiki/Early_2000s_recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:18",
+          "archivo_local": "data/documentos/wikipedia_en/early-2000s-recession.txt"
+        },
+        {
+          "titulo": "Economic and Monetary Union of the European Union",
+          "url": "https://en.wikipedia.org/wiki/Economic_and_Monetary_Union_of_the_European_Union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:22",
+          "archivo_local": "data/documentos/wikipedia_en/economic-and-monetary-union-of-the-european-union.txt"
+        },
+        {
+          "titulo": "Economic consequences of the Russo-Ukrainian war (2022–present)",
+          "url": "https://en.wikipedia.org/wiki/Economic_consequences_of_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:06",
+          "archivo_local": "data/documentos/wikipedia_en/economic-impact-of-the-russian-invasion-of-ukraine.txt"
+        },
+        {
+          "titulo": "Economic depression",
+          "url": "https://en.wikipedia.org/wiki/Economic_depression",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:19",
+          "archivo_local": "data/documentos/wikipedia_en/depression-economics.txt"
+        },
+        {
+          "titulo": "Economic effects of Brexit",
+          "url": "https://en.wikipedia.org/wiki/Economic_effects_of_Brexit",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:56",
+          "archivo_local": "data/documentos/wikipedia_en/economic-effects-of-brexit.txt"
+        },
+        {
+          "titulo": "Economic history of Argentina",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_Argentina",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:47",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-argentina.txt"
+        },
+        {
+          "titulo": "Economic history of Brazil",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_Brazil",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:48",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-brazil.txt"
+        },
+        {
+          "titulo": "Economic history of China (1949–present)",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_China_(1949%E2%80%93present)",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:44",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-china-1949present.txt"
+        },
+        {
+          "titulo": "Economic history of France",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_France",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:40",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-france.txt"
+        },
+        {
+          "titulo": "Economic history of Germany",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_Germany",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:39",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-germany.txt"
+        },
+        {
+          "titulo": "Economic history of India",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_India",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:45",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-india.txt"
+        },
+        {
+          "titulo": "Economic history of Italy",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_Italy",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:41",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-italy.txt"
+        },
+        {
+          "titulo": "Economic history of Japan",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_Japan",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:43",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-japan.txt"
+        },
+        {
+          "titulo": "Economic history of Mexico",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_Mexico",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:49",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-mexico.txt"
+        },
+        {
+          "titulo": "Economic history of Spain",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_Spain",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:42",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-spain.txt"
+        },
+        {
+          "titulo": "Economic history of the Russian Federation",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_the_Russian_Federation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:46",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-russia.txt"
+        },
+        {
+          "titulo": "Economic history of the United Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_the_United_Kingdom",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:36",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-the-united-kingdom.txt"
+        },
+        {
+          "titulo": "Economic history of the United States",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_the_United_States",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:35",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-the-united-states.txt"
+        },
+        {
+          "titulo": "Economic history of World War I",
+          "url": "https://en.wikipedia.org/wiki/Economic_history_of_World_War_I",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:33",
+          "archivo_local": "data/documentos/wikipedia_en/economic-history-of-world-war-i.txt"
+        },
+        {
+          "titulo": "Economic impact of the COVID-19 pandemic",
+          "url": "https://en.wikipedia.org/wiki/Economic_impact_of_the_COVID-19_pandemic",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:59",
+          "archivo_local": "data/documentos/wikipedia_en/economic-impact-of-the-covid-19-pandemic.txt"
+        },
+        {
+          "titulo": "Economic liberalisation in India",
+          "url": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:02",
+          "archivo_local": "data/documentos/wikipedia_en/economic-liberalisation-in-india.txt"
+        },
+        {
+          "titulo": "Economic planning systems of communist states",
+          "url": "https://en.wikipedia.org/wiki/Economic_planning_systems_of_communist_states",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:59",
+          "archivo_local": "data/documentos/wikipedia_en/soviet-type-economic-planning.txt"
+        },
+        {
+          "titulo": "Economy of Nazi Germany",
+          "url": "https://en.wikipedia.org/wiki/Economy_of_Nazi_Germany",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:55",
+          "archivo_local": "data/documentos/wikipedia_en/economy-of-nazi-germany.txt"
+        },
+        {
+          "titulo": "Economy of Russia",
+          "url": "https://en.wikipedia.org/wiki/Economy_of_Russia",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:58",
+          "archivo_local": "data/documentos/wikipedia_en/economy-of-russia.txt"
+        },
+        {
+          "titulo": "Economy of the European Union",
+          "url": "https://en.wikipedia.org/wiki/Economy_of_the_European_Union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:50",
+          "archivo_local": "data/documentos/wikipedia_en/economy-of-the-european-union.txt"
+        },
+        {
+          "titulo": "Economy of the Soviet Union",
+          "url": "https://en.wikipedia.org/wiki/Economy_of_the_Soviet_Union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:56",
+          "archivo_local": "data/documentos/wikipedia_en/economy-of-the-soviet-union.txt"
+        },
+        {
+          "titulo": "Emergency Banking Act of 1933",
+          "url": "https://en.wikipedia.org/wiki/Emergency_Banking_Act_of_1933",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:47",
+          "archivo_local": "data/documentos/wikipedia_en/emergency-banking-act-of-1933.txt"
+        },
+        {
+          "titulo": "Emergency Economic Stabilization Act of 2008",
+          "url": "https://en.wikipedia.org/wiki/Emergency_Economic_Stabilization_Act_of_2008",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:33",
+          "archivo_local": "data/documentos/wikipedia_en/emergency-economic-stabilization-act-of-2008.txt"
+        },
+        {
+          "titulo": "Enron scandal",
+          "url": "https://en.wikipedia.org/wiki/Enron_scandal",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:19",
+          "archivo_local": "data/documentos/wikipedia_en/enron-scandal.txt"
+        },
+        {
+          "titulo": "Euro",
+          "url": "https://en.wikipedia.org/wiki/Euro",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:16",
+          "archivo_local": "data/documentos/wikipedia_en/euro.txt"
+        },
+        {
+          "titulo": "Euro convergence criteria",
+          "url": "https://en.wikipedia.org/wiki/Euro_convergence_criteria",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:00",
+          "archivo_local": "data/documentos/wikipedia_en/euro-convergence-criteria.txt"
+        },
+        {
+          "titulo": "Eurodollar",
+          "url": "https://en.wikipedia.org/wiki/Eurodollar",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:16",
+          "archivo_local": "data/documentos/wikipedia_en/eurodollar.txt"
+        },
+        {
+          "titulo": "European banking union",
+          "url": "https://en.wikipedia.org/wiki/European_banking_union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:51",
+          "archivo_local": "data/documentos/wikipedia_en/banking-union-of-the-european-union.txt"
+        },
+        {
+          "titulo": "European Central Bank",
+          "url": "https://en.wikipedia.org/wiki/European_Central_Bank",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:17",
+          "archivo_local": "data/documentos/wikipedia_en/european-central-bank.txt"
+        },
+        {
+          "titulo": "European Coal and Steel Community",
+          "url": "https://en.wikipedia.org/wiki/European_Coal_and_Steel_Community",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:14",
+          "archivo_local": "data/documentos/wikipedia_en/european-coal-and-steel-community.txt"
+        },
+        {
+          "titulo": "European Economic Community",
+          "url": "https://en.wikipedia.org/wiki/European_Economic_Community",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:15",
+          "archivo_local": "data/documentos/wikipedia_en/european-economic-community.txt"
+        },
+        {
+          "titulo": "European Exchange Rate Mechanism",
+          "url": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:00",
+          "archivo_local": "data/documentos/wikipedia_en/european-exchange-rate-mechanism.txt"
+        },
+        {
+          "titulo": "European Financial Stability Facility",
+          "url": "https://en.wikipedia.org/wiki/European_Financial_Stability_Facility",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:48",
+          "archivo_local": "data/documentos/wikipedia_en/european-financial-stability-facility.txt"
+        },
+        {
+          "titulo": "European Monetary System",
+          "url": "https://en.wikipedia.org/wiki/European_Monetary_System",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:39",
+          "archivo_local": "data/documentos/wikipedia_en/european-monetary-system.txt"
+        },
+        {
+          "titulo": "European Payments Union",
+          "url": "https://en.wikipedia.org/wiki/European_Payments_Union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:09",
+          "archivo_local": "data/documentos/wikipedia_en/european-payments-union.txt"
+        },
+        {
+          "titulo": "European Stability Mechanism",
+          "url": "https://en.wikipedia.org/wiki/European_Stability_Mechanism",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:49",
+          "archivo_local": "data/documentos/wikipedia_en/european-stability-mechanism.txt"
+        },
+        {
+          "titulo": "Eurozone",
+          "url": "https://en.wikipedia.org/wiki/Eurozone",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:16",
+          "archivo_local": "data/documentos/wikipedia_en/eurozone.txt"
+        },
+        {
+          "titulo": "Eurozone crisis",
+          "url": "https://en.wikipedia.org/wiki/Eurozone_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:44",
+          "archivo_local": "data/documentos/wikipedia_en/european-debt-crisis.txt"
+        },
+        {
+          "titulo": "Evergrande Group",
+          "url": "https://en.wikipedia.org/wiki/Evergrande_Group",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:12",
+          "archivo_local": "data/documentos/wikipedia_en/evergrande-group.txt"
+        },
+        {
+          "titulo": "Executive Order 6102",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_6102",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:49",
+          "archivo_local": "data/documentos/wikipedia_en/executive-order-6102.txt"
+        },
+        {
+          "titulo": "Federal Deposit Insurance Corporation",
+          "url": "https://en.wikipedia.org/wiki/Federal_Deposit_Insurance_Corporation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:49",
+          "archivo_local": "data/documentos/wikipedia_en/federal-deposit-insurance-corporation.txt"
+        },
+        {
+          "titulo": "Federal Reserve",
+          "url": "https://en.wikipedia.org/wiki/Federal_Reserve",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:31",
+          "archivo_local": "data/documentos/wikipedia_en/federal-reserve.txt"
+        },
+        {
+          "titulo": "Federal Reserve Act",
+          "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:30",
+          "archivo_local": "data/documentos/wikipedia_en/federal-reserve-act.txt"
+        },
+        {
+          "titulo": "Federal takeover of Fannie Mae and Freddie Mac",
+          "url": "https://en.wikipedia.org/wiki/Federal_takeover_of_Fannie_Mae_and_Freddie_Mac",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:30",
+          "archivo_local": "data/documentos/wikipedia_en/federal-takeover-of-fannie-mae-and-freddie-mac.txt"
+        },
+        {
+          "titulo": "Financial crisis",
+          "url": "https://en.wikipedia.org/wiki/Financial_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:32",
+          "archivo_local": "data/documentos/wikipedia_en/financial-crisis.txt"
+        },
+        {
+          "titulo": "Fiscal policy",
+          "url": "https://en.wikipedia.org/wiki/Fiscal_policy",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:23",
+          "archivo_local": "data/documentos/wikipedia_en/fiscal-policy.txt"
+        },
+        {
+          "titulo": "Five-year plans of the Soviet Union",
+          "url": "https://en.wikipedia.org/wiki/Five-year_plans_of_the_Soviet_Union",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:58",
+          "archivo_local": "data/documentos/wikipedia_en/five-year-plans-of-the-soviet-union.txt"
+        },
+        {
+          "titulo": "Fixed exchange rate",
+          "url": "https://en.wikipedia.org/wiki/Fixed_exchange_rate",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:27",
+          "archivo_local": "data/documentos/wikipedia_en/fixed-exchange-rate-system.txt"
+        },
+        {
+          "titulo": "Floating exchange rate",
+          "url": "https://en.wikipedia.org/wiki/Floating_exchange_rate",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:27",
+          "archivo_local": "data/documentos/wikipedia_en/floating-exchange-rate.txt"
+        },
+        {
+          "titulo": "Four Asian Tigers",
+          "url": "https://en.wikipedia.org/wiki/Four_Asian_Tigers",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:23",
+          "archivo_local": "data/documentos/wikipedia_en/four-asian-tigers.txt"
+        },
+        {
+          "titulo": "Free trade",
+          "url": "https://en.wikipedia.org/wiki/Free_trade",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:30",
+          "archivo_local": "data/documentos/wikipedia_en/free-trade.txt"
+        },
+        {
+          "titulo": "Friedrich Hayek",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:36",
+          "archivo_local": "data/documentos/wikipedia_en/friedrich-hayek.txt"
+        },
+        {
+          "titulo": "General Agreement on Tariffs and Trade",
+          "url": "https://en.wikipedia.org/wiki/General_Agreement_on_Tariffs_and_Trade",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:05",
+          "archivo_local": "data/documentos/wikipedia_en/general-agreement-on-tariffs-and-trade.txt"
+        },
+        {
+          "titulo": "German reunification",
+          "url": "https://en.wikipedia.org/wiki/German_reunification",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:55",
+          "archivo_local": "data/documentos/wikipedia_en/german-reunification.txt"
+        },
+        {
+          "titulo": "Glass–Steagall legislation",
+          "url": "https://en.wikipedia.org/wiki/Glass%E2%80%93Steagall_legislation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:48",
+          "archivo_local": "data/documentos/wikipedia_en/glasssteagall-legislation.txt"
+        },
+        {
+          "titulo": "Global imbalances",
+          "url": "https://en.wikipedia.org/wiki/Global_imbalances",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:24",
+          "archivo_local": "data/documentos/wikipedia_en/global-imbalances.txt"
+        },
+        {
+          "titulo": "Globalization",
+          "url": "https://en.wikipedia.org/wiki/Globalization",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:10",
+          "archivo_local": "data/documentos/wikipedia_en/globalization.txt"
+        },
+        {
+          "titulo": "Gold Reserve Act",
+          "url": "https://en.wikipedia.org/wiki/Gold_Reserve_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:50",
+          "archivo_local": "data/documentos/wikipedia_en/gold-reserve-act.txt"
+        },
+        {
+          "titulo": "Gold standard",
+          "url": "https://en.wikipedia.org/wiki/Gold_standard",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:32",
+          "archivo_local": "data/documentos/wikipedia_en/gold-standard.txt"
+        },
+        {
+          "titulo": "Gramm–Leach–Bliley Act",
+          "url": "https://en.wikipedia.org/wiki/Gramm%E2%80%93Leach%E2%80%93Bliley_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:14",
+          "archivo_local": "data/documentos/wikipedia_en/grammleachbliley-act.txt"
+        },
+        {
+          "titulo": "Great Depression",
+          "url": "https://en.wikipedia.org/wiki/Great_Depression",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:39",
+          "archivo_local": "data/documentos/wikipedia_en/great-depression.txt"
+        },
+        {
+          "titulo": "Great Depression in the United Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Great_Depression_in_the_United_Kingdom",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:41",
+          "archivo_local": "data/documentos/wikipedia_en/great-depression-in-the-united-kingdom.txt"
+        },
+        {
+          "titulo": "Great Depression in the United States",
+          "url": "https://en.wikipedia.org/wiki/Great_Depression_in_the_United_States",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:41",
+          "archivo_local": "data/documentos/wikipedia_en/great-depression-in-the-united-states.txt"
+        },
+        {
+          "titulo": "Great Leap Forward",
+          "url": "https://en.wikipedia.org/wiki/Great_Leap_Forward",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:18",
+          "archivo_local": "data/documentos/wikipedia_en/great-leap-forward.txt"
+        },
+        {
+          "titulo": "Great Moderation",
+          "url": "https://en.wikipedia.org/wiki/Great_Moderation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:12",
+          "archivo_local": "data/documentos/wikipedia_en/great-moderation.txt"
+        },
+        {
+          "titulo": "Great Recession",
+          "url": "https://en.wikipedia.org/wiki/Great_Recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:35",
+          "archivo_local": "data/documentos/wikipedia_en/great-recession.txt"
+        },
+        {
+          "titulo": "Great Recession in Europe",
+          "url": "https://en.wikipedia.org/wiki/Great_Recession_in_Europe",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:36",
+          "archivo_local": "data/documentos/wikipedia_en/great-recession-in-europe.txt"
+        },
+        {
+          "titulo": "Greek government-debt crisis",
+          "url": "https://en.wikipedia.org/wiki/Greek_government-debt_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:45",
+          "archivo_local": "data/documentos/wikipedia_en/greek-government-debt-crisis.txt"
+        },
+        {
+          "titulo": "Gross domestic product",
+          "url": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:14",
+          "archivo_local": "data/documentos/wikipedia_en/gross-domestic-product.txt"
+        },
+        {
+          "titulo": "Harry Dexter White",
+          "url": "https://en.wikipedia.org/wiki/Harry_Dexter_White",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:02",
+          "archivo_local": "data/documentos/wikipedia_en/harry-dexter-white.txt"
+        },
+        {
+          "titulo": "Heavily indebted poor countries",
+          "url": "https://en.wikipedia.org/wiki/Heavily_indebted_poor_countries",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:15",
+          "archivo_local": "data/documentos/wikipedia_en/heavily-indebted-poor-countries.txt"
+        },
+        {
+          "titulo": "Hoover Moratorium",
+          "url": "https://en.wikipedia.org/wiki/Hoover_Moratorium",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:43",
+          "archivo_local": "data/documentos/wikipedia_en/hoover-moratorium.txt"
+        },
+        {
+          "titulo": "Hyperinflation",
+          "url": "https://en.wikipedia.org/wiki/Hyperinflation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:16",
+          "archivo_local": "data/documentos/wikipedia_en/hyperinflation.txt"
+        },
+        {
+          "titulo": "Hyperinflation in the Weimar Republic",
+          "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:35",
+          "archivo_local": "data/documentos/wikipedia_en/hyperinflation-in-the-weimar-republic.txt"
+        },
+        {
+          "titulo": "Import substitution industrialization",
+          "url": "https://en.wikipedia.org/wiki/Import_substitution_industrialization",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:19",
+          "archivo_local": "data/documentos/wikipedia_en/import-substitution-industrialization.txt"
+        },
+        {
+          "titulo": "Inflation",
+          "url": "https://en.wikipedia.org/wiki/Inflation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:15",
+          "archivo_local": "data/documentos/wikipedia_en/inflation.txt"
+        },
+        {
+          "titulo": "Inflation Reduction Act",
+          "url": "https://en.wikipedia.org/wiki/Inflation_Reduction_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:09",
+          "archivo_local": "data/documentos/wikipedia_en/inflation-reduction-act.txt"
+        },
+        {
+          "titulo": "Inflation targeting",
+          "url": "https://en.wikipedia.org/wiki/Inflation_targeting",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:23",
+          "archivo_local": "data/documentos/wikipedia_en/inflation-targeting.txt"
+        },
+        {
+          "titulo": "Interest rate",
+          "url": "https://en.wikipedia.org/wiki/Interest_rate",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:52",
+          "archivo_local": "data/documentos/wikipedia_en/negative-interest-rate.txt"
+        },
+        {
+          "titulo": "International Monetary Fund",
+          "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:03",
+          "archivo_local": "data/documentos/wikipedia_en/international-monetary-fund.txt"
+        },
+        {
+          "titulo": "International sanctions during the Russian invasion of Ukraine",
+          "url": "https://en.wikipedia.org/wiki/International_sanctions_during_the_Russian_invasion_of_Ukraine",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:07",
+          "archivo_local": "data/documentos/wikipedia_en/international-sanctions-during-the-russian-invasion-of-ukraine.txt"
+        },
+        {
+          "titulo": "Italian economic miracle",
+          "url": "https://en.wikipedia.org/wiki/Italian_economic_miracle",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:12",
+          "archivo_local": "data/documentos/wikipedia_en/italian-economic-miracle.txt"
+        },
+        {
+          "titulo": "Jamaica Accords",
+          "url": "https://en.wikipedia.org/wiki/Jamaica_Accords",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:26",
+          "archivo_local": "data/documentos/wikipedia_en/jamaica-accords.txt"
+        },
+        {
+          "titulo": "Japanese asset price bubble",
+          "url": "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:51",
+          "archivo_local": "data/documentos/wikipedia_en/japanese-asset-price-bubble.txt"
+        },
+        {
+          "titulo": "Japanese economic miracle",
+          "url": "https://en.wikipedia.org/wiki/Japanese_economic_miracle",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:13",
+          "archivo_local": "data/documentos/wikipedia_en/japanese-economic-miracle.txt"
+        },
+        {
+          "titulo": "John Maynard Keynes",
+          "url": "https://en.wikipedia.org/wiki/John_Maynard_Keynes",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:54",
+          "archivo_local": "data/documentos/wikipedia_en/john-maynard-keynes.txt"
+        },
+        {
+          "titulo": "Keynesian economics",
+          "url": "https://en.wikipedia.org/wiki/Keynesian_economics",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:54",
+          "archivo_local": "data/documentos/wikipedia_en/keynesian-economics.txt"
+        },
+        {
+          "titulo": "Laffer curve",
+          "url": "https://en.wikipedia.org/wiki/Laffer_curve",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:44",
+          "archivo_local": "data/documentos/wikipedia_en/laffer-curve.txt"
+        },
+        {
+          "titulo": "Latin American debt crisis",
+          "url": "https://en.wikipedia.org/wiki/Latin_American_debt_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:46",
+          "archivo_local": "data/documentos/wikipedia_en/latin-american-debt-crisis.txt"
+        },
+        {
+          "titulo": "Lend-Lease",
+          "url": "https://en.wikipedia.org/wiki/Lend-Lease",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:01",
+          "archivo_local": "data/documentos/wikipedia_en/lend-lease.txt"
+        },
+        {
+          "titulo": "Lender of last resort",
+          "url": "https://en.wikipedia.org/wiki/Lender_of_last_resort",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:21",
+          "archivo_local": "data/documentos/wikipedia_en/lender-of-last-resort.txt"
+        },
+        {
+          "titulo": "Liberation Day tariffs",
+          "url": "https://en.wikipedia.org/wiki/Liberation_Day_tariffs",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:13",
+          "archivo_local": "data/documentos/wikipedia_en/liberation-day-tariffs.txt"
+        },
+        {
+          "titulo": "Licence Raj",
+          "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:03",
+          "archivo_local": "data/documentos/wikipedia_en/license-raj.txt"
+        },
+        {
+          "titulo": "List of economic crises",
+          "url": "https://en.wikipedia.org/wiki/List_of_economic_crises",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:32",
+          "archivo_local": "data/documentos/wikipedia_en/list-of-economic-crises.txt"
+        },
+        {
+          "titulo": "List of recessions in the United States",
+          "url": "https://en.wikipedia.org/wiki/List_of_recessions_in_the_United_States",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:33",
+          "archivo_local": "data/documentos/wikipedia_en/list-of-recessions-in-the-united-states.txt"
+        },
+        {
+          "titulo": "Loans for shares scheme",
+          "url": "https://en.wikipedia.org/wiki/Loans_for_shares_scheme",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:21",
+          "archivo_local": "data/documentos/wikipedia_en/loans-for-shares-scheme.txt"
+        },
+        {
+          "titulo": "London Economic Conference",
+          "url": "https://en.wikipedia.org/wiki/London_Economic_Conference",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:44",
+          "archivo_local": "data/documentos/wikipedia_en/london-economic-conference.txt"
+        },
+        {
+          "titulo": "London Gold Pool",
+          "url": "https://en.wikipedia.org/wiki/London_Gold_Pool",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:17",
+          "archivo_local": "data/documentos/wikipedia_en/london-gold-pool.txt"
+        },
+        {
+          "titulo": "Long-Term Capital Management",
+          "url": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:12",
+          "archivo_local": "data/documentos/wikipedia_en/long-term-capital-management.txt"
+        },
+        {
+          "titulo": "Lost Decades",
+          "url": "https://en.wikipedia.org/wiki/Lost_Decades",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:52",
+          "archivo_local": "data/documentos/wikipedia_en/lost-decades.txt"
+        },
+        {
+          "titulo": "Louvre Accord",
+          "url": "https://en.wikipedia.org/wiki/Louvre_Accord",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:49",
+          "archivo_local": "data/documentos/wikipedia_en/louvre-accord.txt"
+        },
+        {
+          "titulo": "Maastricht Treaty",
+          "url": "https://en.wikipedia.org/wiki/Maastricht_Treaty",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:59",
+          "archivo_local": "data/documentos/wikipedia_en/maastricht-treaty.txt"
+        },
+        {
+          "titulo": "Marshall Plan",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Plan",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:08",
+          "archivo_local": "data/documentos/wikipedia_en/marshall-plan.txt"
+        },
+        {
+          "titulo": "Mefo bill",
+          "url": "https://en.wikipedia.org/wiki/Mefo_bill",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:56",
+          "archivo_local": "data/documentos/wikipedia_en/mefo-bills.txt"
+        },
+        {
+          "titulo": "Mexican peso crisis",
+          "url": "https://en.wikipedia.org/wiki/Mexican_peso_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:08",
+          "archivo_local": "data/documentos/wikipedia_en/mexican-peso-crisis.txt"
+        },
+        {
+          "titulo": "Milton Friedman",
+          "url": "https://en.wikipedia.org/wiki/Milton_Friedman",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:35",
+          "archivo_local": "data/documentos/wikipedia_en/milton-friedman.txt"
+        },
+        {
+          "titulo": "Miracle of Chile",
+          "url": "https://en.wikipedia.org/wiki/Miracle_of_Chile",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:37",
+          "archivo_local": "data/documentos/wikipedia_en/miracle-of-chile.txt"
+        },
+        {
+          "titulo": "Miracle on the Han River",
+          "url": "https://en.wikipedia.org/wiki/Miracle_on_the_Han_River",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:22",
+          "archivo_local": "data/documentos/wikipedia_en/miracle-on-the-han-river.txt"
+        },
+        {
+          "titulo": "Monetarism",
+          "url": "https://en.wikipedia.org/wiki/Monetarism",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:34",
+          "archivo_local": "data/documentos/wikipedia_en/monetarism.txt"
+        },
+        {
+          "titulo": "Monetary policy",
+          "url": "https://en.wikipedia.org/wiki/Monetary_policy",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:22",
+          "archivo_local": "data/documentos/wikipedia_en/monetary-policy.txt"
+        },
+        {
+          "titulo": "Moral hazard",
+          "url": "https://en.wikipedia.org/wiki/Moral_hazard",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:25",
+          "archivo_local": "data/documentos/wikipedia_en/moral-hazard.txt"
+        },
+        {
+          "titulo": "Morgenthau Plan",
+          "url": "https://en.wikipedia.org/wiki/Morgenthau_Plan",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:07",
+          "archivo_local": "data/documentos/wikipedia_en/morgenthau-plan.txt"
+        },
+        {
+          "titulo": "National Industrial Recovery Act of 1933",
+          "url": "https://en.wikipedia.org/wiki/National_Industrial_Recovery_Act_of_1933",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:51",
+          "archivo_local": "data/documentos/wikipedia_en/national-industrial-recovery-act-of-1933.txt"
+        },
+        {
+          "titulo": "Neoliberalism",
+          "url": "https://en.wikipedia.org/wiki/Neoliberalism",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:31",
+          "archivo_local": "data/documentos/wikipedia_en/neoliberalism.txt"
+        },
+        {
+          "titulo": "New Deal",
+          "url": "https://en.wikipedia.org/wiki/New_Deal",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:46",
+          "archivo_local": "data/documentos/wikipedia_en/new-deal.txt"
+        },
+        {
+          "titulo": "New Economic Policy",
+          "url": "https://en.wikipedia.org/wiki/New_Economic_Policy",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:57",
+          "archivo_local": "data/documentos/wikipedia_en/new-economic-policy.txt"
+        },
+        {
+          "titulo": "Next Generation EU",
+          "url": "https://en.wikipedia.org/wiki/Next_Generation_EU",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:02",
+          "archivo_local": "data/documentos/wikipedia_en/nextgenerationeu.txt"
+        },
+        {
+          "titulo": "Nixon shock",
+          "url": "https://en.wikipedia.org/wiki/Nixon_shock",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:25",
+          "archivo_local": "data/documentos/wikipedia_en/nixon-shock.txt"
+        },
+        {
+          "titulo": "North American Free Trade Agreement",
+          "url": "https://en.wikipedia.org/wiki/North_American_Free_Trade_Agreement",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:06",
+          "archivo_local": "data/documentos/wikipedia_en/north-american-free-trade-agreement.txt"
+        },
+        {
+          "titulo": "Northern Rock",
+          "url": "https://en.wikipedia.org/wiki/Northern_Rock",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:29",
+          "archivo_local": "data/documentos/wikipedia_en/northern-rock.txt"
+        },
+        {
+          "titulo": "Occupation of the Ruhr",
+          "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:36",
+          "archivo_local": "data/documentos/wikipedia_en/occupation-of-the-ruhr.txt"
+        },
+        {
+          "titulo": "OECD",
+          "url": "https://en.wikipedia.org/wiki/OECD",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:09",
+          "archivo_local": "data/documentos/wikipedia_en/oecd.txt"
+        },
+        {
+          "titulo": "OECD",
+          "url": "https://en.wikipedia.org/wiki/OECD",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:08",
+          "archivo_local": "data/documentos/wikipedia_en/organisation-for-european-economic-co-operation.txt"
+        },
+        {
+          "titulo": "OPEC",
+          "url": "https://en.wikipedia.org/wiki/OPEC",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:28",
+          "archivo_local": "data/documentos/wikipedia_en/opec.txt"
+        },
+        {
+          "titulo": "Outright Monetary Transactions",
+          "url": "https://en.wikipedia.org/wiki/Outright_Monetary_Transactions",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:49",
+          "archivo_local": "data/documentos/wikipedia_en/outright-monetary-transactions.txt"
+        },
+        {
+          "titulo": "Panic of 1907",
+          "url": "https://en.wikipedia.org/wiki/Panic_of_1907",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:30",
+          "archivo_local": "data/documentos/wikipedia_en/panic-of-1907.txt"
+        },
+        {
+          "titulo": "Paul Volcker",
+          "url": "https://en.wikipedia.org/wiki/Paul_Volcker",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:41",
+          "archivo_local": "data/documentos/wikipedia_en/paul-volcker.txt"
+        },
+        {
+          "titulo": "Paul Volcker",
+          "url": "https://en.wikipedia.org/wiki/Paul_Volcker",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:40",
+          "archivo_local": "data/documentos/wikipedia_en/volcker-shock.txt"
+        },
+        {
+          "titulo": "Paycheck Protection Program",
+          "url": "https://en.wikipedia.org/wiki/Paycheck_Protection_Program",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:01",
+          "archivo_local": "data/documentos/wikipedia_en/paycheck-protection-program.txt"
+        },
+        {
+          "titulo": "Perestroika",
+          "url": "https://en.wikipedia.org/wiki/Perestroika",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:53",
+          "archivo_local": "data/documentos/wikipedia_en/perestroika.txt"
+        },
+        {
+          "titulo": "Petrodollar recycling",
+          "url": "https://en.wikipedia.org/wiki/Petrodollar_recycling",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:30",
+          "archivo_local": "data/documentos/wikipedia_en/petrodollar-recycling.txt"
+        },
+        {
+          "titulo": "Phillips curve",
+          "url": "https://en.wikipedia.org/wiki/Phillips_curve",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:32",
+          "archivo_local": "data/documentos/wikipedia_en/phillips-curve.txt"
+        },
+        {
+          "titulo": "Plaza Accord",
+          "url": "https://en.wikipedia.org/wiki/Plaza_Accord",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:49",
+          "archivo_local": "data/documentos/wikipedia_en/plaza-accord.txt"
+        },
+        {
+          "titulo": "Post-2008 Irish economic downturn",
+          "url": "https://en.wikipedia.org/wiki/Post-2008_Irish_economic_downturn",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:45",
+          "archivo_local": "data/documentos/wikipedia_en/post-2008-irish-economic-downturn.txt"
+        },
+        {
+          "titulo": "Post–World War II economic expansion",
+          "url": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_economic_expansion",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:10",
+          "archivo_local": "data/documentos/wikipedia_en/postworld-war-ii-economic-expansion.txt"
+        },
+        {
+          "titulo": "Protectionism",
+          "url": "https://en.wikipedia.org/wiki/Protectionism",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:29",
+          "archivo_local": "data/documentos/wikipedia_en/protectionism.txt"
+        },
+        {
+          "titulo": "Purchasing power parity",
+          "url": "https://en.wikipedia.org/wiki/Purchasing_power_parity",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:28",
+          "archivo_local": "data/documentos/wikipedia_en/purchasing-power-parity.txt"
+        },
+        {
+          "titulo": "Quantitative easing",
+          "url": "https://en.wikipedia.org/wiki/Quantitative_easing",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:37",
+          "archivo_local": "data/documentos/wikipedia_en/quantitative-easing.txt"
+        },
+        {
+          "titulo": "Raúl Prebisch",
+          "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Prebisch",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:20",
+          "archivo_local": "data/documentos/wikipedia_en/raul-prebisch.txt"
+        },
+        {
+          "titulo": "Reaganomics",
+          "url": "https://en.wikipedia.org/wiki/Reaganomics",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:42",
+          "archivo_local": "data/documentos/wikipedia_en/reaganomics.txt"
+        },
+        {
+          "titulo": "Real gross domestic product",
+          "url": "https://en.wikipedia.org/wiki/Real_gross_domestic_product",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:15",
+          "archivo_local": "data/documentos/wikipedia_en/real-gross-domestic-product.txt"
+        },
+        {
+          "titulo": "Recession",
+          "url": "https://en.wikipedia.org/wiki/Recession",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:19",
+          "archivo_local": "data/documentos/wikipedia_en/recession.txt"
+        },
+        {
+          "titulo": "Recession of 1937–1938",
+          "url": "https://en.wikipedia.org/wiki/Recession_of_1937%E2%80%931938",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:52",
+          "archivo_local": "data/documentos/wikipedia_en/recession-of-19371938.txt"
+        },
+        {
+          "titulo": "Reform and opening up",
+          "url": "https://en.wikipedia.org/wiki/Reform_and_opening_up",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:37",
+          "archivo_local": "data/documentos/wikipedia_en/chinese-economic-reform.txt"
+        },
+        {
+          "titulo": "Rentenmark",
+          "url": "https://en.wikipedia.org/wiki/Rentenmark",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:36",
+          "archivo_local": "data/documentos/wikipedia_en/german-rentenmark.txt"
+        },
+        {
+          "titulo": "Revolutions of 1989",
+          "url": "https://en.wikipedia.org/wiki/Revolutions_of_1989",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:54",
+          "archivo_local": "data/documentos/wikipedia_en/revolutions-of-1989.txt"
+        },
+        {
+          "titulo": "Roaring Twenties",
+          "url": "https://en.wikipedia.org/wiki/Roaring_Twenties",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:35",
+          "archivo_local": "data/documentos/wikipedia_en/roaring-twenties.txt"
+        },
+        {
+          "titulo": "Savings and loan crisis",
+          "url": "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:51",
+          "archivo_local": "data/documentos/wikipedia_en/savings-and-loan-crisis.txt"
+        },
+        {
+          "titulo": "Secular stagnation",
+          "url": "https://en.wikipedia.org/wiki/Secular_stagnation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:55",
+          "archivo_local": "data/documentos/wikipedia_en/secular-stagnation.txt"
+        },
+        {
+          "titulo": "Securitization",
+          "url": "https://en.wikipedia.org/wiki/Securitization",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:39",
+          "archivo_local": "data/documentos/wikipedia_en/securitization.txt"
+        },
+        {
+          "titulo": "September 2022 United Kingdom mini-budget",
+          "url": "https://en.wikipedia.org/wiki/September_2022_United_Kingdom_mini-budget",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:08",
+          "archivo_local": "data/documentos/wikipedia_en/september-2022-united-kingdom-mini-budget.txt"
+        },
+        {
+          "titulo": "Shadow banking system",
+          "url": "https://en.wikipedia.org/wiki/Shadow_banking_system",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:38",
+          "archivo_local": "data/documentos/wikipedia_en/shadow-banking-system.txt"
+        },
+        {
+          "titulo": "Shock therapy (economics)",
+          "url": "https://en.wikipedia.org/wiki/Shock_therapy_(economics)",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:57",
+          "archivo_local": "data/documentos/wikipedia_en/shock-therapy-economics.txt"
+        },
+        {
+          "titulo": "Single European Act",
+          "url": "https://en.wikipedia.org/wiki/Single_European_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:52",
+          "archivo_local": "data/documentos/wikipedia_en/single-european-act.txt"
+        },
+        {
+          "titulo": "Smithsonian Agreement",
+          "url": "https://en.wikipedia.org/wiki/Smithsonian_Agreement",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:25",
+          "archivo_local": "data/documentos/wikipedia_en/smithsonian-agreement.txt"
+        },
+        {
+          "titulo": "Smoot–Hawley Tariff Act",
+          "url": "https://en.wikipedia.org/wiki/Smoot%E2%80%93Hawley_Tariff_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:42",
+          "archivo_local": "data/documentos/wikipedia_en/smoothawley-tariff-act.txt"
+        },
+        {
+          "titulo": "Snake in the tunnel",
+          "url": "https://en.wikipedia.org/wiki/Snake_in_the_tunnel",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:26",
+          "archivo_local": "data/documentos/wikipedia_en/snake-in-the-tunnel.txt"
+        },
+        {
+          "titulo": "Social Security Act",
+          "url": "https://en.wikipedia.org/wiki/Social_Security_Act",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:52",
+          "archivo_local": "data/documentos/wikipedia_en/social-security-act.txt"
+        },
+        {
+          "titulo": "Sovereign default",
+          "url": "https://en.wikipedia.org/wiki/Sovereign_default",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:25",
+          "archivo_local": "data/documentos/wikipedia_en/sovereign-default.txt"
+        },
+        {
+          "titulo": "Spanish miracle",
+          "url": "https://en.wikipedia.org/wiki/Spanish_miracle",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:21",
+          "archivo_local": "data/documentos/wikipedia_en/spanish-miracle.txt"
+        },
+        {
+          "titulo": "Spanish property bubble",
+          "url": "https://en.wikipedia.org/wiki/Spanish_property_bubble",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:26",
+          "archivo_local": "data/documentos/wikipedia_en/spanish-property-bubble.txt"
+        },
+        {
+          "titulo": "Special economic zones of China",
+          "url": "https://en.wikipedia.org/wiki/Special_economic_zones_of_China",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:39",
+          "archivo_local": "data/documentos/wikipedia_en/special-economic-zones-of-china.txt"
+        },
+        {
+          "titulo": "Stability and Growth Pact",
+          "url": "https://en.wikipedia.org/wiki/Stability_and_Growth_Pact",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:18",
+          "archivo_local": "data/documentos/wikipedia_en/stability-and-growth-pact.txt"
+        },
+        {
+          "titulo": "Stagflation",
+          "url": "https://en.wikipedia.org/wiki/Stagflation",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:31",
+          "archivo_local": "data/documentos/wikipedia_en/stagflation.txt"
+        },
+        {
+          "titulo": "Structural adjustment",
+          "url": "https://en.wikipedia.org/wiki/Structural_adjustment",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:47",
+          "archivo_local": "data/documentos/wikipedia_en/structural-adjustment.txt"
+        },
+        {
+          "titulo": "Subprime mortgage crisis",
+          "url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:27",
+          "archivo_local": "data/documentos/wikipedia_en/subprime-mortgage-crisis.txt"
+        },
+        {
+          "titulo": "Supply-side economics",
+          "url": "https://en.wikipedia.org/wiki/Supply-side_economics",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:43",
+          "archivo_local": "data/documentos/wikipedia_en/supply-side-economics.txt"
+        },
+        {
+          "titulo": "Taiwan Miracle",
+          "url": "https://en.wikipedia.org/wiki/Taiwan_Miracle",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:23",
+          "archivo_local": "data/documentos/wikipedia_en/taiwan-miracle.txt"
+        },
+        {
+          "titulo": "Tariffs in the second Trump administration",
+          "url": "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:13",
+          "archivo_local": "data/documentos/wikipedia_en/tariffs-in-the-second-trump-administration.txt"
+        },
+        {
+          "titulo": "Thatcherism",
+          "url": "https://en.wikipedia.org/wiki/Thatcherism",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:44",
+          "archivo_local": "data/documentos/wikipedia_en/thatcherism.txt"
+        },
+        {
+          "titulo": "The General Theory of Employment, Interest and Money",
+          "url": "https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:53",
+          "archivo_local": "data/documentos/wikipedia_en/the-general-theory-of-employment-interest-and-money.txt"
+        },
+        {
+          "titulo": "Too big to fail",
+          "url": "https://en.wikipedia.org/wiki/Too_big_to_fail",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:41",
+          "archivo_local": "data/documentos/wikipedia_en/too-big-to-fail.txt"
+        },
+        {
+          "titulo": "Treaty of Rome",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Rome",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:14",
+          "archivo_local": "data/documentos/wikipedia_en/treaty-of-rome.txt"
+        },
+        {
+          "titulo": "Trente Glorieuses",
+          "url": "https://en.wikipedia.org/wiki/Trente_Glorieuses",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:11",
+          "archivo_local": "data/documentos/wikipedia_en/trente-glorieuses.txt"
+        },
+        {
+          "titulo": "Treuhandanstalt",
+          "url": "https://en.wikipedia.org/wiki/Treuhandanstalt",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:55",
+          "archivo_local": "data/documentos/wikipedia_en/treuhandanstalt.txt"
+        },
+        {
+          "titulo": "Triffin dilemma",
+          "url": "https://en.wikipedia.org/wiki/Triffin_dilemma",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:15",
+          "archivo_local": "data/documentos/wikipedia_en/triffin-dilemma.txt"
+        },
+        {
+          "titulo": "Troubled Asset Relief Program",
+          "url": "https://en.wikipedia.org/wiki/Troubled_Asset_Relief_Program",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:32",
+          "archivo_local": "data/documentos/wikipedia_en/troubled-asset-relief-program.txt"
+        },
+        {
+          "titulo": "Unemployment",
+          "url": "https://en.wikipedia.org/wiki/Unemployment",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:18",
+          "archivo_local": "data/documentos/wikipedia_en/unemployment.txt"
+        },
+        {
+          "titulo": "United Nations Economic Commission for Latin America and the Caribbean",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Economic_Commission_for_Latin_America_and_the_Caribbean",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:20",
+          "archivo_local": "data/documentos/wikipedia_en/economic-commission-for-latin-america-and-the-caribbean.txt"
+        },
+        {
+          "titulo": "United States–Mexico–Canada Agreement",
+          "url": "https://en.wikipedia.org/wiki/United_States%E2%80%93Mexico%E2%80%93Canada_Agreement",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:58",
+          "archivo_local": "data/documentos/wikipedia_en/united-statesmexicocanada-agreement.txt"
+        },
+        {
+          "titulo": "Uruguay Round",
+          "url": "https://en.wikipedia.org/wiki/Uruguay_Round",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:08",
+          "archivo_local": "data/documentos/wikipedia_en/uruguay-round.txt"
+        },
+        {
+          "titulo": "Wall Street crash of 1929",
+          "url": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:38",
+          "archivo_local": "data/documentos/wikipedia_en/wall-street-crash-of-1929.txt"
+        },
+        {
+          "titulo": "Washington Consensus",
+          "url": "https://en.wikipedia.org/wiki/Washington_Consensus",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:48",
+          "archivo_local": "data/documentos/wikipedia_en/washington-consensus.txt"
+        },
+        {
+          "titulo": "Winter of Discontent",
+          "url": "https://en.wikipedia.org/wiki/Winter_of_Discontent",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:33",
+          "archivo_local": "data/documentos/wikipedia_en/winter-of-discontent.txt"
+        },
+        {
+          "titulo": "Wirtschaftswunder",
+          "url": "https://en.wikipedia.org/wiki/Wirtschaftswunder",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:11",
+          "archivo_local": "data/documentos/wikipedia_en/wirtschaftswunder.txt"
+        },
+        {
+          "titulo": "World Bank Group",
+          "url": "https://en.wikipedia.org/wiki/World_Bank_Group",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:28:04",
+          "archivo_local": "data/documentos/wikipedia_en/world-bank.txt"
+        },
+        {
+          "titulo": "World Trade Organization",
+          "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:09",
+          "archivo_local": "data/documentos/wikipedia_en/world-trade-organization.txt"
+        },
+        {
+          "titulo": "World War I reparations",
+          "url": "https://en.wikipedia.org/wiki/World_War_I_reparations",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:34",
+          "archivo_local": "data/documentos/wikipedia_en/world-war-i-reparations.txt"
+        },
+        {
+          "titulo": "Young Plan",
+          "url": "https://en.wikipedia.org/wiki/Young_Plan",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:27:38",
+          "archivo_local": "data/documentos/wikipedia_en/young-plan.txt"
+        },
+        {
+          "titulo": "Zero interest-rate policy",
+          "url": "https://en.wikipedia.org/wiki/Zero_interest-rate_policy",
+          "editor": "Wikipedia (en)",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:29:38",
+          "archivo_local": "data/documentos/wikipedia_en/zero-interest-rate-policy.txt"
+        }
+      ]
+    },
+    "wikipedia_es": {
+      "fuente": "Wikipedia en español",
+      "archivos": 27,
+      "enlaces": [
+        {
+          "titulo": "Adhesión de España a las Comunidades Europeas",
+          "url": "https://es.wikipedia.org/wiki/Adhesi%C3%B3n_de_Espa%C3%B1a_a_las_Comunidades_Europeas",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:58",
+          "archivo_local": "data/documentos/wikipedia_es/adhesion-de-espana-a-las-comunidades-europeas.txt"
+        },
+        {
+          "titulo": "Banco de España",
+          "url": "https://es.wikipedia.org/wiki/Banco_de_Espa%C3%B1a",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:59",
+          "archivo_local": "data/documentos/wikipedia_es/banco-de-espana.txt"
+        },
+        {
+          "titulo": "Burbuja inmobiliaria en España",
+          "url": "https://es.wikipedia.org/wiki/Burbuja_inmobiliaria_en_Espa%C3%B1a",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:05",
+          "archivo_local": "data/documentos/wikipedia_es/burbuja-inmobiliaria-en-espana.txt"
+        },
+        {
+          "titulo": "Comisión Económica para América Latina y el Caribe",
+          "url": "https://es.wikipedia.org/wiki/Comisi%C3%B3n_Econ%C3%B3mica_para_Am%C3%A9rica_Latina_y_el_Caribe",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:03",
+          "archivo_local": "data/documentos/wikipedia_es/comision-economica-para-america-latina-y-el-caribe.txt"
+        },
+        {
+          "titulo": "Corralito",
+          "url": "https://es.wikipedia.org/wiki/Corralito",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:02",
+          "archivo_local": "data/documentos/wikipedia_es/corralito.txt"
+        },
+        {
+          "titulo": "Crac del 29",
+          "url": "https://es.wikipedia.org/wiki/Crac_del_29",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:52",
+          "archivo_local": "data/documentos/wikipedia_es/crac-del-29.txt"
+        },
+        {
+          "titulo": "Crisis de la deuda latinoamericana",
+          "url": "https://es.wikipedia.org/wiki/Crisis_de_la_deuda_latinoamericana",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:00",
+          "archivo_local": "data/documentos/wikipedia_es/crisis-de-la-deuda-latinoamericana.txt"
+        },
+        {
+          "titulo": "Crisis del euro",
+          "url": "https://es.wikipedia.org/wiki/Crisis_del_euro",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:06",
+          "archivo_local": "data/documentos/wikipedia_es/crisis-de-la-deuda-soberana-europea.txt"
+        },
+        {
+          "titulo": "Crisis del petróleo de 1973",
+          "url": "https://es.wikipedia.org/wiki/Crisis_del_petr%C3%B3leo_de_1973",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:56",
+          "archivo_local": "data/documentos/wikipedia_es/crisis-del-petroleo-de-1973.txt"
+        },
+        {
+          "titulo": "Crisis económica en México de 1994",
+          "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_M%C3%A9xico_de_1994",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:01",
+          "archivo_local": "data/documentos/wikipedia_es/efecto-tequila.txt"
+        },
+        {
+          "titulo": "Crisis económica española (2008-2014)",
+          "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_espa%C3%B1ola_(2008-2014)",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:26",
+          "archivo_local": "data/documentos/wikipedia_es/crisis-economica-espanola-2008-2014.txt"
+        },
+        {
+          "titulo": "Crisis financiera de 2007-2008",
+          "url": "https://es.wikipedia.org/wiki/Crisis_financiera_de_2007-2008",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:04",
+          "archivo_local": "data/documentos/wikipedia_es/crisis-financiera-de-2008.txt"
+        },
+        {
+          "titulo": "Década perdida de América Latina",
+          "url": "https://es.wikipedia.org/wiki/D%C3%A9cada_perdida_de_Am%C3%A9rica_Latina",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:25",
+          "archivo_local": "data/documentos/wikipedia_es/decada-perdida-de-america-latina.txt"
+        },
+        {
+          "titulo": "Economía de España durante el período de autarquía",
+          "url": "https://es.wikipedia.org/wiki/Econom%C3%ADa_de_Espa%C3%B1a_durante_el_per%C3%ADodo_de_autarqu%C3%ADa",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:24",
+          "archivo_local": "data/documentos/wikipedia_es/economia-de-espana-durante-el-periodo-de-autarquia.txt"
+        },
+        {
+          "titulo": "Gran Depresión",
+          "url": "https://es.wikipedia.org/wiki/Gran_Depresi%C3%B3n",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:53",
+          "archivo_local": "data/documentos/wikipedia_es/gran-depresion.txt"
+        },
+        {
+          "titulo": "Historia económica de España",
+          "url": "https://es.wikipedia.org/wiki/Historia_econ%C3%B3mica_de_Espa%C3%B1a",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:51",
+          "archivo_local": "data/documentos/wikipedia_es/historia-economica-de-espana.txt"
+        },
+        {
+          "titulo": "Industrialización por sustitución de importaciones",
+          "url": "https://es.wikipedia.org/wiki/Industrializaci%C3%B3n_por_sustituci%C3%B3n_de_importaciones",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:02",
+          "archivo_local": "data/documentos/wikipedia_es/industrializacion-por-sustitucion-de-importaciones.txt"
+        },
+        {
+          "titulo": "Milagro económico español",
+          "url": "https://es.wikipedia.org/wiki/Milagro_econ%C3%B3mico_espa%C3%B1ol",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:55",
+          "archivo_local": "data/documentos/wikipedia_es/milagro-economico-espanol.txt"
+        },
+        {
+          "titulo": "Pactos de la Moncloa",
+          "url": "https://es.wikipedia.org/wiki/Pactos_de_la_Moncloa",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:56",
+          "archivo_local": "data/documentos/wikipedia_es/pactos-de-la-moncloa.txt"
+        },
+        {
+          "titulo": "Pandemia de COVID-19 en España",
+          "url": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19_en_Espa%C3%B1a",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:28",
+          "archivo_local": "data/documentos/wikipedia_es/pandemia-de-covid-19-en-espana.txt"
+        },
+        {
+          "titulo": "Peseta",
+          "url": "https://es.wikipedia.org/wiki/Peseta",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:59",
+          "archivo_local": "data/documentos/wikipedia_es/peseta.txt"
+        },
+        {
+          "titulo": "Plan de desarrollo",
+          "url": "https://es.wikipedia.org/wiki/Plan_de_desarrollo",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:55",
+          "archivo_local": "data/documentos/wikipedia_es/planes-de-desarrollo.txt"
+        },
+        {
+          "titulo": "Plan de Estabilización de 1959",
+          "url": "https://es.wikipedia.org/wiki/Plan_de_Estabilizaci%C3%B3n_de_1959",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:54",
+          "archivo_local": "data/documentos/wikipedia_es/plan-de-estabilizacion-de-1959.txt"
+        },
+        {
+          "titulo": "Prima de riesgo",
+          "url": "https://es.wikipedia.org/wiki/Prima_de_riesgo",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:07",
+          "archivo_local": "data/documentos/wikipedia_es/prima-de-riesgo.txt"
+        },
+        {
+          "titulo": "Reconversión industrial",
+          "url": "https://es.wikipedia.org/wiki/Reconversi%C3%B3n_industrial",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:30:57",
+          "archivo_local": "data/documentos/wikipedia_es/reconversion-industrial-en-espana.txt"
+        },
+        {
+          "titulo": "Reforma laboral española de 2012",
+          "url": "https://es.wikipedia.org/wiki/Reforma_laboral_espa%C3%B1ola_de_2012",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:27",
+          "archivo_local": "data/documentos/wikipedia_es/reforma-laboral-espanola-de-2012.txt"
+        },
+        {
+          "titulo": "Rescate bancario español",
+          "url": "https://es.wikipedia.org/wiki/Rescate_bancario_espa%C3%B1ol",
+          "editor": "Wikipedia (es)",
+          "idioma": "es",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:45:26",
+          "archivo_local": "data/documentos/wikipedia_es/rescate-bancario-espanol.txt"
+        }
+      ]
+    },
+    "web_federalreservehistory": {
+      "fuente": "Federal Reserve History (ensayos web)",
+      "archivos": 21,
+      "enlaces": [
+        {
+          "titulo": "Bank Holiday of 1933",
+          "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:24",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-bank-holiday-of-1933.txt"
+        },
+        {
+          "titulo": "Banking Act of 1933 (Glass-Steagall)",
+          "url": "https://www.federalreservehistory.org/essays/glass-steagall-act",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:27",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-glass-steagall-act.txt"
+        },
+        {
+          "titulo": "Banking Panics of 1930-31",
+          "url": "https://www.federalreservehistory.org/essays/banking-panics-1930-31",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:23",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-banking-panics-1930-31.txt"
+        },
+        {
+          "titulo": "Creation of the Bretton Woods System",
+          "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:29",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-bretton-woods-created.txt"
+        },
+        {
+          "titulo": "Federal Reserve Act Signed into Law",
+          "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:19",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-federal-reserve-act-signed.txt"
+        },
+        {
+          "titulo": "Latin American Debt Crisis of the 1980s",
+          "url": "https://www.federalreservehistory.org/essays/latin-american-debt-crisis",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:37",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-latin-american-debt-crisis.txt"
+        },
+        {
+          "titulo": "Launch of the Bretton Woods System",
+          "url": "https://www.federalreservehistory.org/essays/bretton-woods-launched",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:30",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-bretton-woods-launched.txt"
+        },
+        {
+          "titulo": "Near Failure of Long-Term Capital Management",
+          "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:41",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-ltcm-near-failure.txt"
+        },
+        {
+          "titulo": "Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls",
+          "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:31",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-gold-convertibility-ends.txt"
+        },
+        {
+          "titulo": "Oil Shock of 1973-74",
+          "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:33",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-oil-shock-of-1973-74.txt"
+        },
+        {
+          "titulo": "Roosevelt's Gold Program",
+          "url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:26",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-roosevelts-gold-program.txt"
+        },
+        {
+          "titulo": "Savings and Loan Crisis",
+          "url": "https://www.federalreservehistory.org/essays/savings-and-loan-crisis",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:38",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-savings-and-loan-crisis.txt"
+        },
+        {
+          "titulo": "Stock Market Crash of 1929",
+          "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:20",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-stock-market-crash-of-1929.txt"
+        },
+        {
+          "titulo": "Stock Market Crash of 1987",
+          "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:40",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-stock-market-crash-of-1987.txt"
+        },
+        {
+          "titulo": "Subprime Mortgage Crisis",
+          "url": "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:44",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-subprime-mortgage-crisis.txt"
+        },
+        {
+          "titulo": "The Great Depression",
+          "url": "https://www.federalreservehistory.org/essays/great-depression",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:22",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-great-depression.txt"
+        },
+        {
+          "titulo": "The Great Inflation",
+          "url": "https://www.federalreservehistory.org/essays/great-inflation",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:34",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-great-inflation.txt"
+        },
+        {
+          "titulo": "The Great Moderation",
+          "url": "https://www.federalreservehistory.org/essays/great-moderation",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:42",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-great-moderation.txt"
+        },
+        {
+          "titulo": "The Great Recession",
+          "url": "https://www.federalreservehistory.org/essays/great-recession-of-200709",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:45",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-great-recession-of-200709.txt"
+        },
+        {
+          "titulo": "The Great Recession and Its Aftermath",
+          "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:47",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-great-recession-and-its-aftermath.txt"
+        },
+        {
+          "titulo": "Volcker's Announcement of Anti-Inflation Measures",
+          "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures",
+          "editor": "federalreservehistory.org",
+          "idioma": "en",
+          "formato": "txt",
+          "fecha_descarga": "2026-12-08T18:31:36",
+          "archivo_local": "data/documentos/web_federalreservehistory/essays-anti-inflation-measures.txt"
+        }
+      ]
+    },
+    "pdf": {
+      "fuente": "Informes en PDF de organismos",
+      "archivos": 29,
+      "enlaces": [
+        {
+          "titulo": "ECB Occasional Paper No 109 (2010)",
+          "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecbocp109.pdf",
+          "editor": "BCE",
+          "fecha_publicacion": "2010",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 81,
+          "fecha_descarga": "2026-12-08T18:33:59",
+          "archivo_local": "data/documentos/pdf/ecb_op109_2010.pdf"
+        },
+        {
+          "titulo": "Safeguarding the euro as a currency beyond the state (ECB OP 173)",
+          "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecbop173.en.pdf",
+          "editor": "BCE",
+          "autor": "Ad van Riet",
+          "fecha_publicacion": "2016-05",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 68,
+          "fecha_descarga": "2026-12-08T18:34:03",
+          "archivo_local": "data/documentos/pdf/ecb_op173_2016.pdf"
+        },
+        {
+          "titulo": "The determinants of euro area sovereign bond yield spreads during the crisis (ECB Monthly Bulletin, May 2014)",
+          "url": "https://www.ecb.europa.eu/pub/pdf/other/art1_mb201405en_pp67-83en.pdf",
+          "editor": "BCE",
+          "fecha_publicacion": "2014-05",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 17,
+          "fecha_descarga": "2026-12-08T18:34:04",
+          "archivo_local": "data/documentos/pdf/ecb_mb_2014_05_spreads.pdf"
+        },
+        {
+          "titulo": "The mutating euro area crisis: is the balance between sceptics and advocates shifting? (ECB OP 144)",
+          "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecbocp144.pdf",
+          "editor": "BCE",
+          "autor": "Francesco Paolo Mongelli",
+          "fecha_publicacion": "2013-02",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 44,
+          "fecha_descarga": "2026-12-08T18:34:01",
+          "archivo_local": "data/documentos/pdf/ecb_op144_2013.pdf"
+        },
+        {
+          "titulo": "BIS 17th Annual Report (1946-1947)",
+          "url": "https://www.bis.org/publications/annual-report-1947.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1947",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 177,
+          "fecha_descarga": "2026-12-08T18:47:36",
+          "archivo_local": "data/documentos/pdf/bis_ar1947_en.pdf"
+        },
+        {
+          "titulo": "BIS 29th Annual Report (1958-1959)",
+          "url": "https://www.bis.org/publications/annual-report-1959.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1959",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 256,
+          "fecha_descarga": "2026-12-08T18:47:42",
+          "archivo_local": "data/documentos/pdf/bis_ar1959_en.pdf"
+        },
+        {
+          "titulo": "BIS 42nd Annual Report (1971-1972)",
+          "url": "https://www.bis.org/publications/annual-report-1972.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1972",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 204,
+          "fecha_descarga": "2026-12-08T18:47:46",
+          "archivo_local": "data/documentos/pdf/bis_ar1972_en.pdf"
+        },
+        {
+          "titulo": "BIS 44th Annual Report (1973-1974)",
+          "url": "https://www.bis.org/publications/annual-report-1974.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1974",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 211,
+          "fecha_descarga": "2026-12-08T18:47:53",
+          "archivo_local": "data/documentos/pdf/bis_ar1974_en.pdf"
+        },
+        {
+          "titulo": "BIS 50th Annual Report (1979-1980)",
+          "url": "https://www.bis.org/publications/annual-report-1980.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1980",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 196,
+          "fecha_descarga": "2026-12-08T18:47:58",
+          "archivo_local": "data/documentos/pdf/bis_ar1980_en.pdf"
+        },
+        {
+          "titulo": "BIS 53rd Annual Report (1982-1983)",
+          "url": "https://www.bis.org/publications/annual-report-1983.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1983",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 199,
+          "fecha_descarga": "2026-12-08T18:48:07",
+          "archivo_local": "data/documentos/pdf/bis_ar1983_en.pdf"
+        },
+        {
+          "titulo": "BIS 58th Annual Report (1987-1988)",
+          "url": "https://www.bis.org/publications/annual-report-1988.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1988",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 229,
+          "fecha_descarga": "2026-12-08T18:48:48",
+          "archivo_local": "data/documentos/pdf/bis_ar1988_en.pdf"
+        },
+        {
+          "titulo": "BIS 63rd Annual Report (1992-1993)",
+          "url": "https://www.bis.org/publications/annual-report-1993.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1993",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 239,
+          "fecha_descarga": "2026-12-08T18:49:20",
+          "archivo_local": "data/documentos/pdf/bis_ar1993_en.pdf"
+        },
+        {
+          "titulo": "BIS Fourth Annual Report (1933-1934)",
+          "url": "https://www.bis.org/publications/annual-report-1934.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1934-05",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 82,
+          "fecha_descarga": "2026-12-08T18:47:25",
+          "archivo_local": "data/documentos/pdf/bis_ar1934_en.pdf"
+        },
+        {
+          "titulo": "BIS Seventh Annual Report (1936-1937)",
+          "url": "https://www.bis.org/publications/annual-report-1937.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1937",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 126,
+          "fecha_descarga": "2026-12-08T18:47:31",
+          "archivo_local": "data/documentos/pdf/bis_ar1937_en.pdf"
+        },
+        {
+          "titulo": "BIS Third Annual Report (1932-1933)",
+          "url": "https://www.bis.org/publications/annual-report-1933.pdf",
+          "editor": "BIS",
+          "fecha_publicacion": "1933-05",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 80,
+          "fecha_descarga": "2026-12-08T18:47:22",
+          "archivo_local": "data/documentos/pdf/bis_ar1933_en.pdf"
+        },
+        {
+          "titulo": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+          "url": "https://documents1.worldbank.org/curated/en/975081468244550798/pdf/multi-page.pdf",
+          "editor": "Banco Mundial",
+          "fecha_publicacion": "1993-09",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 402,
+          "fecha_descarga": "2026-12-08T18:49:34",
+          "archivo_local": "data/documentos/pdf/wb_east_asian_miracle_1993.pdf"
+        },
+        {
+          "titulo": "Banco de España, Informe Anual 2011, cap. 6: La evolución financiera en España",
+          "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/11/Fich/cap6.pdf",
+          "editor": "Banco de España",
+          "fecha_publicacion": "2012",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 22,
+          "fecha_descarga": "2026-12-08T18:49:35",
+          "archivo_local": "data/documentos/pdf/bde_informe_anual_2011_cap6.pdf"
+        },
+        {
+          "titulo": "Banco de España, Informe Anual 2012",
+          "url": "https://ddd.uab.cat/pub/infanu/47244/iaBANESPa2012ispa.pdf",
+          "editor": "Banco de España",
+          "fecha_publicacion": "2013-05",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 280,
+          "fecha_descarga": "2026-12-08T18:34:07",
+          "archivo_local": "data/documentos/pdf/bde_informe_anual_2012.pdf"
+        },
+        {
+          "titulo": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+          "url": "https://www.bde.es/f/webbde/Secciones/Publicaciones/InformesBoletinesRevistas/InformesEstabilidadFinancera/12/IEF_noviembre2012.pdf",
+          "editor": "Banco de España",
+          "fecha_publicacion": "2012-11",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 50,
+          "fecha_descarga": "2026-12-08T18:34:09",
+          "archivo_local": "data/documentos/pdf/bde_ief_noviembre_2012.pdf"
+        },
+        {
+          "titulo": "El gobierno corporativo de entidades emisoras de valores cotizados en mercados oficiales. Un resumen del informe anual del ejercicio 2004 (Estabilidad Financiera n.º 10)",
+          "url": "https://repositorio.bde.es/bitstream/123456789/23063/1/05_Gobierno_corporativo.pdf",
+          "editor": "Banco de España",
+          "autor": "Paulino García Suárez",
+          "fecha_publicacion": "2006",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 22,
+          "fecha_descarga": "2026-12-09",
+          "archivo_local": "data/documentos/pdf/bde_gobierno_corporativo_2004.pdf"
+        },
+        {
+          "titulo": "El problema de la deuda: gestación, desarrollo, crisis y perspectivas",
+          "url": "https://repositorio.cepal.org/server/api/core/bitstreams/3fd92d51-9900-4828-84a1-646897304f01/content",
+          "editor": "CEPAL",
+          "fecha_publicacion": "1986-03",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 60,
+          "fecha_descarga": "2026-12-08T18:49:51",
+          "archivo_local": "data/documentos/pdf/cepal_problema_deuda.pdf"
+        },
+        {
+          "titulo": "El proceso de ajuste en América Latina 1981-1986",
+          "url": "https://repositorio.cepal.org/server/api/core/bitstreams/8afb4109-b590-40d2-8b41-731ce6a2ec75/content",
+          "editor": "CEPAL",
+          "autor": "Bianchi, Devlin, Ramos",
+          "fecha_publicacion": "1986",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 80,
+          "fecha_descarga": "2026-12-08T18:49:47",
+          "archivo_local": "data/documentos/pdf/cepal_proceso_ajuste_1981_1986.pdf"
+        },
+        {
+          "titulo": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+          "url": "https://repositorio.cepal.org/bitstream/handle/11362/37070/S20131019_es.pdf",
+          "editor": "CEPAL",
+          "autor": "Ocampo, Stallings, Bustillo, Velloso, Frenkel",
+          "fecha_publicacion": "2014-05",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 176,
+          "fecha_descarga": "2026-12-08T18:34:17",
+          "archivo_local": "data/documentos/pdf/cepal_crisis_deuda_perspectiva_historica_2014.pdf"
+        },
+        {
+          "titulo": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+          "url": "https://repositorio.cepal.org/server/api/core/bitstreams/d9bdfbc7-2ac6-42d0-b266-b3fb30604028/content",
+          "editor": "CEPAL",
+          "fecha_publicacion": "1988-09",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 92,
+          "fecha_descarga": "2026-12-08T18:49:39",
+          "archivo_local": "data/documentos/pdf/cepal_evolucion_deuda_externa_1988.pdf"
+        },
+        {
+          "titulo": "CNE: Informe sobre la propuesta de autorización a Enron España Generación de una central de ciclo combinado en Arcos de la Frontera (Cádiz)",
+          "url": "https://www.cnmc.es/sites/default/files/1576817_8.pdf",
+          "editor": "Comisión Nacional de Energía",
+          "fecha_publicacion": "2000-05",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 10,
+          "fecha_descarga": "2026-12-09T18:49:45",
+          "archivo_local": "data/documentos/pdf/cne_enron_arcos_autorizacion_2000.pdf"
+        },
+        {
+          "titulo": "CNE: Resolución del conflicto de acceso a la red de transporte C.A.T.R. 2/2001 (Enron España Energía frente a Enagás)",
+          "url": "https://cnmc.es/sites/default/files/1574234_9.pdf",
+          "editor": "Comisión Nacional de Energía",
+          "fecha_publicacion": "2001-05",
+          "idioma": "es",
+          "formato": "pdf",
+          "paginas": 47,
+          "fecha_descarga": "2026-12-09T18:49:46",
+          "archivo_local": "data/documentos/pdf/cne_enron_enagas_conflicto_2001.pdf"
+        },
+        {
+          "titulo": "IMF World Economic Outlook, October 2020: A Long and Difficult Ascent",
+          "url": "https://www.imf.org/-/media/files/publications/weo/2020/october/english/text.pdf",
+          "editor": "FMI",
+          "fecha_publicacion": "2020-10",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 204,
+          "fecha_descarga": "2026-12-08T18:33:54",
+          "archivo_local": "data/documentos/pdf/imf_weo_2020_oct.pdf"
+        },
+        {
+          "titulo": "World Economic Situation and Prospects 2009",
+          "url": "https://desapublications.un.org/file/515/download",
+          "editor": "ONU DESA",
+          "fecha_publicacion": "2009-01",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 188,
+          "fecha_descarga": "2026-12-08T18:49:24",
+          "archivo_local": "data/documentos/pdf/un_wesp_2009.pdf"
+        },
+        {
+          "titulo": "World Economic Situation and Prospects 2010",
+          "url": "https://desapublications.un.org/file/516/download",
+          "editor": "ONU DESA",
+          "fecha_publicacion": "2010-01",
+          "idioma": "en",
+          "formato": "pdf",
+          "paginas": 202,
+          "fecha_descarga": "2026-12-08T18:49:26",
+          "archivo_local": "data/documentos/pdf/un_wesp_2010.pdf"
+        }
+      ]
+    }
+  },
+  "series": {
+    "serie/banco_mundial": {
+      "fuente": "Banco Mundial · World Development Indicators",
+      "archivos": 30,
+      "enlaces": [
+        {
+          "titulo": "Banco Mundial WDI BN.CAB.XOKA.GD.ZS (API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/BN.CAB.XOKA.GD.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI BN.CAB.XOKA.GD.ZS (Metadata_Country_API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/BN.CAB.XOKA.GD.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/BN.CAB.XOKA.GD.ZS/Metadata_Country_API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI BN.CAB.XOKA.GD.ZS (Metadata_Indicator_API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/BN.CAB.XOKA.GD.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/BN.CAB.XOKA.GD.ZS/Metadata_Indicator_API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI FP.CPI.TOTL.ZG (API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_256920.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:28",
+          "archivo_local": "data/series/descargas/banco_mundial/FP.CPI.TOTL.ZG/API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_256920.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI FP.CPI.TOTL.ZG (Metadata_Country_API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_256920.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:28",
+          "archivo_local": "data/series/descargas/banco_mundial/FP.CPI.TOTL.ZG/Metadata_Country_API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_256920.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI FP.CPI.TOTL.ZG (Metadata_Indicator_API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_256920.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:28",
+          "archivo_local": "data/series/descargas/banco_mundial/FP.CPI.TOTL.ZG/Metadata_Indicator_API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_256920.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI GC.DOD.TOTL.GD.ZS (API_GC.DOD.TOTL.GD.ZS_DS2_en_csv_v2_265072.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/GC.DOD.TOTL.GD.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:29",
+          "archivo_local": "data/series/descargas/banco_mundial/GC.DOD.TOTL.GD.ZS/API_GC.DOD.TOTL.GD.ZS_DS2_en_csv_v2_265072.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI GC.DOD.TOTL.GD.ZS (Metadata_Country_API_GC.DOD.TOTL.GD.ZS_DS2_en_csv_v2_265072.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/GC.DOD.TOTL.GD.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:29",
+          "archivo_local": "data/series/descargas/banco_mundial/GC.DOD.TOTL.GD.ZS/Metadata_Country_API_GC.DOD.TOTL.GD.ZS_DS2_en_csv_v2_265072.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI GC.DOD.TOTL.GD.ZS (Metadata_Indicator_API_GC.DOD.TOTL.GD.ZS_DS2_en_csv_v2_265072.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/GC.DOD.TOTL.GD.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:29",
+          "archivo_local": "data/series/descargas/banco_mundial/GC.DOD.TOTL.GD.ZS/Metadata_Indicator_API_GC.DOD.TOTL.GD.ZS_DS2_en_csv_v2_265072.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NE.EXP.GNFS.ZS (API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_256572.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/NE.EXP.GNFS.ZS/API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_256572.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NE.EXP.GNFS.ZS (Metadata_Country_API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_256572.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/NE.EXP.GNFS.ZS/Metadata_Country_API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_256572.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NE.EXP.GNFS.ZS (Metadata_Indicator_API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_256572.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/NE.EXP.GNFS.ZS/Metadata_Indicator_API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_256572.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NE.TRD.GNFS.ZS (API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_256222.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NE.TRD.GNFS.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_256222.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NE.TRD.GNFS.ZS (Metadata_Country_API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_256222.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NE.TRD.GNFS.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/NE.TRD.GNFS.ZS/Metadata_Country_API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_256222.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NE.TRD.GNFS.ZS (Metadata_Indicator_API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_256222.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NE.TRD.GNFS.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:30",
+          "archivo_local": "data/series/descargas/banco_mundial/NE.TRD.GNFS.ZS/Metadata_Indicator_API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_256222.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.CD (API_NY.GDP.MKTP.CD_DS2_en_csv_v2_257049.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_257049.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.CD (Metadata_Country_API_NY.GDP.MKTP.CD_DS2_en_csv_v2_257049.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.CD/Metadata_Country_API_NY.GDP.MKTP.CD_DS2_en_csv_v2_257049.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.CD (Metadata_Indicator_API_NY.GDP.MKTP.CD_DS2_en_csv_v2_257049.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.CD/Metadata_Indicator_API_NY.GDP.MKTP.CD_DS2_en_csv_v2_257049.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.KD (API_NY.GDP.MKTP.KD_DS2_en_csv_v2_263429.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_263429.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.KD (Metadata_Country_API_NY.GDP.MKTP.KD_DS2_en_csv_v2_263429.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.KD/Metadata_Country_API_NY.GDP.MKTP.KD_DS2_en_csv_v2_263429.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.KD (Metadata_Indicator_API_NY.GDP.MKTP.KD_DS2_en_csv_v2_263429.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.KD/Metadata_Indicator_API_NY.GDP.MKTP.KD_DS2_en_csv_v2_263429.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.KD.ZG (API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.KD.ZG (Metadata_Country_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.KD.ZG/Metadata_Country_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.MKTP.KD.ZG (Metadata_Indicator_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:26",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.MKTP.KD.ZG/Metadata_Indicator_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.PCAP.KD (API_NY.GDP.PCAP.KD_DS2_en_csv_v2_256881.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_256881.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.PCAP.KD (Metadata_Country_API_NY.GDP.PCAP.KD_DS2_en_csv_v2_256881.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.PCAP.KD/Metadata_Country_API_NY.GDP.PCAP.KD_DS2_en_csv_v2_256881.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI NY.GDP.PCAP.KD (Metadata_Indicator_API_NY.GDP.PCAP.KD_DS2_en_csv_v2_256881.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:27",
+          "archivo_local": "data/series/descargas/banco_mundial/NY.GDP.PCAP.KD/Metadata_Indicator_API_NY.GDP.PCAP.KD_DS2_en_csv_v2_256881.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI SL.UEM.TOTL.ZS (API_SL.UEM.TOTL.ZS_DS2_en_csv_v2_257259.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/SL.UEM.TOTL.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:28",
+          "archivo_local": "data/series/descargas/banco_mundial/SL.UEM.TOTL.ZS/API_SL.UEM.TOTL.ZS_DS2_en_csv_v2_257259.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI SL.UEM.TOTL.ZS (Metadata_Country_API_SL.UEM.TOTL.ZS_DS2_en_csv_v2_257259.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/SL.UEM.TOTL.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:28",
+          "archivo_local": "data/series/descargas/banco_mundial/SL.UEM.TOTL.ZS/Metadata_Country_API_SL.UEM.TOTL.ZS_DS2_en_csv_v2_257259.csv"
+        },
+        {
+          "titulo": "Banco Mundial WDI SL.UEM.TOTL.ZS (Metadata_Indicator_API_SL.UEM.TOTL.ZS_DS2_en_csv_v2_257259.csv)",
+          "url": "https://api.worldbank.org/v2/en/indicator/SL.UEM.TOTL.ZS?downloadformat=csv",
+          "editor": "banco_mundial",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:28",
+          "archivo_local": "data/series/descargas/banco_mundial/SL.UEM.TOTL.ZS/Metadata_Indicator_API_SL.UEM.TOTL.ZS_DS2_en_csv_v2_257259.csv"
+        }
+      ]
+    },
+    "serie/fmi_weo": {
+      "fuente": "FMI · World Economic Outlook (DataMapper)",
+      "archivos": 9,
+      "enlaces": [
+        {
+          "titulo": "FMI DataMapper: lista de countries",
+          "url": "https://www.imf.org/external/datamapper/api/v1/countries",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:25",
+          "archivo_local": "data/series/descargas/fmi/_countries.json"
+        },
+        {
+          "titulo": "FMI DataMapper: lista de groups",
+          "url": "https://www.imf.org/external/datamapper/api/v1/groups",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:26",
+          "archivo_local": "data/series/descargas/fmi/_groups.json"
+        },
+        {
+          "titulo": "FMI DataMapper: lista de regions",
+          "url": "https://www.imf.org/external/datamapper/api/v1/regions",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:26",
+          "archivo_local": "data/series/descargas/fmi/_regions.json"
+        },
+        {
+          "titulo": "FMI WEO DataMapper BCA_NGDPD",
+          "url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:33",
+          "archivo_local": "data/series/descargas/fmi/BCA_NGDPD.json"
+        },
+        {
+          "titulo": "FMI WEO DataMapper GGXCNL_NGDP",
+          "url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:33",
+          "archivo_local": "data/series/descargas/fmi/GGXCNL_NGDP.json"
+        },
+        {
+          "titulo": "FMI WEO DataMapper GGXWDG_NGDP",
+          "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:32",
+          "archivo_local": "data/series/descargas/fmi/GGXWDG_NGDP.json"
+        },
+        {
+          "titulo": "FMI WEO DataMapper LUR",
+          "url": "https://www.imf.org/external/datamapper/api/v1/LUR",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:32",
+          "archivo_local": "data/series/descargas/fmi/LUR.json"
+        },
+        {
+          "titulo": "FMI WEO DataMapper NGDP_RPCH",
+          "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:31",
+          "archivo_local": "data/series/descargas/fmi/NGDP_RPCH.json"
+        },
+        {
+          "titulo": "FMI WEO DataMapper PCPIPCH",
+          "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
+          "editor": "fmi_weo",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:31",
+          "archivo_local": "data/series/descargas/fmi/PCPIPCH.json"
+        }
+      ]
+    },
+    "serie/eurostat": {
+      "fuente": "Eurostat",
+      "archivos": 8,
+      "enlaces": [
+        {
+          "titulo": "Eurostat gov_10dd_edpt1 {'na_item': 'GD', 'sector': 'S13', 'unit': 'PC_GDP'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&na_item=GD&sector=S13&unit=PC_GDP",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:40",
+          "archivo_local": "data/series/descargas/eurostat/es_deuda.json"
+        },
+        {
+          "titulo": "Eurostat nama_10_gdp {'na_item': 'B1GQ', 'unit': 'CLV_PCH_PRE'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&na_item=B1GQ&unit=CLV_PCH_PRE",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:35",
+          "archivo_local": "data/series/descargas/eurostat/es_pib_real_crec.json"
+        },
+        {
+          "titulo": "Eurostat nama_10_gdp {'na_item': 'B1GQ'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&na_item=B1GQ",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:37",
+          "archivo_local": "data/series/descargas/eurostat/es_pib_real.json"
+        },
+        {
+          "titulo": "Eurostat nama_10_pc {'na_item': 'B1GQ'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&na_item=B1GQ",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:38",
+          "archivo_local": "data/series/descargas/eurostat/es_pib_pc_real.json"
+        },
+        {
+          "titulo": "Eurostat namq_10_gdp {'na_item': 'B1GQ', 's_adj': 'SCA', 'unit': 'CLV_PCH_PRE'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&na_item=B1GQ&s_adj=SCA&unit=CLV_PCH_PRE",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:41",
+          "archivo_local": "data/series/descargas/eurostat/es_pib_trim_intertrimestral.json"
+        },
+        {
+          "titulo": "Eurostat namq_10_gdp {'na_item': 'B1GQ', 's_adj': 'SCA', 'unit': 'CLV_PCH_SM'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&na_item=B1GQ&s_adj=SCA&unit=CLV_PCH_SM",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:40",
+          "archivo_local": "data/series/descargas/eurostat/es_pib_trim_interanual.json"
+        },
+        {
+          "titulo": "Eurostat prc_hicp_aind {'coicop': 'CP00', 'unit': 'RCH_A_AVG'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&coicop=CP00&unit=RCH_A_AVG",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:39",
+          "archivo_local": "data/series/descargas/eurostat/es_inflacion.json"
+        },
+        {
+          "titulo": "Eurostat une_rt_a {'age': 'Y15-74', 'sex': 'T', 'unit': 'PC_ACT'}",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&lang=EN&geo=EA20&geo=EU27_2020&geo=ES&geo=DE&geo=FR&geo=IT&geo=PT&geo=EL&geo=IE&geo=NL&geo=BE&geo=AT&geo=FI&geo=PL&geo=SE&geo=DK&age=Y15-74&sex=T&unit=PC_ACT",
+          "editor": "eurostat",
+          "idioma": "en",
+          "formato": "json",
+          "fecha_descarga": "2026-12-08T18:34:34",
+          "archivo_local": "data/series/descargas/eurostat/es_desempleo.json"
+        }
+      ]
+    },
+    "serie/fred": {
+      "fuente": "FRED · Reserva Federal de St. Louis",
+      "archivos": 5,
+      "enlaces": [
+        {
+          "titulo": "FRED A191RL1A225NBEA",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1A225NBEA",
+          "editor": "fred",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:41",
+          "archivo_local": "data/series/descargas/fred/A191RL1A225NBEA.csv"
+        },
+        {
+          "titulo": "FRED CPIAUCNS",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS",
+          "editor": "fred",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:42",
+          "archivo_local": "data/series/descargas/fred/CPIAUCNS.csv"
+        },
+        {
+          "titulo": "FRED FEDFUNDS",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+          "editor": "fred",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:42",
+          "archivo_local": "data/series/descargas/fred/FEDFUNDS.csv"
+        },
+        {
+          "titulo": "FRED UNRATE",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+          "editor": "fred",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-08T18:34:42",
+          "archivo_local": "data/series/descargas/fred/UNRATE.csv"
+        },
+        {
+          "titulo": "FRED WTISPLC",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTISPLC",
+          "editor": "fred",
+          "idioma": "en",
+          "formato": "csv",
+          "fecha_descarga": "2026-12-15T14:02:03",
+          "archivo_local": "data/series/descargas/fred/WTISPLC.csv"
+        }
+      ]
+    },
+    "serie/maddison": {
+      "fuente": "Maddison Project Database 2023",
+      "archivos": 1,
+      "enlaces": [
+        {
+          "titulo": "Maddison Project Database 2023 (Bolt y van Zanden), Excel",
+          "url": "https://dataverse.nl/api/access/datafile/421302",
+          "pagina_de_la_fuente": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+          "idioma": "en",
+          "formato": "xlsx",
+          "fecha_descarga": "2026-12-08",
+          "archivo_local": "data/series/descargas/maddison/mpd2023_web.xlsx"
+        }
+      ]
+    },
+    "serie/jst": {
+      "fuente": "Jordà-Schularick-Taylor Macrohistory Database",
+      "archivos": 1,
+      "enlaces": [
+        {
+          "titulo": "Jordà-Schularick-Taylor Macrohistory Database, release 6 (Excel)",
+          "url": "https://www.macrohistory.net/app/download/9834512569/JSTdatasetR6.xlsx",
+          "pagina_de_la_fuente": "https://www.macrohistory.net/database/",
+          "idioma": "en",
+          "formato": "xlsx",
+          "fecha_descarga": "2026-12-15",
+          "archivo_local": "data/series/descargas/jst/JSTdatasetR6.xlsx"
+        }
+      ]
+    }
+  }
+}
