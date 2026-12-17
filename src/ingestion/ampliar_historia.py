@@ -28,6 +28,28 @@ TOPICS = {
                  'Geoeconomics', 'Industrial policy', '2021–2023 global supply chain crisis'],
     'energia': ['History of nuclear power', 'Three Mile Island accident',
                 'Critical raw materials', 'Energy transition'],
+    'guerras_siglo_20': ['World War I', 'Aftermath of World War I', 'Spanish Civil War',
+                         'Economy of Spain (1939–1959)', 'World War II', 'The Holocaust',
+                         'United Nations', 'Decolonization', 'Yugoslav Wars'],
+    'economia_siglo_20': ['Welfare state', 'Mass production', 'Post-Soviet states',
+                          'Transition economy'],
+    'conflictos_siglo_21': ['War in Afghanistan (2001–2021)', 'Iraq War',
+                             'Syrian civil war', 'Libyan civil war (2011)',
+                             'Yemeni civil war (2014–present)', 'War in the Sahel',
+                             'Gaza war', 'Sudanese civil war (2023–present)'],
+    'ia_y_economia': ['Workplace impact of artificial intelligence',
+                      'Generative artificial intelligence', 'Technological unemployment',
+                      'AI boom', 'Artificial intelligence industry in the United Kingdom',
+                      'Cryptocurrency'],
+    'acontecimientos_siglo_21': [
+        'September 11 attacks', 'Economic effects of the September 11 attacks',
+        'Pink tide', '2000s commodities boom', 'Arab Spring',
+        'Israeli–Palestinian conflict', 'Euromaidan',
+        'Annexation of Crimea by the Russian Federation', 'War in Donbas (2014–2022)',
+        'HIV/AIDS', 'Management of HIV/AIDS', 'HIV/AIDS in Africa',
+        'Belt and Road Initiative', 'China–United States trade war',
+        'Right-wing populism',
+    ],
 }
 
 

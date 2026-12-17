@@ -54,13 +54,10 @@ def contains(text, phrase):
 
 
 def get_country(question):
-    text = normalize(question)
-
-    matches = {
-        code
-        for name, code in COUNTRIES.items()
-        if contains(text, name)
-    }
+    from src.consultas_economicas import conectar, cargar_catalogo, detectar_paises
+    with conectar() as con:
+        paises, _ = cargar_catalogo(con)
+    matches = set(detectar_paises(question, paises))
 
     # Esta primera version exige un pais no ambiguo.
     if len(matches) != 1:

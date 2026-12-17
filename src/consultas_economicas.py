@@ -1,5 +1,6 @@
 
 from pathlib import Path
+import json
 import re
 import unicodedata
 
@@ -48,11 +49,21 @@ PAISES_ES = {
     "kazajistan": "KAZ",
     "kazajstan": "KAZ",
     "kazakstan": "KAZ",
+    "malasia": "MYS",
     "uzbekistan": "UZB",
     "kirguistan": "KGZ",
     "tayikistan": "TJK",
     "turkmenistan": "TKM",
 }
+
+# Unicode CLDR 49, nombres de territorios en español y códigos ISO 3166-1.
+# Fuente: https://github.com/unicode-org/cldr-json (licencia en UNICODE_LICENSE.txt).
+# Los nombres locales complementan los alias del proyecto.
+_nombres_cldr = json.loads((Path(__file__).with_name('country_names_es.json')).read_text(encoding='utf-8'))
+for _nombre, _codigo in _nombres_cldr.items():
+    _alias = ''.join(c for c in unicodedata.normalize('NFKD', _nombre.lower())
+                     if not unicodedata.combining(c))
+    PAISES_ES.setdefault(_alias, _codigo)
 
 
 def normalizar(texto):
@@ -83,7 +94,13 @@ PATRON_GENTILICIO = re.compile(
 def texto_economico(pregunta):
     """Normaliza la consulta para buscar datos sin modificar la pregunta original."""
     texto = " ".join(normalizar(pregunta).split())
-    texto = PATRON_GENTILICIO.sub(lambda m: GENTILICIOS[m[1]], texto)
+    # Un gentilicio puede formar parte del nombre de otro territorio, como
+    # Polinesia Francesa o Islas Turcas y Caicos. Preservar el nombre completo.
+    territorios = [m.span() for alias in PAISES_ES if ' ' in alias
+                   for m in re.finditer(r'(?<!\w)' + re.escape(alias) + r'(?!\w)', texto)]
+    texto = PATRON_GENTILICIO.sub(
+        lambda m: m.group() if any(a <= m.start() and m.end() <= b for a, b in territorios)
+        else GENTILICIOS[m[1]], texto)
     texto = re.sub(r"\bproducto (?:interno|interior) bruto\b", "pib", texto)
     # La base de precios y el denominador pueden expresarse en distinto orden.
     texto = re.sub(r"\b(pib|gdp) (real|nominal|a precios (?:constantes|corrientes)) "
@@ -158,13 +175,16 @@ def detectar_paises(pregunta, paises):
     }
 
     encontrados = set()
-
-    for nombre, codigo in PAISES_ES.items():
-        if codigo in disponibles and contiene(texto, nombre):
-            encontrados.add(codigo)
-
-    for codigo, nombre in paises:
-        if contiene(texto, normalizar(nombre)):
+    coincidencias = []
+    candidatos = [(nombre, codigo) for nombre, codigo in PAISES_ES.items() if codigo in disponibles]
+    candidatos += [(normalizar(nombre), codigo) for codigo, nombre in paises]
+    for nombre, codigo in candidatos:
+        for match in re.finditer(r'(?<!\w)' + re.escape(nombre) + r'(?!\w)', texto):
+            coincidencias.append((match.start(), match.end(), codigo))
+    # Un nombre largo como Guinea Ecuatorial no debe seleccionar también Guinea.
+    for inicio, fin, codigo in coincidencias:
+        if not any(a <= inicio and b >= fin and (a, b) != (inicio, fin)
+                   for a, b, _ in coincidencias):
             encontrados.add(codigo)
 
     # Admitir codigos ISO de tres letras en mayusculas.

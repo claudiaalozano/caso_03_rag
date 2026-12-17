@@ -4,6 +4,13 @@ from collections import Counter, defaultdict
 import math
 import re
 import unicodedata
+import json
+from pathlib import Path
+
+_path = Path(__file__).parent
+_es = json.loads((_path / 'country_names_es.json').read_text(encoding='utf-8'))
+_en = json.loads((_path / 'country_names_en.json').read_text(encoding='utf-8'))
+COUNTRY_ALIASES = {name: _en[code] for name, code in _es.items() if code in _en}
 
 
 def norm(s):

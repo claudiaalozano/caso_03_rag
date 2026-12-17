@@ -79,6 +79,22 @@ class WebTests(unittest.TestCase):
         self.assertIn("World Bank", data["passages"][0]["text"])
         self.assertEqual(self.claude.call_count, 2)
 
+    def test_latest_gdp_malaysia_spanish_name(self):
+        from src.consultas_economicas import conectar, formatear_numero
+        with conectar() as con:
+            year, value = con.execute("""
+                SELECT year, value FROM world_bank
+                WHERE country_code = 'MYS' AND indicator_code = 'NY.GDP.MKTP.CD'
+                  AND value IS NOT NULL ORDER BY year DESC LIMIT 1
+            """).fetchone()
+        self.claude.side_effect = [f'El PIB fue de {formatear_numero(value)} USD en {year} [F1].', APPROVED]
+        data = self.ask('cual es el pib de malasia?')
+        self.assertIn(f'{year}', data['text'])
+        self.assertIn(formatear_numero(value), data['text'])
+        self.assertIn('Malaysia (MYS)', data['passages'][0]['text'])
+        self.assertIn('NY.GDP.MKTP.CD', data['passages'][0]['text'])
+        self.retrieve.assert_not_called()
+
     def test_indicator(self):
         data = rag.get_numeric_evidence("¿Cuánto creció el PIB de España en 2020?")
         self.assertIn("NY.GDP.MKTP.KD.ZG", data)

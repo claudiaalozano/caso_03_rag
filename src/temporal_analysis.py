@@ -12,7 +12,7 @@ from typing import Any, Iterable
 
 import duckdb
 
-from src.consultas_economicas import DB_PATH, PAISES_ES, pide_crecimiento_pib, texto_economico
+from src.consultas_economicas import DB_PATH, PAISES_ES, detectar_paises, pide_crecimiento_pib, texto_economico
 
 STAGING_DB_PATH = DB_PATH.parent / "economic_history_staging.duckdb"
 
@@ -523,14 +523,10 @@ def resolve_visualization_entities(question: str, con: duckdb.DuckDBPyConnection
         by_code.setdefault(str(code).upper(), []).append(entity)
 
     found: dict[str, dict[str, str]] = {}
-    for alias, code in PAISES_ES.items():
-        if _has_phrase(text, _normalize_question(alias)):
-            for entity in by_code.get(str(code).upper(), []):
-                found[entity["entity"]] = entity
-    for entities in by_code.values():
-        for entity in entities:
-            if _has_phrase(text, _normalize_question(entity["entity_name"])):
-                found[entity["entity"]] = entity
+    catalog = [(code, entity['entity_name']) for code, entities in by_code.items() for entity in entities]
+    for code in detectar_paises(question, catalog):
+        for entity in by_code.get(code, []):
+            found[entity['entity']] = entity
     if not found:
         raise ValueError("No country or area name matched the available series")
     if len(found) > 5:

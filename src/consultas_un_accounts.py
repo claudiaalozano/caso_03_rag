@@ -156,8 +156,14 @@ def wants_un_accounts(question):
 # ==================================================
 
 def detect_countries(question, available):
+    from src.consultas_economicas import conectar, cargar_catalogo, detectar_paises
     text = normalize(question)
     found = set()
+
+    with conectar() as con:
+        paises, _ = cargar_catalogo(con)
+    codes = set(detectar_paises(question, paises))
+    found.update(name for code, name in paises if code in codes and name in available)
 
     for country in available:
         if contains(text, normalize(country)):

@@ -1,0 +1,322 @@
+{
+  "document_id": "73291899",
+  "document_type": "wikipedia",
+  "document": "AI boom",
+  "filename": "73291899_AI_boom.txt",
+  "document_path": "data/raw/wikipedia/ia_y_economia/73291899_AI_boom.txt",
+  "relative_path": "data/raw/wikipedia/ia_y_economia/73291899_AI_boom.txt",
+  "title": "AI boom",
+  "requested_title": "AI boom",
+  "source": "English Wikipedia",
+  "topic": "ia_y_economia",
+  "language": "en",
+  "page_id": "73291899",
+  "page": null,
+  "url": "https://en.wikipedia.org/wiki/AI_boom",
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1391808283",
+  "revision_id": 1391808283,
+  "revision_timestamp": "2026-12-16T02:57:10Z",
+  "downloaded_at_utc": "2026-12-17T07:11:25.117682+00:00",
+  "license": "CC BY-SA 4.0 (ver condiciones y atribución en Wikimedia)",
+  "metadata_match": "path",
+  "metadata_source_path": "data/raw/wikipedia/ia_y_economia/73291899_AI_boom.txt",
+  "content_sha256": "dee2ba627524b996f5069e4605d4542ca14e55c5c342e659d092f50efff95b5a",
+  "normalized_sha256": "51a42a3069fe1ee38ffa98ebb7d6f9543b9eb7307bf7370d2f552298fc4fa033",
+  "duplicate_candidates": [],
+  "characters": 29942,
+  "heading_format": "wiki",
+  "hierarchy_source": "data/raw/wikipedia/ia_y_economia/73291899_AI_boom.txt",
+  "total_sections": 29,
+  "sections": [
+    {
+      "section_id": "wiki_73291899_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The AI boom refers to an ongoing period of rapid growth in the field of artificial intelligence beginning in the early 2020s, while its roots trace back to the mid-2010s. Generative AI technologies include large language models (LLM), which generate text and code, image models, video models, and world models. This period is sometimes referred to as an AI spring, a term used to contrast it with previous AI winters. Key advances preceding the boom include the transformer (2017), generative pre-trained transformer (2018) and reinforcement learning from human feedback. During the boom, LLMs evolved via the reasoning model, mixture of experts technique, and multimodal learning. As of 2026, leading proprietary LLMs have been released by Anthropic, OpenAI, Google, Meta, and SpaceX in the United States. In China, companies favour open weights releases, led by Alibaba Cloud, DeepSeek, Moonshot AI, and Z.ai.\nCompanies are attempting to build artificial general intelligence, a type of hypothetical AI that has the ability to replace the large majority of human jobs; and superintelligence, machines that have general intelligence that far surpass those of the most gifted human experts. The boom has impacted the semiconductor industry, contributing to a global memory supply shortage. In a ranking published in June 2026, Nvidia was the world's largest corporation by capitalization, while TSMC, Broadcom, and Samsung were among the ten largest. In October 2026, Similarweb ranked chatgpt.com the fifth-most-visited website worldwide by visits.\nAI experts generally believe that superintelligence will pose substantial existential risk if developed, including permanent disempowerment and human extinction. They have expressed concern over a global coup d'etat through a world leader or CEO gaining control of a superintelligent machine, stable global totalitarianism, and disempowerment. Even if ASIs perform as instructed, experts warn that this could lead towards eternal totalitarianism through a singleton, with human support no longer necessary to maintain power. Other controversies of the AI boom include effects on privacy, threats to cybersecurity and biosecurity, use in warfare,environmental impact, dominance by Big Tech companies, effect on copyright, proliferation of deepfakes, a potential economic bubble, and destruction of human culture through AI-generative content.\nBy 2026, opinion of the AI boom received overwhelmingly negative reception, and opposition to the development of superintelligence has spread globally. Polling indicates that overwhelming majorities in the United States and Britain oppose attempted superintelligence development, are worried of extinction or disempowerment from its creation, and even if alignment is possible do not support its development, believing that it would destroy central parts of the human condition.  Public figures across the political spectrum have called for a ban on superintelligence's development. 2026 has seen widespread policy proposals to prevent superintelligence. \n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s1",
+      "section_index": 1,
+      "section_title": "History",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== History ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s2",
+      "section_index": 2,
+      "section_title": "Background",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s1",
+      "page": null,
+      "raw_heading": "=== Background ===\n",
+      "text": "AI research went through two periods of declining funding and interest, often called AI winters, one in the 1970s and another from the late 1980s into the early 1990s. The term came into use in the 1980s as researchers discussed the consequences of unmet expectations. AI gradually restored its reputation in the late 1990s and early 21st century by exploiting formal mathematical methods and by finding specific solutions to specific problems. By 2000, solutions developed by AI researchers were widely used.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s3",
+      "section_index": 3,
+      "section_title": "Rise of deep learning (2010–2019)",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s1",
+      "page": null,
+      "raw_heading": "=== Rise of deep learning (2010–2019) ===\n",
+      "text": "Deep learning began to dominate industry benchmarks in 2012 and was adopted throughout the field. Neural-network approaches also advanced natural language processing. In 2013, word2vec introduced efficient methods for learning distributed word representations.\nBeginning in the mid-2010s, generative AI systems began to rapidly improve. In 2014–2015, sequence-to-sequence and attention mechanisms advanced neural machine translation. In 2014, the introduction of models such as the variational autoencoder (VAE) and generative adversarial network (GAN) enabled effective deep generative modeling of complex data such as images.\nIn 2017, researchers at Google Brain introduced the transformer architecture in a paper titled \"Attention Is All You Need\". The transformer is based on self-attention, which later became the basis of many large language models. Large language models are trained on vast quantities of data and can be adapted to a wide range of tasks. They can discuss a huge number of topics and display general knowledge.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s4",
+      "section_index": 4,
+      "section_title": "Generative AI adoption (2020–present)",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s1",
+      "page": null,
+      "raw_heading": "=== Generative AI adoption (2020–present) ===\n",
+      "text": "\nIn March 2020, the pseudonymous developer 15 launched 15.ai, a free, non-commercial text-to-speech website that let users generate new dialogue in the voices of fictional characters. It used deep learning to reproduce realistic voices from relatively little recorded dialogue, and was capable of varying the emotional delivery of the generated speech. 15.ai is considered the first generative AI application of the AI boom, and popularized AI-generated voices in content creation and entertainment.\nInvestment in AI rose sharply in the early 2020s, with venture capital funding for generative AI companies increasing dramatically. Dealroom tracked about $18 billion in investment in startups and scaleups using AI in 2014 and $119 billion in 2021. Generative AI companies accounted for roughly a third of that funding in 2023 through 19 September. The commercial AI scene became dominated by American Big Tech companies, whose investments in this area surpassed those from U.S.-based venture capitalists. OpenAI's valuation reached $86 billion by early 2024, while NVIDIA's market capitalization surpassed $3.3 trillion by mid-2024, making it the world's largest company by market capitalization as the demand for AI-capable GPUs surged.\n\nGPT-3 is a large language model that was released in 2020 by OpenAI and is capable of generating high-quality human-like text. The text-to-image models DALL-E 2 and Midjourney were released in 2022. ChatGPT, an AI chatbot created by OpenAI, launched in November 2022 and drew an estimated 100 million unique visitors in January 2023. At the time, UBS analysts described its growth as unprecedented for a consumer internet application. The success of ChatGPT brought generative AI into the public consciousness, popularizing the use of generative AI for general-purpose text-based tasks.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s5",
+      "section_index": 5,
+      "section_title": "Advances",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Advances ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s6",
+      "section_index": 6,
+      "section_title": "Biomedical",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s5",
+      "page": null,
+      "raw_heading": "=== Biomedical ===\n",
+      "text": "In 2020, DeepMind's AlphaFold program, which is designed to predict a protein's three-dimensional structure from its amino acid sequence, achieved a median global distance test score of 92.4 across targets in CASP14. The structural biologist and Nobel Prize winner Venki Ramakrishnan called the result \"a stunning advance on the protein folding problem\". The ability to predict protein structures accurately based on the constituent amino acid sequence may accelerate drug discovery and enable a better understanding of diseases.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s7",
+      "section_index": 7,
+      "section_title": "Images and videos",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s5",
+      "page": null,
+      "raw_heading": "=== Images and videos ===\n",
+      "text": "\nIn 2015, Google released DeepDream, a generative AI that takes inputs from a previous image and morphs them to produce psychedelic images.\nIn January 2021, OpenAI introduced DALL-E, a text-to-image model that generated images from written descriptions. Soon after, other models followed, such as Stable Diffusion and Midjourney.\nIn a 2024 study, researchers at Drexel University found that detection tools developed for synthetic images performed poorly on AI-generated video. With the general public having access to these tools, it raises concerns about the ethical use of generative AI. There have been multiple occasions where misinformation has been spread over the internet about politics due to a generated or deepfake video, posing as a security threat.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s8",
+      "section_index": 8,
+      "section_title": "Language",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s5",
+      "page": null,
+      "raw_heading": "=== Language ===\n",
+      "text": "Large AI models have been released by OpenAI, Anthropic, Google DeepMind, Meta Superintelligence Labs, and SpaceXAI in the United States, and in China by Alibaba Cloud, DeepSeek, Moonshot AI, Z.ai, and ByteDance. Mistral AI, based in France, became Europe’s most valuable AI company in a September 2025 funding round. Open-source AI includes small language models, which are more suited to being run on personal computers. These include many models under Alibaba's Qwen, Google's Gemma, Nvidia's Nemotron, and Meta's Muse Glimmer.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s9",
+      "section_index": 9,
+      "section_title": "Open-weight Model Adoption",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Open-weight Model Adoption ==\n",
+      "text": "Hugging Face is an online platform where developers can download and share machine-learning models. Also, the platform regularly publishes reports on activity that’s happened on its Hub. On 14 August 2026, its State of Open Models: Summer 2026 Observations report, which reviewed every activity on its Hub over the first seven months of the year, was published. The figures shown are the total number of downloads done on the Hugging Face platform and not the total use of the models. Activity through APIs, private deployments, ModelScope, or any other distribution platform are not included.\nAccording to the report, Alibaba’s Qwen models were downloaded about 2.045 billion times on Hugging Face during the first seven months. The inclusion of repositories without declared parameter counts increased the figure to 2.061 billion. eWeek, citing Hugging Face, reported that Google’s Gemma models were downloaded about 418 million times, while Meta’s Llama models were downloaded 227 million times over the same period. The Next Web also reported that the download figure from Hugging Face is different from Alibaba's statement of its Qwen model being downloaded over three billion times across different platforms.\nA study by Zackary Okun Dunivin,“Who Uses Open-Weight Models? China and the Shifting Geography of AI in Science” reviewed about 21 million full-text scientific articles through June 2026 to record how different language-model families are used in science research. Dunivin made use of natural-language-processing methods to identify model names and distinguish papers that reported real model use from those that simply mentioned it. Through this process, there were about 157,446 published papers ready for analysis between January 2023 and June 2026.\nBetween January and June 2026, 16,125 papers reportedly used a single model family, and 44% of those papers used an open-weight model. 22% of the papers used Qwen, accounting for 49.9% of the open-weight model selections. Other models like Llama were used in 8.6%, DeepSeek in 3%, Google's Gemma in 1.9%, Mistral in 0.8% and OpenAI's GPT-OSS in 0.7%. For papers that made use of multiple model families, Qwen was seen in 62.1%, and GPT was seen in 64.6%.\nAccording to Dunivin’s study, the growing popularity of open-weight models was largely led by a small number of model families, especially Chinese-developed ones. However, this was not presented as evidence of a general move towards open science by the analysis. The adjusted estimates for 2026 revealed that Chinese-developed open-weight models were used in 37.1% of papers affiliated with Chinese institutions, compared with 9.2% of papers that had zero identifiable links to China. Dunivin’s study also found certain limitations, including incomplete coverage of research publications, viable errors in recognizing model use, and using institutional affiliations to figure out possible links to certain countries.\nThe reported figures measure different categories of activity. Hugging Face keeps records of the number of downloads on its Hub, while Dunivin's study analyzes the use of open-weight models reported in scientific papers. They don’t show market share, commercial use, or economic value directly. But, together, they can provide proof that open-weight models, especially Qwen, are now an integral part of the AI spectacle during the boom.\nGPT-3 is a large language model that was released in 2020 by OpenAI and is capable of generating human-like text. A new version called GPT-4 was released on 14 March 2023, and was used in the Microsoft Bing search engine.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s10",
+      "section_index": 10,
+      "section_title": "Software development",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s9",
+      "page": null,
+      "raw_heading": "=== Software development ===\n",
+      "text": "\nGenerative coding can be used to produce, edit, explain, and debug code. A 2026 study in the journal Management Science found that less experienced developers have higher adoption rates and greater productivity gains.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s11",
+      "section_index": 11,
+      "section_title": "Music and voice",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s9",
+      "page": null,
+      "raw_heading": "=== Music and voice ===\n",
+      "text": "In 2016, Google's DeepMind produced WaveNet. WaveNet allowed the generation of raw audio of speech and piano. WaveNet can generate different voices when given a speaker identity as an input. This acted as a fundamental building block for future models, allowing audio to be formed from scratch. This wouldn't only help with the production of music, but voice generation as well.\nOpenAI released Jukebox, the first large-scale model to generate songs, in 2020. Jukebox allowed for raw audio in different genres and styles.\nIn 2024, AI models capable of producing high-fidelity music became available to the public. In June 2024, AI-generated music services Udio and Suno AI were sued by a group of major record labels over copyright infringement concerns.\nIn March 2020, 15.ai was founded. 15.ai allowed for audio deepfakes. Tools such as ElevenLabs can clone a voice from a sample of recorded speech. Publicly available recordings of celebrities and politicians can be used to imitate their voices in speech or song. The voices of politicians, such as Joe Biden, have been used for fake robocalls to voters to attempt to manipulate elections.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s12",
+      "section_index": 12,
+      "section_title": "Impact",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Impact ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s13",
+      "section_index": 13,
+      "section_title": "Energy",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s12",
+      "page": null,
+      "raw_heading": "=== Energy ===\n",
+      "text": "\nTo meet the large energy demand driven by the build-out of AI data centers, the National Center for Energy Analytics expects the U.S. gas production to increase by 10 to 20% by 2030, with most of the additional electricity generation coming from burning natural gas. After 2030, those demands are projected to increasingly be met by additional solar capacity and nuclear energy.\nRising demand from data centers has put pressure on some power grids. In parts of the United States, utilities have delayed plans to retire fossil fuel power plants to help meet that demand. The International Energy Agency estimated that data centers worldwide consumed 485 TWh of electricity in 2025 and projected that they would consume about 950 TWh in 2030. It projected a threefold increase over the same period for data centers focused on AI.\nMicrosoft, Google, and Amazon have all invested in existing or proposed nuclear power plants to meet these demands. In September 2024, Microsoft signed a deal with Constellation Energy to purchase power from a reactor at Three Mile Island which had been shut down in 2019. Constellation initially planned to restart the reactor in 2028. In November 2026 it said it expected the unit to return to service in the second half of 2027, subject to regulatory approval. The reactor is next to the unit which caused the worst nuclear power accident in US history in 1979.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s14",
+      "section_index": 14,
+      "section_title": "Cultural",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s12",
+      "page": null,
+      "raw_heading": "=== Cultural ===\n",
+      "text": "According to a report from Pew Research, opinions on AI are divided, with most Americans expressing concerns over a lack of control over AI and potential negative effect on human creativity. Nikolova & Angrisani (2025) found that people are specifically distrustful of the use of AI in personal relationships, while being more accepting of its use in medicine, such as for creating new antibiotics.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s15",
+      "section_index": 15,
+      "section_title": "Business and economy",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s12",
+      "page": null,
+      "raw_heading": "=== Business and economy ===\n",
+      "text": "\nSome economists have been optimistic about the potential of the current wave of AI to boost productivity and economic growth. Notably, Stanford University economist Erik Brynjolfsson, in a series of articles has argued for an \"AI-powered Productivity Boom\"  and a \"Coming Productivity Boom\". At the same time, others like Northwestern University economist Robert Gordon remain more pessimistic. Brynjolfsson and Gordon have made a formal bet, registered at long bets, about the rate of productivity growth in the 2020s, to be resolved at the end of the decade.\nBig Tech companies view the AI boom as both opportunity and threat; Alphabet's Google, for example, realized that ChatGPT could be an innovator's dilemma-like replacement for Google Search. The company merged DeepMind and Google Brain, a rival internal unit, to accelerate its AI research.\nThe market capitalization of Nvidia, whose GPUs are in high demand to train and use generative AI models, rose to over US$3.3 trillion, making it the world's largest company by market capitalization as of 19 June 2024. It became the first company to reach US$4 trillion on 9 July 2025 and subsequently US$5 trillion on 29 October 2025.\nIn 2023, San Francisco's population increased for the first time in years, with the boom cited as a contributing factor.\nMachine learning resources, hardware or software can be bought and licensed off-the-shelf or as cloud platform services. This enables wide and publicly available uses, spreading AI skills. Over half of businesses consider AI to be a top organizational priority and to be the most crucial technological advancement in many decades.\nAcross industries, generative AI tools are becoming widely available through the AI boom and are increasingly used in businesses across regions. A main area of use is data analytics. Seen as an incremental change, machine learning improves industry performance. Businesses report AI to be most useful in increased process efficiency, improved decision-making and strengthening of existing services and products. Survey respondents reported revenue gains in several functions, including manufacturing, risk management and research and development. Among respondents whose organizations used AI in manufacturing, 16% reported that it had increased revenue in that function by more than 10% in 2022.\nDealroom estimated that investment in startups and scaleups using AI rose from $18 billion in 2014 to $119 billion in 2021. Generative AI companies accounted for roughly a third of the funding tracked in 2023 through 19 September. Further,  generative AI businesses have seen considerable venture capital investments even though regulatory and economic outlooks remain in question.\nTech giants capture the bulk of the monetary gains from AI and act as major suppliers to or customers of private users and other businesses.\nSome economists have argued that workers could use AI tools to increase their productivity. As many small businesses don't use AI, it's believed that if it's adopted by more businesses, the whole work structure could be changed, as many tasks will be automated by AI.\nThe U.S. Census Bureau's Business Trends and Outlook Survey found that about 10% of businesses used AI to produce goods or services in the last surveys before the question changed in 2025. In November 2025, the bureau broadened the question to cover AI use in any business function. From November 2025 through January 2026, 18% of firms reported using AI under that definition.\nAccording to Bell & Korinek (2023), the economic effect of AI could worsen economic inequality, which could potentially threaten democracy in ways which are separate from threats caused by AI's use in misinformation and propaganda.\nIn a ranking published in June 2026, Nvidia was the world's largest corporation by capitalization, and semiconductor companies TSMC, Broadcom, and Samsung were among the ten largest.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s16",
+      "section_index": 16,
+      "section_title": "Concerns",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Concerns ==\n",
+      "text": "The AI Futures Project, a forecasting non-profit says that:The default trajectory [of superintelligence development] is reckless and destabilizing. Each country and company is racing their competitors for AI dominance without time to think. Most likely, a ton of people will end up disempowered or killed. Maybe godlike AIs run circles around us and the age of humanity is over. Maybe a CEO or President establishes a permanent dictatorship. Maybe World War Three begins in the chaos, as countries without the best AIs fear losing their leverage. Maybe everything is surprisingly smooth and we \"only\" automate all labor and render everyone unemployable in a radically transformed world.AI experts generally believe that superintelligence will pose substantial existential risk if developed, including permanent disempowerment and human extinction. They have expressed concern over a global coup d'etat through a world leader or CEO gaining control of a superintelligent machine, stable global totalitarianism, and disempowerment. Even if ASIs perform as instructed, experts warn that this could lead towards eternal totalitarianism through a singleton, with human support no longer necessary to maintain power. Other controversies of the AI boom include effects on privacy, threats to cybersecurity and biosecurity, use in warfare, environmental impact, dominance by Big Tech companies, effect on copyright, proliferation of deepfakes, a potential economic bubble, and destruction of human culture through AI-generative content. In 2023, inaccuracy, cybersecurity and intellectual property infringement were considered to be the main risks associated with the boom, although not many actively attempted to mitigate the risk. Large language models have been criticized for reproducing biases inherited from their training data, including discriminatory biases related to ethnicity or gender. As a dual-use technology, AI carries risks of misuse by malicious actors. As AI becomes more sophisticated, it may eventually become cheaper and more efficient than human workers, which could cause technological unemployment and a transition period of economic turmoil. Reaction to the AI boom has been negative among the general public. Supports have hailed the new possibilities that AI creates, its sophistication and potential for benefiting humanity; while others denounced it for threatening job security and for giving 'uncanny' or flawed responses. Some observers argue an AI arms race or AI Cold War exists between the US and China. The term \"AI Cold War\" was coined in 2018 by Ian Bremmer and Nicholas Thompson in a Wired magazine article. Kai-Fu Lee, the president of Google China from 2005 to 2009, made a similar claim in his 2018 book AI Superpowers, further arguing \"If data is the new oil, then China is the new Saudi Arabia.\"\nThe organization projects that the development of superintelligence would likely \"result in either extinction or irreversible concentration of power\" from an AI-assisted, human-led singleton or a misaligned AI takeover. In November 2026, chief AI officer of Meta Platforms and head of its Superintelligence Labs, Alexandr Wang said: \"It is hard to imagine a world where humanity can maintain control over fully unconstrained recursive self-improvement. It is equally hard to imagine a world where humanity maintains control with superintelligence that is 1000-times smarter and more capable than humans in every field.\" Joe O’Brien, researcher at the Institute for AI Policy and Strategy, in the same month said that \"long, deliberate processes are not going to cut it for the pace at which this is moving\" and \"This is something that is going to have to be addressed under the current administration, with the incoming Congress. And quickly.\"\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s17",
+      "section_index": 17,
+      "section_title": "Dominance by tech giants",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Dominance by tech giants ===\n",
+      "text": "Commercial AI is dominated by American Big Tech companies such as Alphabet Inc., Amazon, Apple Inc., Meta Platforms, and Microsoft, whose investments in this area have surpassed those from U.S.-based venture capitalists. These companies own the majority of cloud infrastructure, AI chips, and computing power from data centers.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s18",
+      "section_index": 18,
+      "section_title": "Intellectual property",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Intellectual property ===\n",
+      "text": "\nTech companies such as Meta, OpenAI and Nvidia have been sued by artists, writers, journalists, and software developers for using their work to train AI models. Early large language models, such as GPT-1, used BookCorpus. The researchers chose it in part because books contain long passages of continuous text. ChatGPT aroused suspicion that its sources included libraries of pirated content after the chatbot produced detailed summaries of every part of Sarah Silverman's The Bedwetter and excerpts of paywalled content from The New York Times. In protest of the UK government holding consultations on how copyrighted music can legally be used to train AI models, more than a thousand musicians released Is This What We Want?, an album of recordings made in empty studios and performance spaces.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s19",
+      "section_index": 19,
+      "section_title": "Likeness and impersonation",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Likeness and impersonation ===\n",
+      "text": "\nThe ability to generate convincing, personalized messages as well as realistic images may facilitate large-scale misinformation, manipulation, and propaganda.\nOn 19 April 2024, as part of an ongoing feud with fellow rapper Kendrick Lamar, the artist Drake released the diss track \"Taylor Made Freestyle\", which featured AI-generated vocals imitating the voices of Tupac Shakur and Snoop Dogg. Shakur's estate threatened to sue over the use of Shakur's likeness, saying that it constituted a violation of Shakur's personality rights.\nOn 20 May 2024, following the release of a demo of updates to OpenAI's ChatGPT Voice Mode feature a week earlier, actor Scarlett Johansson issued a statement in relation to the \"Sky\" voice shown in the demo, accusing OpenAI of producing it to be very similar to her own, and her portrayal of the artificial intelligence voice assistant Samantha in the film Her (2013), despite Johansson refusing an earlier offer from the company to provide her voice for the system. The agent of the unnamed voice actress who voiced Sky stated that she had recorded her lines in her natural speaking voice and that OpenAI had not mentioned the movie Her nor Johansson.\nSeveral incidents involving the sharing of non-consensual deepfake pornography have occurred. In late January 2024, deepfake images of American musician Taylor Swift proliferated. Several experts have warned that deepfake pornography is more quickly created and disseminated, due to the relative ease of using the technology. Canada introduced federal legislation targeting sharing of non-consensual sexually explicit AI-generated photos; most provinces already had such laws. The Canadian bill, C-63, lapsed in 2025. In the United States, the DEFIANCE Act was introduced in the Senate in January 2024 and in the House in March.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s20",
+      "section_index": 20,
+      "section_title": "Environment",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Environment ===\n",
+      "text": "\nA large amount of electricity is needed to power generative AI products, making it more difficult for companies to achieve net zero emissions. Google reported that its greenhouse gas emissions in 2023 were 48% higher than in 2019, citing increased electricity use at its data centers and emissions from its supply chain.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s21",
+      "section_index": 21,
+      "section_title": "Biosecurity and cybersecurity",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Biosecurity and cybersecurity ===\n",
+      "text": "AI is expected by researchers of the Center for AI Safety to improve the \"accessibility, success rate, scale, speed, stealth and potency of cyberattacks\", potentially causing \"significant geopolitical turbulence\" if it reinforces attack more than defense. Concerns have been raised about the potential capability of future AI systems to engineer particularly lethal and contagious pathogens.\nThe AI boom is said to have started an arms race in which large companies are competing against each other to have the most powerful AI model on the market, with speed and profit prioritized over safety and user protection.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s22",
+      "section_index": 22,
+      "section_title": "Human extinction",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Human extinction ===\n",
+      "text": "\nIndustry leaders and others have signed the Statement on AI Risk, arguing that humanity might irreversibly lose control over a sufficiently advanced artificial general intelligence (AGI).\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s23",
+      "section_index": 23,
+      "section_title": "Digital sentience",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Digital sentience ===\n",
+      "text": "Coverage of advances in machine learning and artificial intelligence has coincided with discussions of digital sentience and morality, such as whether AI programs should be granted rights.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s24",
+      "section_index": 24,
+      "section_title": "Financial concerns and potential bubble",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Financial concerns and potential bubble ===\n",
+      "text": "\nMuch of the AI boom has been funded by loans and venture capital, but many commercial AI services remain of questionable practical utility or quality for business. Producers of generative AI, such as OpenAI, also themselves currently have costs greatly exceeding their revenue. As other major tech companies such as Nvidia are both heavily invested into AI and dependent on the AI ecosystem and its hardware demands for their own ongoing growth, this has raised speculation of a wider economic bubble in the tech industry, particularly if future demand falls short of the current levels of AI investment.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s25",
+      "section_index": 25,
+      "section_title": "Consumer access to computer hardware",
+      "section_level": 3,
+      "parent_section_id": "wiki_73291899_s16",
+      "page": null,
+      "raw_heading": "=== Consumer access to computer hardware ===\n",
+      "text": "\nHigh data center demand for computer hardware has contributed to shortages and price increases in a variety of personal computer components such as graphics cards, random-access memory, and solid-state drives. AI servers also use high-density interconnect (HDI) printed circuit boards. In its report on the first quarter of 2026, the Taiwan Printed Circuit Association attributed growth in HDI board shipments in part to demand for AI servers.\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s26",
+      "section_index": 26,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "\nAI bubble\nAI datacenter\nAI effect\nAI slop\nAI winter, a period of reduced funding and interest in artificial intelligence research\nHistory of artificial intelligence\nHistory of artificial neural networks\nHype cycle\nList of artificial intelligence projects\nList of artificial intelligence journals\nLists of open-source artificial intelligence software\nProgress in artificial intelligence\nRegulation of artificial intelligence\nTechnological singularity\nTimeline of artificial intelligence risks in global finance\n\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s27",
+      "section_index": 27,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_73291899_s28",
+      "section_index": 28,
+      "section_title": "Further reading",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Further reading ==\n",
+      "text": "Chen, Caiwei (26 March 2025). \"China built hundreds of AI data centers to catch the AI boom. Now many stand unused\". MIT Technology Review. Archived from the original on 26 March 2025. Retrieved 27 March 2025.\nHeath, Alex (5 December 2024). Why investors don't mind that AI is a money pit. The Verge. Retrieved 16 March 2025.\nVaswani, Ashish; Gomez, Aidan N; et al. (2017). \"Attention is All you Need\" (PDF). Advances in Neural Information Processing Systems. 30. Curran Associates, Inc.\nWeise, Karen; Metz, Cade; Grant, Nico; Isaac, Mike (5 December 2023). \"Inside the A.I. Arms Race That Changed Silicon Valley Forever\". The New York Times."
+    }
+  ]
+}

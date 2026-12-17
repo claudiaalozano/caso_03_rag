@@ -12,6 +12,22 @@ from src.embeddings import rebuild_chroma
 
 
 class HistoryTests(unittest.TestCase):
+    def test_country_names_spanish_english_and_nonoverlapping(self):
+        from src.consultas_economicas import detectar_paises
+        catalog = [('MYS','Malaysia'), ('THA','Thailand'), ('GIN','Guinea'),
+                   ('GNQ','Equatorial Guinea'), ('PNG','Papua New Guinea'),
+                   ('NZL','New Zealand'), ('ZAF','South Africa'), ('PYF','French Polynesia'),
+                   ('TCA','Turks and Caicos Islands'), ('FRA','France'), ('TUR','Türkiye')]
+        for name, code in [('Malasia','MYS'), ('Malaysia','MYS'),
+                           ('Tailandia','THA'), ('Thailand','THA'),
+                           ('Guinea Ecuatorial','GNQ'), ('Equatorial Guinea','GNQ'),
+                           ('Papúa Nueva Guinea','PNG'), ('Nueva Zelanda','NZL'),
+                           ('Sudáfrica','ZAF'), ('South Africa','ZAF'),
+                           ('Polinesia Francesa','PYF'), ('Islas Turcas y Caicos','TCA')]:
+            with self.subTest(name=name):
+                self.assertEqual(detectar_paises('PIB de ' + name, catalog), [code])
+        self.assertEqual(detectar_paises('PIB de Malasia y Tailandia', catalog), ['MYS','THA'])
+
     def test_indicator_word_is_not_always_a_series(self):
         for q in ('¿Qué banco de inversión quebró en 1991?',
                   '¿Cómo se llamó la política de deuda en 2001?',

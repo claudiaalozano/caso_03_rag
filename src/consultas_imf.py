@@ -168,8 +168,14 @@ def wants_imf(question):
 # ==================================================
 
 def detect_countries(question, available):
+    from src.consultas_economicas import conectar, cargar_catalogo, detectar_paises
     text = normalize(question)
     matches = set()
+
+    with conectar() as con:
+        paises, _ = cargar_catalogo(con)
+    codes = set(detectar_paises(question, paises))
+    matches.update(name for code, name in paises if code in codes and name in available)
 
     # Buscar nombres que figuran en DuckDB.
     for name in available:

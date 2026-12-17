@@ -133,7 +133,7 @@ def get_claude_client():
 def country_alias_groups():
     """No se codifican países particulares; se usa el catálogo actual."""
     groups = {}
-    for spanish, english in COUNTRIES_ES.items():
+    for spanish, english in {**hybrid.COUNTRY_ALIASES, **COUNTRIES_ES}.items():
         canonical = searchable(english)
         if not canonical:
             continue
@@ -145,10 +145,16 @@ def country_alias_groups():
 
 @lru_cache(maxsize=256)
 def detect_target_countries(question):
-    return {
-        canon for canon, aliases in country_alias_groups().items()
-        if any(contains_phrase(question, alias) for alias in aliases)
-    }
+    text = searchable(question)
+    spans = []
+    for canon, aliases in country_alias_groups().items():
+        for alias in aliases:
+            if not alias:
+                continue
+            for match in re.finditer(r'(?<!\w)' + re.escape(alias) + r'(?!\w)', text):
+                spans.append((match.start(), match.end(), canon))
+    return {canon for a, b, canon in spans
+            if not any(x <= a and y >= b and (a, b) != (x, y) for x, y, _ in spans)}
 
 
 @lru_cache(maxsize=256)
@@ -171,9 +177,24 @@ def subqueries(question):
     clauses = re.split(r'(?:[?;]\s*¿?|\s+(?:y|pero)\s+(?=(?:por qu[eé]|c[oó]mo|qu[eé]|cu[aá]l|cu[aá]nt|cu[aá]ndo|d[oó]nde|explica|consecuencias|efectos)\b))',
                        question, flags=re.I)
     parts = [s.strip(' ¿?.') for s in clauses if s.strip(' ¿?.')]
+    # Las comparaciones suelen presentar dos referentes sin formular dos
+    # preguntas independientes. Buscar cada referente con la pregunta completa.
+    comparison = re.search(r'\b(?:compara\w*|comparaci[oó]n|contrasta\w*|contraste)\b',
+                           question, flags=re.I)
+    if comparison:
+        tail = question[comparison.end():].strip(' ¿?.')
+        match = re.search(r'\bentre\s+(.+?)\s+y\s+(.+)$', tail, flags=re.I)
+        if match:
+            parts.extend(s.strip(' ¿?.') for s in match.groups())
+        else:
+            match = re.search(r'^(.+?)\s+con\s+(.+)$', tail, flags=re.I)
+            if match:
+                parts.extend(s.strip(' ¿?.') for s in match.groups())
     countries = sorted(detect_target_countries(question))
     if len(countries) > 1:
         parts.extend(countries)
+    if len(parts) > 1:
+        parts = [p for p in parts if p != question.strip(' ¿?.')]
     return list(dict.fromkeys(parts))[:5] if len(parts) > 1 else []
 
 
@@ -306,6 +327,10 @@ REGLAS:
    queda sin verificar. Puedes combinar pasajes distintos sin inferir nexos.
    Para cifras históricas usa solo los valores explícitos con su territorio,
    unidad, periodo y carácter estimado. No calcules ni extrapoles.
+   Antes de redactar, identifica qué pide cada parte y qué pasaje la respalda.
+   Distingue lo que ocurrió de su explicación. Conecta causa y efecto solo si
+   la evidencia los relaciona. Evita que un ejemplo aislado sustituya una
+   explicación general si hay evidencia más amplia disponible.
 7. Si no hay evidencia específica que responda, devuelve EXACTAMENTE:
    {REFUSAL}
 8. Si hay evidencia, responde sin incluir la frase de rechazo ni hablar de
@@ -587,7 +612,9 @@ def draft_documentary_answer(question, context):
     """Generar bloques cortos con su fuente, antes de la auditoría por afirmación."""
     q = normalize(question)
     if subqueries(question):
-        focus = 'Atiende todas las partes por separado. Identifica la que no esté respaldada.'
+        focus = ('Atiende todas las partes por separado. Para cada una usa sus '
+                 'fuentes pertinentes. Explica las relaciones respaldadas y '
+                 'distingue las que quedan sin verificar.')
     elif re.search(r'\b(que es|que significa|define|en que consiste)\b', q):
         focus = (
             'Explica el concepto en un solo bloque de dos frases sencillas. '
@@ -635,7 +662,8 @@ Comprueba también los últimos pasajes. Si solo puedes demostrar una parte
         'El ejemplo indica el formato, usa los identificadores reales. '
         'Escribe un primer bloque que responda de inmediato y, si añaden valor, '
         'hasta tres bloques más. Prioriza cubrir cada parte con una frase breve '
-        'antes de ampliar. Distingue lo original de lo posterior. Omite detalles '
+        'antes de ampliar. En las preguntas compuestas cubre cada parte para '
+        'la que haya respaldo. Distingue lo original de lo posterior. Omite detalles '
         'accesorios. Una sola idea concreta por bloque, con un verbo '
         'activo y palabras comunes. No des listas de conceptos sin explicarlos. '
         'Cuando se pida un dato histórico, limita la respuesta a ese indicador, '

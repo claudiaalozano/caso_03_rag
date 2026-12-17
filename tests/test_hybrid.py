@@ -25,6 +25,20 @@ class Fixture:
 
 
 class TestHybrid(unittest.TestCase):
+    def test_documentary_country_names_spanish_and_english(self):
+        for country in ('Malasia', 'Malaysia'):
+            self.assertIn('malaysia', r.english_query('Explica la economía de ' + country))
+        self.assertIn('thailand', r.english_query('Explica la economía de Tailandia'))
+        self.assertEqual(production()['english_query']('Economía de Malasia'),
+                         r.english_query('Economía de Malasia'))
+
+    def test_comparison_searches_both_referents(self):
+        q = 'Compara las causas entre la Gran Depresión y la Gran Recesión'
+        self.assertEqual(r.subqueries(q), ['la Gran Depresión', 'la Gran Recesión'])
+        q = 'Contrasta el modelo de posguerra con el giro neoliberal y la globalización'
+        self.assertEqual(r.subqueries(q), ['el modelo de posguerra', 'el giro neoliberal y la globalización'])
+        self.assertEqual(r.subqueries('Explica la Gran Depresión'), [])
+
     def test_broad_impact_retrieval_keeps_question_and_country(self):
         q = '¿Cómo afectó la pandemia a EEUU?'
         expanded = r.english_query(q)
