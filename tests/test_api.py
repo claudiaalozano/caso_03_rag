@@ -231,6 +231,40 @@ class WebTests(unittest.TestCase):
         self.assertIn(result["text"], self.claude.call_args.args[1])
         self.assertEqual([p["id"] for p in result["passages"]], ["F1", "F2"])
 
+    def test_bracketed_source_ids_still_require_audit(self):
+        self.retrieve.return_value = [document("Informe A", "Crédito"), document("Informe B", "Bancos")]
+        block = {"texto": "Se redujo el crédito.", "fuentes": [" [F2] ", "F2"]}
+        self.claude.side_effect = [json.dumps({"bloques":[block]}), APPROVED]
+        result = self.ask("¿Qué efectos tuvo la crisis financiera?")
+        self.assertEqual(self.claude.call_count, 2)
+        self.assertEqual(result["text"], "Se redujo el crédito [F2].")
+        self.assertEqual([p["id"] for p in result["passages"]], ["F2"])
+
+    def test_bracketed_sources_cannot_bypass_validation(self):
+        self.retrieve.return_value = [document("Informe", "Crédito")]
+        for label in ('[F2]', '[F1', '[[F1]]', '[F1, F2]', '[F0]'):
+            self.claude.return_value = json.dumps({"bloques":[{"texto":"Frase", "fuentes":[label]}]})
+            self.assertEqual(self.ask("¿Qué es el contagio financiero?"), REFUSED)
+
+    def test_uncited_block_is_not_published_or_given_neighbor_citations(self):
+        self.retrieve.return_value = [document("Informe A", "Crédito"), document("Informe B", "Bancos")]
+        blocks = [{"texto": "No hay cifras.", "fuentes": []},
+                  {"texto": "Se redujo el crédito.", "fuentes": ["F2"]},
+                  {"texto": "Afirmación sin respaldo.", "fuentes": []}]
+        self.claude.side_effect = [json.dumps({"bloques":blocks, "lista":True}), APPROVED]
+        result = self.ask("¿Qué efectos tuvo la crisis financiera?")
+        self.assertEqual(result["text"], "Se redujo el crédito [F2].")
+        self.assertEqual([p["id"] for p in result["passages"]], ["F2"])
+        self.assertEqual(self.claude.call_count, 2)
+        self.assertNotIn("Afirmación sin respaldo", self.claude.call_args.args[1])
+
+    def test_empty_sources_cannot_hide_a_conflicting_citation(self):
+        self.retrieve.return_value = [document("Informe", "Crédito")]
+        blocks = [{"texto":"Primera frase.", "fuentes":["F1"]},
+                  {"texto":"Otra frase [F9].", "fuentes":[]}]
+        self.claude.return_value = json.dumps({"bloques":blocks})
+        self.assertEqual(self.ask("¿Qué efectos tuvo la crisis financiera?"), REFUSED)
+
     def test_structured_blocks_cannot_invent_sources(self):
         self.retrieve.return_value = [document("Informe", "Crédito")]
         for refs, text in [([], "Frase"), (["F2"], "Frase"), (["F1"], "Frase [F2]"),

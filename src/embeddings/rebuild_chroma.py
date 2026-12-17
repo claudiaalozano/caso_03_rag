@@ -22,9 +22,9 @@ def destination(name):
     return e5.ROOT / 'databases' / ('vector_clean_' + name), 'economic_history_e5_clean_' + name
 
 
-def records():
+def records(inputs=None):
     seen = set()
-    for folder, files in INPUTS.items():
+    for folder, files in (INPUTS if inputs is None else inputs).items():
         path = e5.DATA / folder
         summary = json.loads((path / 'summary.json').read_text(encoding='utf-8'))
         if (summary['model'], summary['revision'], summary['dimension'], summary['normalized']) != (
@@ -67,7 +67,7 @@ def records():
         print(folder, count, flush=True)
 
 
-def build(name):
+def build(name, inputs=None):
     import chromadb
     from chromadb.config import Settings
 
@@ -76,7 +76,7 @@ def build(name):
     client = chromadb.PersistentClient(path=str(path), settings=Settings(anonymized_telemetry=False))
     target = client.create_collection(collection, embedding_function=None,
         metadata={'hnsw:space': 'cosine', 'model': e5.MODEL, 'revision': e5.REVISION})
-    stream = records()
+    stream = records(inputs)
     count = 0
     while batch := list(islice(stream, e5.SHARD)):
         ids, texts, metadata, vectors = zip(*batch)

@@ -2,6 +2,9 @@
 import argparse
 import json
 
+if __name__ == '__main__':
+    print('Iniciando Economic History AI. Cargando dependencias…', flush=True)
+
 from src import rag_documental as rag
 from src.embeddings import generate_embeddings_v2 as e5
 from src.embeddings.rebuild_chroma import destination
@@ -30,12 +33,30 @@ def main():
     mode.add_argument('--ask', metavar='PREGUNTA', help='Usa la API de Anthropic, con coste.')
     mode.add_argument('--serve', type=int, metavar='PUERTO')
     args = parser.parse_args()
+    if args.build:
+        print('Comprobando la colección y cargando los modelos locales. '
+              'Este paso puede tardar varios minutos.', flush=True)
+    if args.serve is not None:
+        print('Mantén abierta esta terminal. Espera a que Flask muestre '
+              f'«Running on http://127.0.0.1:{args.serve}» antes de abrir la web.', flush=True)
     select_build(args.build)
     print('Colección:', rag.COLLECTION_NAME, flush=True)
     if args.inspect is not None:
         q = args.inspect.strip()
-        if not rag.in_domain(q) or rag.needs_series(q) or rag.split_mixed_question(q):
-            parser.error('--inspect requiere una pregunta documental')
+        if not rag.in_domain(q) or rag.split_mixed_question(q):
+            parser.error('--inspect requiere una pregunta documental o numérica simple')
+        analysis = rag.government_growth(rag.lookup_text(q))
+        if analysis:
+            answer, sources = analysis
+            print(rag.validate_citations(answer, sources)[0])
+            for i, source in enumerate(sources, 1):
+                print(f"F{i}", source['metadata']['source'], source['text'])
+            return
+        if rag.needs_series(q):
+            lookup = rag.lookup_text(q)
+            series = rag.numeric_source(lookup, rag.get_numeric_evidence(lookup))
+            print(series['text'] if series else rag.REFUSAL)
+            return
         docs = rag.collect_documents(q)
         print('Fragmentos en el contexto:', len(docs))
         for i, doc in enumerate(docs, 1):

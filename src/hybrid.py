@@ -32,6 +32,77 @@ LEXICON = dict(zip(
     "international development reserve federal policy fiscal pandemic standards european central".split(),
     strict=True))
 
+# Traducciones de vocabulario histórico y topónimos. Se conserva la consulta
+# española y cada término sigue compitiendo en la búsqueda híbrida normal.
+LEXICON.update({
+    "tratado": "treaty", "tratados": "treaties", "acuerdo": "agreement",
+    "reparaciones": "reparations", "sanciones": "sanctions", "posguerra": "postwar",
+    "economicas": "economic", "economicos": "economic", "impacto": "impact",
+    "versalles": "versailles", "viena": "vienna", "munich": "munich",
+    "ginebra": "geneva", "londres": "london", "moscu": "moscow",
+    "misiles": "missile", "misil": "missile", "bloqueo": "blockade",
+    "restricciones": "restrictions",
+    "manufacturas": "manufacturing", "manufacturera": "manufacturing",
+    "fabrica": "factory", "fabricas": "factories",
+    "urss": "ussr soviet union", "urrs": "ussr soviet union",
+    "sovietica": "soviet", "sovietico": "soviet", "sovieticos": "soviet",
+    "chernobil": "chernobyl", "chornobil": "chernobyl",
+    "accidente": "accident disaster", "desastre": "disaster",
+    "coste": "cost", "costo": "cost", "costes": "costs", "costos": "costs",
+    "perdidas": "losses", "disolucion": "dissolution", "planificacion": "planning",
+    "arancel": "tariff", "aranceles": "tariffs", "proteccionismo": "protectionism",
+    "proteccionista": "protectionist", "convertibilidad": "convertibility",
+    "suspendio": "suspended", "colapso": "collapse", "quebro": "bankruptcy",
+    "desregulacion": "deregulation", "privatizaciones": "privatization",
+    "privatizacion": "privatization", "neoliberal": "neoliberalism",
+    "estanflacion": "stagflation", "estancamiento": "stagnation",
+    "keynesiano": "keynesian", "consenso": "consensus",
+    "inmobiliario": "housing", "inmobiliaria": "housing", "burbuja": "bubble",
+    "hipotecas": "mortgages", "hipotecario": "mortgage", "disrupciones": "disruptions",
+    "instituciones": "institutions", "fmi": "imf", "omc": "wto", "acuerdos": "agreements",
+    "fertilizantes": "fertilizers", "nitrogenados": "nitrogen", "quimico": "chemical",
+    "trigo": "wheat", "arroz": "rice", "variedades": "varieties",
+    "antibioticos": "antibiotics", "descubrimiento": "discovery",
+    "productividad": "productivity", "informatica": "computing",
+    "invencion": "invention", "invento": "invented", "laboratorios": "laboratories",
+    "circuitos": "circuits", "exponencial": "exponential", "integrados": "integrated",
+    "contenedor": "container", "contenedores": "containers", "estandarizacion": "standardization",
+    "embargos": "embargo", "petrolera": "oil", "accidentes": "accidents",
+    "nucleares": "nuclear", "fision": "fission", "semiconductores": "semiconductors",
+    "relocalizacion": "relocation", "minerales": "minerals", "inversiones": "investments",
+    "estado": "state government", "cercanos": "geographically closer",
+    "instantaneo": "instantaneous", "ingenieria": "engineering",
+    "computo": "computing", "procesamiento": "processing",
+    "eeuu": "united states", "covid": "covid pandemic",
+})
+
+# Las expresiones compuestas conservan el orden en la consulta semántica.
+# Los sinónimos sirven para localizar pasajes, no para equiparar indicadores.
+PHRASES = {
+    "primera guerra mundial": "world war i wartime",
+    "segunda guerra mundial": "world war ii wartime",
+    "guerra fria": "cold war",
+    "union sovietica": "soviet union ussr",
+    "alemania oriental": "east germany gdr",
+    "alemania occidental": "west germany frg",
+    "produccion industrial": "industrial production manufacturing output",
+    "produccion agricola": "agricultural output",
+    "produccion de petroleo": "oil production",
+    "comercio exterior": "foreign trade",
+    "patron oro": "gold standard", "banco mundial": "world bank",
+    "organizacion mundial del comercio": "world trade organization",
+    "banco de inversion": "investment bank", "bancos centrales": "central banks",
+    "apertura comercial": "trade liberalization", "gasto publico": "government spending",
+    "demanda agregada": "aggregate demand", "compra masiva": "large scale purchases",
+    "compra de deuda": "bond purchases", "revolucion verde": "green revolution",
+    "alto rendimiento": "high yield", "esperanza de vida": "life expectancy",
+    "transporte maritimo": "shipping", "tiempo real": "real time",
+    "cadenas de suministro": "supply chains", "politica industrial": "industrial policy",
+    "fragmentacion geoeconomica": "geoeconomic fragmentation",
+    "inteligencia artificial": "artificial intelligence", "minerales criticos": "critical minerals",
+    "transicion energetica": "energy transition", "ee uu": "united states",
+}
+
 
 def tokens(s):
     return [t for t in re.findall('[a-z0-9]{2,}', norm(s)) if t not in STOP]
@@ -39,13 +110,76 @@ def tokens(s):
 
 def expand(q, countries):
     words = tokens(q)
-    extra = [LEXICON[w] for w in words if w in LEXICON and w != LEXICON[w]]
+    normalized = ' ' + ' '.join(re.findall('[a-z0-9]+', norm(q))) + ' '
+    extra = [value for phrase, value in PHRASES.items() if ' ' + phrase + ' ' in normalized]
+    covered = set(' '.join(extra).split())
+    extra.extend(LEXICON[w] for w in words if w in LEXICON and w != LEXICON[w]
+                 and LEXICON[w] not in covered)
     return ' '.join([q, *sorted(countries), *dict.fromkeys(extra)])
+
+
+def enumeration_queries(question):
+    """Consultas breves para elementos de una enumeración temática larga."""
+    if len(question.split()) < 16 or question.count(',') < 2 or ' | ' in question:
+        return []
+    parts = re.split(r',\s*|\s+y\s+(?=(?:el|la|los|las)\s)', question, flags=re.I)
+    if len(parts) < 3:
+        return []
+    return [part.strip(' ¿?.') for part in parts if tokens(part)][:5]
+
+
+def broad_impact_query(question):
+    """Añade contexto económico a preguntas generales de impacto."""
+    q = norm(question)
+    if re.search(r'\b(?:como afecto|como impacto|cual fue el impacto|'
+                 r'que consecuencias tuvo)\b', q) and len(tokens(question)) <= 9:
+        return question + ' economic impact employment output income'
+    return None
+
+
+def missing_topics(question, selected):
+    """Localizar términos de una enumeración ausentes del cuerpo de los pasajes."""
+    parts = enumeration_queries(question)
+    if not parts or not selected:
+        return []
+    present = set(tokens(' '.join(d['text'] for d in selected)))
+    missing = []
+    for part in parts:
+        # Separar el primer elemento de la cláusula que introduce la lista.
+        subject = re.split(r'\by\s+(?=c[oó]mo\b|qu[eé]\b)', part, flags=re.I)[-1]
+        terms = set(tokens(expand(subject, ())))
+        if terms and not terms.intersection(present):
+            missing.append(subject)
+    return missing[:3]
 
 
 def heading(m):
     return ' '.join(str(m.get(k) or '') for k in
                     ('document', 'section_title', 'section_path', 'source', 'country', 'year'))
+
+
+def complementary_source(pool, selected, query, years, cutoff):
+    """Un candidato directo de otra fuente, nunca un vecino con puntuación heredada."""
+    def source(row):
+        return row['metadata'].get('document_path') or row['metadata'].get('document')
+
+    represented = {source(row) for row in selected}
+    if not selected or len(represented) == len(selected):
+        return None
+    terms = set(tokens(query)) - set(years)
+    for row in sorted(pool, key=lambda x: -x.get('rrf_score', 0)):
+        ranks = row.get('ranks', {})
+        if (source(row) in represented or row.get('adjacent_to')
+                or row.get('rerank_score', 0) <= 0 or row.get('context_score', 0) < 0
+                or not {'vector', 'bm25'} <= ranks.keys()
+                or min(ranks['vector'], ranks['bm25']) > 4
+                or max(ranks['vector'], ranks['bm25']) > cutoff
+                or any(row['text'] == item['text'] for item in selected)):
+            continue
+        body = set(tokens(row['text']))
+        if len(terms & body) >= 2 and (not years or body.intersection(years)):
+            return row
+    return None
 
 
 class Index:

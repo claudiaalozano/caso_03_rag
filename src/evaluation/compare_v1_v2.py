@@ -39,12 +39,17 @@ QUESTIONS = [
 
 
 def production():
+    # El subproceso también ejecuta este archivo directamente desde evaluation/.
+    econ_spec = importlib.util.spec_from_file_location('consultas_economicas', ROOT / 'src/consultas_economicas.py')
+    econ = importlib.util.module_from_spec(econ_spec)
+    econ_spec.loader.exec_module(econ)
     # Cargar las definiciones originales, omitiendo los efectos de importar el módulo
     # (clientes de Claude y Chroma, variables de entorno y capa de consultas SQL).
     spec = importlib.util.spec_from_file_location('hybrid', ROOT / 'src/hybrid.py')
     hybrid = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(hybrid)
-    env = dict(re=re, unicodedata=unicodedata, lru_cache=lru_cache, DEBUG=False, hybrid=hybrid)
+    env = dict(re=re, unicodedata=unicodedata, lru_cache=lru_cache, DEBUG=False, hybrid=hybrid,
+               texto_economico=econ.texto_economico)
     for filename in ("consultas_un_accounts.py", "rag_documental.py"):
         path = ROOT / "src" / filename
         tree = ast.parse(path.read_text(encoding="utf-8-sig"))

@@ -1,0 +1,1130 @@
+{
+  "servers": {
+    "8000": "economic_history_e5_v1",
+    "8001": "sin respuesta válida"
+  },
+  "development": [
+    {
+      "group": 1,
+      "kind": "último PIB",
+      "variant": 1,
+      "question": "¿Cuál es el PIB nominal de Chile?",
+      "country": "CHL",
+      "indicator": "NY.GDP.MKTP.CD",
+      "period": null,
+      "reference": [
+        [
+          "Chile",
+          2025,
+          357371159574.862,
+          "current USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿cual es el pib nominal de chile?",
+        "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nChile (CHL)\n  2025: 357.371.159.574,86\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+      }
+    },
+    {
+      "group": 1,
+      "kind": "último PIB",
+      "variant": 2,
+      "question": "Dime el PIB chileno a precios corrientes.",
+      "country": "CHL",
+      "indicator": "NY.GDP.MKTP.CD",
+      "period": null,
+      "reference": [
+        [
+          "Chile",
+          2025,
+          357371159574.862,
+          "current USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "dime el pib chile a precios corrientes.",
+        "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nChile (CHL)\n  2025: 357.371.159.574,86\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+      }
+    },
+    {
+      "group": 1,
+      "kind": "último PIB",
+      "variant": 3,
+      "question": "¿En cuánto se sitúa el producto interior bruto nominal de Chile?",
+      "country": "CHL",
+      "indicator": "NY.GDP.MKTP.CD",
+      "period": null,
+      "reference": [
+        [
+          "Chile",
+          2025,
+          357371159574.862,
+          "current USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿en cuanto se situa el pib nominal de chile?",
+        "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nChile (CHL)\n  2025: 357.371.159.574,86\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD"
+      }
+    },
+    {
+      "group": 2,
+      "kind": "PIB real",
+      "variant": 1,
+      "question": "PIB real de Australia en 1992",
+      "country": "AUS",
+      "indicator": "NY.GDP.MKTP.KD",
+      "period": 1992,
+      "reference": [
+        [
+          "Australia",
+          1992,
+          631285380039.566,
+          "constant 2015 USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "pib real de australia en 1992",
+        "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nAustralia (AUS)\n  1992: 631.285.380.039,57\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+      }
+    },
+    {
+      "group": 2,
+      "kind": "PIB real",
+      "variant": 2,
+      "question": "¿Cuál fue el producto interno bruto australiano a precios constantes en 1992?",
+      "country": "AUS",
+      "indicator": "NY.GDP.MKTP.KD",
+      "period": 1992,
+      "reference": [
+        [
+          "Australia",
+          1992,
+          631285380039.566,
+          "constant 2015 USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿cual fue el pib australia a precios constantes en 1992?",
+        "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nAustralia (AUS)\n  1992: 631.285.380.039,57\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+      }
+    },
+    {
+      "group": 2,
+      "kind": "PIB real",
+      "variant": 3,
+      "question": "En 1992, ¿cuál era el PIB de Australia en términos reales?",
+      "country": "AUS",
+      "indicator": "NY.GDP.MKTP.KD",
+      "period": 1992,
+      "reference": [
+        [
+          "Australia",
+          1992,
+          631285380039.566,
+          "constant 2015 USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "en 1992, ¿cual era el pib de australia en terminos reales?",
+        "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nAustralia (AUS)\n  1992: 631.285.380.039,57\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD"
+      }
+    },
+    {
+      "group": 3,
+      "kind": "crecimiento",
+      "variant": 1,
+      "question": "¿Cuánto cayó el PIB de Brasil en 2015?",
+      "country": "BRA",
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "period": 2015,
+      "reference": [
+        [
+          "Brazil",
+          2015,
+          -3.54576339269425,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿cuanto cayo el pib de brasil en 2015?",
+        "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nBrazil (BRA)\n  2015: -3,55\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 3,
+      "kind": "crecimiento",
+      "variant": 2,
+      "question": "¿Qué variación anual tuvo el PIB brasileño en 2015?",
+      "country": "BRA",
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "period": 2015,
+      "reference": [
+        [
+          "Brazil",
+          2015,
+          -3.54576339269425,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿que variacion anual tuvo el pib brasil en 2015?",
+        "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nBrazil (BRA)\n  2015: -3,55\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 3,
+      "kind": "crecimiento",
+      "variant": 3,
+      "question": "Dame la tasa de crecimiento del PIB de Brasil en 2015.",
+      "country": "BRA",
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "period": 2015,
+      "reference": [
+        [
+          "Brazil",
+          2015,
+          -3.54576339269425,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "dame la tasa de crecimiento del pib de brasil en 2015.",
+        "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nBrazil (BRA)\n  2015: -3,55\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 4,
+      "kind": "inflación",
+      "variant": 1,
+      "question": "Inflación de Polonia en 2004",
+      "country": "POL",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": 2004,
+      "reference": [
+        [
+          "Poland",
+          2004,
+          3.38264681884699,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "inflacion de polonia en 2004",
+        "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nPoland (POL)\n  2004: 3,38\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 4,
+      "kind": "inflación",
+      "variant": 2,
+      "question": "¿Cuál fue la tasa de inflación polaca en 2004?",
+      "country": "POL",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": 2004,
+      "reference": [
+        [
+          "Poland",
+          2004,
+          3.38264681884699,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿cual fue la tasa de inflacion polonia en 2004?",
+        "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nPoland (POL)\n  2004: 3,38\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 4,
+      "kind": "inflación",
+      "variant": 3,
+      "question": "En Polonia, ¿cuánto subieron los precios al consumidor en 2004?",
+      "country": "POL",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": 2004,
+      "reference": [
+        [
+          "Poland",
+          2004,
+          3.38264681884699,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "en polonia, ¿cuanto subieron los inflacion en 2004?",
+        "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nPoland (POL)\n  2004: 3,38\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 5,
+      "kind": "empleo",
+      "variant": 1,
+      "question": "Tasa de paro de Irlanda en 2012",
+      "country": "IRL",
+      "indicator": "SL.UEM.TOTL.ZS",
+      "period": 2012,
+      "reference": [
+        [
+          "Ireland",
+          2012,
+          15.451,
+          "% of labor force"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "tasa de paro de irlanda en 2012",
+        "evidence": "Indicador: Unemployment, total (% of total labor force) (modeled ILO estimate)\nUnidad: % of labor force\n\nIreland (IRL)\n  2012: 15,45\n\nFuente: World Bank\nCodigo: SL.UEM.TOTL.ZS\nUnidad original: % of labor force"
+      }
+    },
+    {
+      "group": 5,
+      "kind": "empleo",
+      "variant": 2,
+      "question": "¿Qué desempleo registró Irlanda en 2012?",
+      "country": "IRL",
+      "indicator": "SL.UEM.TOTL.ZS",
+      "period": 2012,
+      "reference": [
+        [
+          "Ireland",
+          2012,
+          15.451,
+          "% of labor force"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿que desempleo registro irlanda en 2012?",
+        "evidence": "Indicador: Unemployment, total (% of total labor force) (modeled ILO estimate)\nUnidad: % of labor force\n\nIreland (IRL)\n  2012: 15,45\n\nFuente: World Bank\nCodigo: SL.UEM.TOTL.ZS\nUnidad original: % of labor force"
+      }
+    },
+    {
+      "group": 5,
+      "kind": "empleo",
+      "variant": 3,
+      "question": "¿Qué porcentaje de la población activa irlandesa estaba en paro en 2012?",
+      "country": "IRL",
+      "indicator": "SL.UEM.TOTL.ZS",
+      "period": 2012,
+      "reference": [
+        [
+          "Ireland",
+          2012,
+          15.451,
+          "% of labor force"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "¿que porcentaje de la fuerza laboral irlanda estaba desempleo en 2012?",
+        "evidence": "Indicador: Unemployment, total (% of total labor force) (modeled ILO estimate)\nUnidad: % of labor force\n\nIreland (IRL)\n  2012: 15,45\n\nFuente: World Bank\nCodigo: SL.UEM.TOTL.ZS\nUnidad original: % of labor force"
+      }
+    },
+    {
+      "group": 6,
+      "kind": "PIB por habitante",
+      "variant": 1,
+      "question": "PIB per cápita real de Japón en 1975 según el Banco Mundial",
+      "country": "JPN",
+      "indicator": "NY.GDP.PCAP.KD",
+      "period": 1975,
+      "reference": [
+        [
+          "Japan",
+          1975,
+          16570.1490384468,
+          "constant 2015 USD per person"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "pib per capita real de japon en 1975 segun el banco mundial",
+        "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nJapan (JPN)\n  1975: 16.570,15\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+      }
+    },
+    {
+      "group": 6,
+      "kind": "PIB por habitante",
+      "variant": 2,
+      "question": "PIB por habitante de Japón a precios constantes en 1975 según el Banco Mundial",
+      "country": "JPN",
+      "indicator": "NY.GDP.PCAP.KD",
+      "period": 1975,
+      "reference": [
+        [
+          "Japan",
+          1975,
+          16570.1490384468,
+          "constant 2015 USD per person"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "pib por habitante de japon a precios constantes en 1975 segun el banco mundial",
+        "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nJapan (JPN)\n  1975: 16.570,15\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+      }
+    },
+    {
+      "group": 6,
+      "kind": "PIB por habitante",
+      "variant": 3,
+      "question": "Según el Banco Mundial, ¿cuál fue el PIB real por persona de Japón en 1975?",
+      "country": "JPN",
+      "indicator": "NY.GDP.PCAP.KD",
+      "period": 1975,
+      "reference": [
+        [
+          "Japan",
+          1975,
+          16570.1490384468,
+          "constant 2015 USD per person"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": null,
+        "lookup": "segun el banco mundial, ¿cual fue el pib per capita real de japon en 1975?",
+        "evidence": "Indicador: GDP per capita (constant 2015 US$)\nUnidad: constant 2015 USD per person\n\nJapan (JPN)\n  1975: 16.570,15\n\nFuente: World Bank\nCodigo: NY.GDP.PCAP.KD\nUnidad original: constant 2015 USD per person"
+      }
+    },
+    {
+      "group": 7,
+      "kind": "mixta",
+      "variant": 1,
+      "question": "¿Cuánto cayó el PIB de México en 1995 y por qué?",
+      "country": "MEX",
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "period": 1995,
+      "reference": [
+        [
+          "Mexico",
+          1995,
+          -5.91029962358286,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": [
+          "Cuánto cayó el PIB de México en 1995",
+          "por qué"
+        ],
+        "lookup": "cuanto cayo el pib de mexico en 1995",
+        "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nMexico (MEX)\n  1995: -5,91\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 7,
+      "kind": "mixta",
+      "variant": 2,
+      "question": "¿Por qué cayó el PIB de México en 1995 y cuánto cayó el PIB de México en 1995?",
+      "country": "MEX",
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "period": 1995,
+      "reference": [
+        [
+          "Mexico",
+          1995,
+          -5.91029962358286,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": [
+          "cuánto cayó el PIB de México en 1995",
+          "Por qué cayó el PIB de México en 1995"
+        ],
+        "lookup": "cuanto cayo el pib de mexico en 1995",
+        "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nMexico (MEX)\n  1995: -5,91\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 7,
+      "kind": "mixta",
+      "variant": 3,
+      "question": "¿Cuál fue el crecimiento del PIB mexicano en 1995? ¿Qué factores lo explican?",
+      "country": "MEX",
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "period": 1995,
+      "reference": [
+        [
+          "Mexico",
+          1995,
+          -5.91029962358286,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": [
+          "Cuál fue el crecimiento del PIB mexicano en 1995",
+          "Qué factores lo explican"
+        ],
+        "lookup": "cual fue el crecimiento del pib mexico en 1995",
+        "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nMexico (MEX)\n  1995: -5,91\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 8,
+      "kind": "mixta",
+      "variant": 1,
+      "question": "¿Cuál fue la inflación del Reino Unido en 2022 y qué factores la explican?",
+      "country": "GBR",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": 2022,
+      "reference": [
+        [
+          "United Kingdom",
+          2022,
+          7.92204883147902,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": [
+          "Cuál fue la inflación del Reino Unido en 2022",
+          "qué factores la explican"
+        ],
+        "lookup": "cual fue la inflacion del reino unido en 2022",
+        "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nUnited Kingdom (GBR)\n  2022: 7,92\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 8,
+      "kind": "mixta",
+      "variant": 2,
+      "question": "¿Qué explica la inflación británica de 2022 y cuál fue la inflación del Reino Unido en 2022?",
+      "country": "GBR",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": 2022,
+      "reference": [
+        [
+          "United Kingdom",
+          2022,
+          7.92204883147902,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": [
+          "cuál fue la inflación del Reino Unido en 2022",
+          "Qué explica la inflación británica de 2022"
+        ],
+        "lookup": "cual fue la inflacion del reino unido en 2022",
+        "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nUnited Kingdom (GBR)\n  2022: 7,92\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 8,
+      "kind": "mixta",
+      "variant": 3,
+      "question": "Dame la inflación del Reino Unido en 2022 y explica sus causas.",
+      "country": "GBR",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": 2022,
+      "reference": [
+        [
+          "United Kingdom",
+          2022,
+          7.92204883147902,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": {
+        "parts": [
+          "Dame la inflación del Reino Unido en 2022",
+          "explica sus causas."
+        ],
+        "lookup": "dame la inflacion del reino unido en 2022",
+        "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nUnited Kingdom (GBR)\n  2022: 7,92\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %"
+      }
+    },
+    {
+      "group": 9,
+      "kind": "gráfica",
+      "variant": 1,
+      "question": "Gráfica del PIB real de Italia entre 1965 y 1974",
+      "country": "ITA",
+      "indicator": "NY.GDP.MKTP.KD",
+      "period": [
+        1965,
+        1974
+      ],
+      "reference": [
+        [
+          "Italy",
+          1965,
+          629384928731.992,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1966,
+          667052321535.948,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1967,
+          714937422416.683,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1968,
+          761726892292.164,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1969,
+          808177454730.047,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1970,
+          851095738477.482,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1971,
+          866569577728.861,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1972,
+          898550204800.509,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1973,
+          962579655370.363,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1974,
+          1015522894585.88,
+          "constant 2015 USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": [
+        {
+          "data": [
+            629384928731.992,
+            667052321535.948,
+            714937422416.683,
+            761726892292.164,
+            808177454730.047,
+            851095738477.482,
+            866569577728.861,
+            898550204800.509,
+            962579655370.363,
+            1015522894585.88
+          ],
+          "label": "Italy",
+          "missing_years": [],
+          "provenance": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2015. This indicator is expressed in United States dollars. | CC BY-4.0",
+          "source": "World Bank",
+          "statuses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "group": 9,
+      "kind": "gráfica",
+      "variant": 2,
+      "question": "Representa el PIB italiano a precios constantes de 1965 a 1974.",
+      "country": "ITA",
+      "indicator": "NY.GDP.MKTP.KD",
+      "period": [
+        1965,
+        1974
+      ],
+      "reference": [
+        [
+          "Italy",
+          1965,
+          629384928731.992,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1966,
+          667052321535.948,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1967,
+          714937422416.683,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1968,
+          761726892292.164,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1969,
+          808177454730.047,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1970,
+          851095738477.482,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1971,
+          866569577728.861,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1972,
+          898550204800.509,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1973,
+          962579655370.363,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1974,
+          1015522894585.88,
+          "constant 2015 USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": [
+        {
+          "data": [
+            629384928731.992,
+            667052321535.948,
+            714937422416.683,
+            761726892292.164,
+            808177454730.047,
+            851095738477.482,
+            866569577728.861,
+            898550204800.509,
+            962579655370.363,
+            1015522894585.88
+          ],
+          "label": "Italy",
+          "missing_years": [],
+          "provenance": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2015. This indicator is expressed in United States dollars. | CC BY-4.0",
+          "source": "World Bank",
+          "statuses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "group": 9,
+      "kind": "gráfica",
+      "variant": 3,
+      "question": "Dibuja el producto interior bruto real de Italia desde 1965 hasta 1974.",
+      "country": "ITA",
+      "indicator": "NY.GDP.MKTP.KD",
+      "period": [
+        1965,
+        1974
+      ],
+      "reference": [
+        [
+          "Italy",
+          1965,
+          629384928731.992,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1966,
+          667052321535.948,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1967,
+          714937422416.683,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1968,
+          761726892292.164,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1969,
+          808177454730.047,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1970,
+          851095738477.482,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1971,
+          866569577728.861,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1972,
+          898550204800.509,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1973,
+          962579655370.363,
+          "constant 2015 USD"
+        ],
+        [
+          "Italy",
+          1974,
+          1015522894585.88,
+          "constant 2015 USD"
+        ]
+      ],
+      "status": "OK",
+      "trace": [
+        {
+          "data": [
+            629384928731.992,
+            667052321535.948,
+            714937422416.683,
+            761726892292.164,
+            808177454730.047,
+            851095738477.482,
+            866569577728.861,
+            898550204800.509,
+            962579655370.363,
+            1015522894585.88
+          ],
+          "label": "Italy",
+          "missing_years": [],
+          "provenance": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2015. This indicator is expressed in United States dollars. | CC BY-4.0",
+          "source": "World Bank",
+          "statuses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "group": 10,
+      "kind": "gráfica",
+      "variant": 1,
+      "question": "Muéstrame la inflación de Canadá entre 2007 y 2012",
+      "country": "CAN",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": [
+        2007,
+        2012
+      ],
+      "reference": [
+        [
+          "Canada",
+          2007,
+          2.13838399266837,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2008,
+          2.37027067444298,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2009,
+          0.299466803009299,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2010,
+          1.77687154092627,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2011,
+          2.91213508872351,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2012,
+          1.51567823124516,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": [
+        {
+          "data": [
+            2.13838399266837,
+            2.37027067444298,
+            0.299466803009299,
+            1.77687154092627,
+            2.91213508872351,
+            1.51567823124516
+          ],
+          "label": "Canada",
+          "missing_years": [],
+          "provenance": "Inflation as measured by the consumer price index reflects the annual percentage change in the cost to the average consumer of acquiring a basket of goods and services that may be fixed or changed at specified intervals, such as yearly. | CC BY-4.0",
+          "source": "World Bank",
+          "statuses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "group": 10,
+      "kind": "gráfica",
+      "variant": 2,
+      "question": "Evolución de la inflación canadiense de 2007 a 2012",
+      "country": "CAN",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": [
+        2007,
+        2012
+      ],
+      "reference": [
+        [
+          "Canada",
+          2007,
+          2.13838399266837,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2008,
+          2.37027067444298,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2009,
+          0.299466803009299,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2010,
+          1.77687154092627,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2011,
+          2.91213508872351,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2012,
+          1.51567823124516,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": [
+        {
+          "data": [
+            2.13838399266837,
+            2.37027067444298,
+            0.299466803009299,
+            1.77687154092627,
+            2.91213508872351,
+            1.51567823124516
+          ],
+          "label": "Canada",
+          "missing_years": [],
+          "provenance": "Inflation as measured by the consumer price index reflects the annual percentage change in the cost to the average consumer of acquiring a basket of goods and services that may be fixed or changed at specified intervals, such as yearly. | CC BY-4.0",
+          "source": "World Bank",
+          "statuses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "group": 10,
+      "kind": "gráfica",
+      "variant": 3,
+      "question": "Traza la tasa de inflación de Canadá desde 2007 hasta 2012.",
+      "country": "CAN",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "period": [
+        2007,
+        2012
+      ],
+      "reference": [
+        [
+          "Canada",
+          2007,
+          2.13838399266837,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2008,
+          2.37027067444298,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2009,
+          0.299466803009299,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2010,
+          1.77687154092627,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2011,
+          2.91213508872351,
+          "annual %"
+        ],
+        [
+          "Canada",
+          2012,
+          1.51567823124516,
+          "annual %"
+        ]
+      ],
+      "status": "OK",
+      "trace": [
+        {
+          "data": [
+            2.13838399266837,
+            2.37027067444298,
+            0.299466803009299,
+            1.77687154092627,
+            2.91213508872351,
+            1.51567823124516
+          ],
+          "label": "Canada",
+          "missing_years": [],
+          "provenance": "Inflation as measured by the consumer price index reflects the annual percentage change in the cost to the average consumer of acquiring a basket of goods and services that may be fixed or changed at specified intervals, such as yearly. | CC BY-4.0",
+          "source": "World Bank",
+          "statuses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

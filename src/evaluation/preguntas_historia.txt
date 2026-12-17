@@ -1,0 +1,32 @@
+A17 ¿Por qué el colapso del patrón oro y el proteccionismo agravaron la Gran Depresión de 1929 a nivel internacional?
+A18 ¿Qué papel desempeñaron los acuerdos de Bretton Woods, el FMI, el Banco Mundial y el Plan Marshall tras la Segunda Guerra Mundial?
+A19 ¿Qué factores provocaron la estanflación de los años 70 y cómo debilitó este fenómeno al consenso keynesiano tradicional?
+A20 ¿En qué consistió el giro económico de los años 80 y 90 en torno a la desregulación, las privatizaciones y la apertura comercial?
+A21 ¿Cómo se propagó la crisis financiera de 2008 desde el mercado inmobiliario y las hipotecas subprime de EE. UU. hacia la economía global, y qué medidas tomaron los bancos centrales?
+A22 ¿Cómo afectaron la pandemia del COVID-19, las disrupciones en las cadenas de suministro y la inflación posterior al papel del Estado y a la economía global en el siglo XXI?
+A23 ¿Qué significa la fragmentación geoeconómica actual y cómo influyen el nearshoring, la política industrial, los semiconductores y la inteligencia artificial?
+B01 ¿Qué arancel proteccionista de EE. UU. agravó el comercio mundial durante la Gran Depresión?
+B02 ¿Qué dos instituciones financieras internacionales se crearon en los Acuerdos de Bretton Woods de 1944?
+B03 ¿En qué año suspendió Estados Unidos la convertibilidad del dólar en oro?
+B04 ¿Qué dos líderes impulsaron el giro neoliberal en el Reino Unido y Estados Unidos durante la década de 1980?
+B05 ¿Qué banco de inversión quebró en 2008 detonando la fase más aguda de la Gran Recesión?
+B06 ¿Qué proceso químico industrial (1909–1913) permitió fabricar fertilizantes nitrogenados a gran escala?
+B07 ¿Quién impulsó la Revolución Verde con variedades de trigo y arroz de alto rendimiento?
+B08 ¿Qué invención de 1947 dio origen a la Tercera Revolución Industrial y la informática?
+B09 ¿En qué porcentaje aproximado redujo el contenedor intermodal (1956) los costes del transporte marítimo?
+B10 ¿Qué año marcó la entrada de China en la Organización Mundial del Comercio (OMC)?
+B11 ¿Qué economista propuso usar el gasto público para estimular la demanda agregada tras la crisis de 1929?
+B12 ¿Qué plan económico financió la reconstrucción de Europa Occidental tras la Segunda Guerra Mundial?
+B13 ¿Qué organización petrolera protagonizó los embargos de 1973 y 1979?
+B14 ¿Qué fenómeno económico combina estancamiento productivo con alta inflación y marcó la década de 1970?
+B15 ¿Qué año cayó la Unión Soviética, consolidando la apertura comercial y la globalización de los años 90?
+B16 ¿Qué tipo de hipotecas estadounidenses detonaron la burbuja inmobiliaria y la crisis de 2008?
+B17 ¿Cómo se llamó la política de compra masiva de deuda aplicada por los bancos centrales tras la Gran Recesión de 2008?
+B18 ¿Qué descubrimiento médico de 1928 abrió la era de los antibióticos y mejoró la esperanza de vida y la productividad?
+B19 ¿En qué laboratorios se inventó el transistor en 1947?
+B20 ¿Qué principio describe el crecimiento exponencial del poder de cómputo en los circuitos integrados?
+B21 ¿Qué innovación de ingeniería técnica permitió el comercio financiero instantáneo en tiempo real a finales del siglo XX?
+B22 ¿Quién impulsó en 1956 la estandarización de los contenedores intermodales de carga?
+B23 ¿Qué dos accidentes nucleares frenaron la expansión de la fisión nuclear civil tras su auge en los años 70?
+B24 ¿Qué minerales críticos están desplazando al petróleo como eje geopolítico en la transición energética del siglo XXI?
+B25 ¿Qué término define la relocalización estratégica de cadenas de suministro hacia países cercanos tras la pandemia?

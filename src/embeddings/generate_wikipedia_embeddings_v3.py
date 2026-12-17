@@ -23,14 +23,14 @@ def load_base():
     return module
 
 
-def main() -> None:
+def main(input_file=INPUT, output=OUTPUT) -> None:
     base = load_base()
-    base.FILES = {"wikipedia": INPUT}
-    base.OUT = OUTPUT
+    base.FILES = {"wikipedia": input_file}
+    base.OUT = output
     model = base.load_model()
     base.generate(model)
 
-    manifest_path = OUTPUT / "manifest.jsonl"
+    manifest_path = output / "manifest.jsonl"
     ids, counts, documents = set(), Counter(), set()
     max_tokens = 0
     file_count = 0
@@ -58,7 +58,7 @@ def main() -> None:
             if saved["vector_file"] != filename or saved["vector_row"] != offset:
                 raise ValueError(f"Correspondencia archivo/fila incorrecta: {sid}")
             if offset == 0:
-                array = np.load(OUTPUT / filename, allow_pickle=False)
+                array = np.load(output / filename, allow_pickle=False)
                 base.check_vectors(array, len(array))
                 file_count += 1
             if base.digest(array[offset].tobytes()) != saved["vector_sha256"]:
@@ -69,16 +69,16 @@ def main() -> None:
         "model": base.MODEL, "revision": base.REVISION, "dimension": base.DIM,
         "dtype": "float32", "normalized": True, "limit_tokens": base.LIMIT,
         "overlap_tokens": base.OVERLAP, "new_documents": len(documents),
-        "new_chunks": sum(1 for _ in (ROOT / "data/processed/chunks" / INPUT).open(encoding="utf-8")),
+        "new_chunks": sum(1 for _ in (ROOT / "data/processed/chunks" / input_file).open(encoding="utf-8")),
         "segments_embeddings": len(ids), "unique_ids": len(ids),
         "max_input_tokens": max_tokens, "shards": file_count,
         "segments_by_document_id": counts,
-        "input_sha256": base.digest((ROOT / "data/processed/chunks" / INPUT).read_bytes()),
+        "input_sha256": base.digest((ROOT / "data/processed/chunks" / input_file).read_bytes()),
         "manifest_sha256": base.digest(manifest_path.read_bytes()),
     }
     # Counter is not JSON serializable by default.
     summary["segments_by_document_id"] = dict(counts)
-    (OUTPUT / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (output / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 
 

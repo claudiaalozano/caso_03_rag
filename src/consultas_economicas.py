@@ -45,6 +45,13 @@ PAISES_ES = {
     "colombia": "COL",
     "peru": "PER",
     "polonia": "POL",
+    "kazajistan": "KAZ",
+    "kazajstan": "KAZ",
+    "kazakstan": "KAZ",
+    "uzbekistan": "UZB",
+    "kirguistan": "KGZ",
+    "tayikistan": "TJK",
+    "turkmenistan": "TKM",
 }
 
 
@@ -54,6 +61,54 @@ def normalizar(texto):
         c for c in texto
         if not unicodedata.combining(c)
     )
+
+
+# Mismo vocabulario para la consulta puntual y las gráficas. Las claves son
+# raíces lingüísticas, independientes de los años y de las series disponibles.
+GENTILICIOS = {
+    "espanol": "espana", "aleman": "alemania", "frances": "francia",
+    "portugues": "portugal", "italian": "italia", "britanic": "reino unido",
+    "estadounidense": "estados unidos", "japones": "japon", "mexican": "mexico",
+    "brasilen": "brasil", "canadiense": "canada", "australian": "australia",
+    "rus": "rusia", "chilen": "chile", "colombian": "colombia", "peruan": "peru",
+    "argentin": "argentina", "polac": "polonia", "suiz": "suiza", "irlandes": "irlanda",
+    "chin": "china", "suec": "suecia", "norueg": "noruega", "turc": "turquia",
+    "neerlandes": "paises bajos", "grieg": "grecia",
+}
+PATRON_GENTILICIO = re.compile(
+    r"\b(" + "|".join(GENTILICIOS) + r")(?:a|o|as|os|es|s)?\b"
+)
+
+
+def texto_economico(pregunta):
+    """Normaliza la consulta para buscar datos sin modificar la pregunta original."""
+    texto = " ".join(normalizar(pregunta).split())
+    texto = PATRON_GENTILICIO.sub(lambda m: GENTILICIOS[m[1]], texto)
+    texto = re.sub(r"\bproducto (?:interno|interior) bruto\b", "pib", texto)
+    # La base de precios y el denominador pueden expresarse en distinto orden.
+    texto = re.sub(r"\b(pib|gdp) (real|nominal|a precios (?:constantes|corrientes)) "
+                   r"(?:por (?:persona|habitante)|per capita)\b", r"\1 per capita \2", texto)
+    # La tasa de paro usa la población activa como denominador. No convertir
+    # una consulta de número de desempleados en una tasa.
+    if (re.search(r"\b(?:porcentaje|proporcion|tasa)\b", texto)
+            and re.search(r"\b(?:en paro|desemplead[oa]s?|sin empleo|desempleo)\b", texto)):
+        texto = texto.replace("poblacion activa", "fuerza laboral")
+        texto = re.sub(r"\b(?:en paro|desemplead[oa]s?|sin empleo)\b", "desempleo", texto)
+    # Una variación del IPC en un año es distinta del nivel del índice.
+    if (re.search(r"\b(?:subieron|bajaron|aumentaron|variaron|variacion|aumento|subida|alza)\b", texto)
+            and not re.search(r"\b(?:mes|mensual|trimestr\w*|acumulad\w*|subyacente|indice base)\b", texto)
+            and (len(re.findall(r"\b(?:19|20)\d{2}\b", texto)) == 1
+                 or re.search(r"\b(?:anual|interanual)\b", texto))):
+        texto = re.sub(r"\bprecios (?:al consumidor|de consumo)\b", "inflacion", texto)
+    return texto
+
+
+def pide_crecimiento_pib(texto):
+    return bool(re.search(
+        r"\b(?:(?:crecimiento|variacion)(?: (?:anual|interanual))?"
+        r"(?: del?| (?:que )?(?:tuvo|registro|experimento) el)?|"
+        r"(?:crecio|cayo|aumento|disminuyo|se contrajo) el) (?:pib|gdp)\b"
+        r"|\bgdp growth\b", texto))
 
 
 def contiene(texto, termino):
@@ -96,7 +151,7 @@ def cargar_catalogo(con):
 # --------------------------------------------------
 
 def detectar_paises(pregunta, paises):
-    texto = normalizar(pregunta)
+    texto = texto_economico(pregunta)
 
     disponibles = {
         codigo for codigo, nombre in paises
@@ -125,10 +180,17 @@ def detectar_paises(pregunta, paises):
 # --------------------------------------------------
 
 def detectar_indicador(pregunta, indicadores):
-    texto = normalizar(pregunta)
+    texto = texto_economico(pregunta)
 
     # Codigos conocidos del Banco Mundial.
     # Siempre verificamos que existan en nuestra tabla.
+    if re.search(r"\b(?:pib|gdp)\b", texto):
+        if (re.search(r"\b(?:real(?:es)?|constantes?)\b", texto)
+                and re.search(r"\b(?:nominal(?:es)?|corrientes?)\b", texto)):
+            return None
+        if pide_crecimiento_pib(texto) and re.search(
+                r"\b(?:por persona|por habitante|per capita|nominal|corrientes?|ppa|ppp)\b", texto):
+            return None
     if any(x in texto for x in [
         "pib per capita", "pib por habitante",
         "pib por persona", "gdp per capita"
@@ -139,8 +201,7 @@ def detectar_indicador(pregunta, indicadores):
             else "NY.GDP.PCAP.CD"
         )
 
-    elif re.search(r"\b(?:(?:crecimiento|variacion)(?: anual)? del|"
-                   r"(?:crecio|cayo|aumento|disminuyo) el) pib\b", texto):
+    elif pide_crecimiento_pib(texto):
         codigo = "NY.GDP.MKTP.KD.ZG"
 
     elif any(x in texto for x in [
@@ -230,6 +291,25 @@ def detectar_anos(pregunta):
     )
 
 
+def pide_ultimo_dato(pregunta):
+    """Solo peticiones de nivel actual sin año, periodo relativo ni previsión."""
+    texto = " ".join(normalizar(pregunta).strip(" ¿?.").split())
+    if re.search(r"\d|\b(antes|despues|durante|desde|hasta|pasad\w*|anterior|"
+                 r"proxim\w*|futur\w*|prev\w*|proyec\w*|estimad\w*|histor\w*|"
+                 r"fmi|onu|maddison|ppa|ppp|paridad|trimestr\w*|gobiernos?|"
+                 r"deuda|exportaciones|importaciones|porcentaje|respecto|compara\w*|"
+                 r"crecimiento|variacion|explica\w*|causas?|impacto|efectos?|consecuencias?|"
+                 r"evolucion|guerra|crisis|por que|siglo|decada|entre|pandemia|regional|"
+                 r"ayer|hace|reciente\w* anos|este ano|ese ano|el ano en curso|"
+                 r"moneda local|tenge\w*|pesos?|rublos?|yuanes?|yenes?|rupias?)\b", texto):
+        return False
+    return bool(re.match(
+        r"(?:(?:cual es|cual fue|cuanto es|cuanto fue|a cuanto asciende|dame|dime|indicame|cuanto vale|que|"
+        r"(?:en )?cuanto (?:se situa|se situo|esta|se cifra|representa)) )?"
+        r"(?:(?:el|la) )?(?:(?:ultimo (?:(?:dato|valor) (?:disponible )?del? )?|actual ))?"
+        r"(?:pib|gdp|inflacion|desempleo|tasa de paro|producto interior bruto)\b", texto))
+
+
 # --------------------------------------------------
 # 5. CONSULTA SQL GENERAL
 # --------------------------------------------------
@@ -288,7 +368,7 @@ def responder_datos_economicos(pregunta):
     con una serie verificada, devuelve REFUSAL.
     """
 
-    texto = normalizar(pregunta)
+    texto = texto_economico(pregunta)
 
     terminos_numericos = [
         "pib", "gdp", "inflacion",
@@ -317,6 +397,13 @@ def responder_datos_economicos(pregunta):
         paises = detectar_paises(pregunta, paises_db)
         indicador = detectar_indicador(pregunta, indicadores_db)
         anos = detectar_anos(pregunta)
+        if (not anos and indicador and len(paises) == 1 and pide_ultimo_dato(pregunta)):
+            ultimo = con.execute("""
+                SELECT MAX(year) FROM world_bank
+                WHERE country_code = ? AND indicator_code = ? AND value IS NOT NULL
+            """, [paises[0], indicador["code"]]).fetchone()[0]
+            if ultimo is not None:
+                anos = [ultimo]
 
         if not paises or not indicador or not anos:
             return REFUSAL

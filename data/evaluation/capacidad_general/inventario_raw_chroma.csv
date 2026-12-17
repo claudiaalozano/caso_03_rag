@@ -1,0 +1,243 @@
+﻿ruta;bytes;economic_history_e5_v1;economic_history_e5_v2;economic_history_e5_clean_piloto_20261217_010328;economic_history_e5_v3_experimental;economic_history_e5_v4_experimental;tratamiento
+data/raw/banco_espana/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/banco_espana/inf1999e.pdf;846242;434;434;434;434;434;Documento en piloto
+data/raw/banco_espana/inf2007e.pdf;2167186;573;573;573;573;573;Documento en piloto
+data/raw/banco_espana/inf2008e.pdf;3933795;655;655;655;655;655;Documento en piloto
+data/raw/banco_espana/inf2009e.pdf;1799976;567;567;567;567;567;Documento en piloto
+data/raw/banco_espana/inf2012e.pdf;2639310;306;306;306;306;306;Documento en piloto
+data/raw/banco_espana/inf2014e.pdf;1779282;459;459;459;459;459;Documento en piloto
+data/raw/banco_espana/InfAnual_2022_En.pdf;13526073;523;523;523;523;523;Documento en piloto
+data/raw/banco_espana/InfAnual_2025_En.pdf;8901963;606;606;606;606;606;Documento en piloto
+data/raw/banco_espana/InfAnual_Ing_2020.pdf;8063445;638;638;638;638;638;Documento en piloto
+data/raw/banco_espana/Money in Spain. New historical statistics (1830–1998).pdf;11326307;136;136;136;136;136;Documento en piloto
+data/raw/ecb/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/ecb/The ECB After the Crisis.pdf;542872;128;128;128;128;128;Documento en piloto
+data/raw/ecb/The European Central Bank, the Eurosystem, the European System of Central Banks.pdf;836267;49;49;49;49;49;Documento en piloto
+data/raw/ecb/The First Twenty Years of the European Central Bank.pdf;2559371;214;214;214;214;214;Documento en piloto
+data/raw/ecb/The Monetary Policy of the ECB (2011).pdf;1297928;308;308;308;308;308;Documento en piloto
+data/raw/federal_reserve/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/federal_reserve/Creation of the Bretton Woods System _ Federal Reserve History.pdf;72261;6;6;6;6;6;Documento en piloto
+data/raw/federal_reserve/Gold Reserve Act of 1934 _ Federal Reserve History.pdf;73747;8;8;8;8;8;Documento en piloto
+data/raw/federal_reserve/Latin American Debt Crisis of the 1980s _ Federal Reserve History.pdf;61513;7;7;7;7;7;Documento en piloto
+data/raw/federal_reserve/Launch of the Bretton Woods System _ Federal Reserve History.pdf;59998;6;6;6;6;6;Documento en piloto
+data/raw/federal_reserve/Oil Shock of 1973-74 _ Federal Reserve History.pdf;71419;5;5;5;5;5;Documento en piloto
+data/raw/federal_reserve/Roosevelts Gold Program  Federal Reserve History.pdf;287484;9;9;9;9;9;Documento en piloto
+data/raw/federal_reserve/The Great Depression _ Federal Reserve History.pdf;64308;9;9;9;9;9;Documento en piloto
+data/raw/federal_reserve/The Great Recession _ Federal Reserve History.pdf;59611;6;6;6;6;6;Documento en piloto
+data/raw/imf/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/imf/dataset_2026-12-01T18_21_05.582298128Z_DEFAULT_INTEGRATION_IMF.RES_WEO_9.0.0.csv;8510661;;;;;;Fuente usada por el proceso de datos. Tabla presente sin validacion fila a fila
+data/raw/imf/WEOhistorical.xlsx;10694002;;;;;;Sin carga independiente confirmada
+data/raw/imf/WEOOct2025all.xlsx;5442131;;;;;;Sin carga independiente confirmada
+data/raw/imf_country_reports/IMF_Argentina_Second_Review_2022.pdf;1492984;240;240;240;240;240;Documento en piloto
+data/raw/imf_country_reports/IMF_Argentina_Third_Review_2022.pdf;1512403;229;229;229;229;229;Documento en piloto
+data/raw/macrohistory/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/macrohistory/JST_documentationR6.pdf;2181397;413;413;413;413;413;Documento en piloto
+data/raw/macrohistory/JST_RORE_Documentation_R6.pdf;306478;16;16;16;16;16;Documento en piloto
+data/raw/macrohistory/JSTcrisis_chronology.pdf;279853;86;86;86;86;86;Documento en piloto
+data/raw/macrohistory/NPLH_documentation.pdf;2587892;252;252;252;252;252;Documento en piloto
+data/raw/macrohistory/RORE_documentation.pdf;1329321;141;141;141;141;141;Documento en piloto
+data/raw/maddison/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/maddison/mpd2023_web.xlsx;4903804;;;;;;DuckDB principal. Referencia original_file
+data/raw/oecd/OECD_Economic_Survey_Germany_2016.pdf;2999269;300;300;300;300;300;Documento en piloto
+data/raw/staging/cpds/government_composition_1960-2024_2026.xlsx;1608400;;;;;;DuckDB experimental. Verificado en manifiesto
+data/raw/staging/world_bank_api/BX_KLT_DINV_WD_GD_ZS.json.gz;335360;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/DT_DOD_DECT_CD.json.gz;212872;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/FI_RES_TOTL_CD.json.gz;278603;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/FR_INR_RINR.json.gz;221334;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/MS_MIL_XPND_GD_ZS.json.gz;218207;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/NY_GDP_MKTP_PP_CD.json;51487956;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/NY_GDP_PCAP_CD.json;24416642;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/NY_GDP_PCAP_PP_CD.json.gz;467767;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/NY_GDP_PCAP_PP_KD.json.gz;440818;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/PA_NUS_FCRF.json.gz;233043;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/SI_POV_GINI.json.gz;249481;;;;;;DuckDB experimental. Datos cotejados. SHA-256 coincide
+data/raw/staging/world_bank_api/SI_POV_NAHC.json.gz;179955;;;;;;DuckDB experimental. Datos cotejados. SHA-256 difiere del manifiesto
+data/raw/staging/world_bank_api/SL_AGR_EMPL_ZS.json.gz;273910;;;;;;DuckDB experimental. Datos cotejados. SHA-256 difiere del manifiesto
+data/raw/staging/world_bank_api/SL_IND_EMPL_ZS.json.gz;274709;;;;;;DuckDB experimental. Datos cotejados. SHA-256 difiere del manifiesto
+data/raw/staging/world_bank_api/SL_SRV_EMPL_ZS.json.gz;289767;;;;;;DuckDB experimental. Datos cotejados. SHA-256 difiere del manifiesto
+data/raw/un/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/un/1597339934.072.pdf;1991012;437;437;437;437;437;Documento en piloto
+data/raw/un/1597340148.7946.pdf;5808726;433;433;433;433;433;Documento en piloto
+data/raw/un/Download-GDPconstant-NCU-countries.xlsx;2918096;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/Download-GDPconstant-USD-all.xlsx;3582434;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/Download-GDPcurrent-NCU-countries.xlsx;2255482;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/Download-GDPcurrent-USD-all.xlsx;3487962;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/Download-GDPgrowth-USD-all.xlsx;3503553;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/Download-GDPPC-USD-all.xlsx;225440;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/Download-GDPPCconstant-USD-all.xlsx;221149;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/Download-GDPPCgrowth-USD-all.xlsx;220349;;;;;;DuckDB principal. Referencia original_file
+data/raw/un/E_3501_Rev.1--ST_ECA_68-EN.pdf;23330788;1335;1335;1335;1335;1335;Documento en piloto
+data/raw/un/mb199.pdf;320633;16;16;16;16;16;Documento en piloto
+data/raw/un/WESP 2026_BOOK_FINAL_Jan_5th_WEB.pdf;7387499;496;496;496;496;496;Documento en piloto
+data/raw/un/WESP2021_FullReport.pdf;11679544;442;442;442;442;442;Documento en piloto
+data/raw/un/WESP2022_10Jan_FINAL.pdf;15648752;419;419;419;419;419;Documento en piloto
+data/raw/un/WESS_2017-FullReport.pdf;4220384;576;576;576;576;576;Documento en piloto
+data/raw/un/WPP2024_Demographic_Indicators_Medium.csv.gz;16557272;;;;;;Fuente usada por el proceso de datos. Tabla presente sin validacion fila a fila
+data/raw/un/WPP2024_Demographic_Indicators_notes.csv;4370;;;;;;Metadatos auxiliares de series
+data/raw/wikipedia/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/wikipedia/crises_and_recessions/157649_Wall_Street_crash_of_1929.txt;26795;20;22;22;20;20;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/1920610_2000s_United_States_housing_bubble.txt;30390;22;25;25;22;22;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/19283335_Great_Depression.txt;97648;68;85;85;68;68;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/19337279_Great_Recession.txt;60648;43;48;48;43;43;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/2597892_Latin_American_debt_crisis.txt;10509;7;9;9;7;7;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/26152387_Eurozone_crisis.txt;135264;93;96;96;93;93;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/262233_1997_Asian_financial_crisis.txt;50341;34;38;38;34;34;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/32005855_2008_financial_crisis.txt;115482;78;83;83;78;78;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/3821983_1998_Russian_financial_crisis.txt;11662;8;13;13;8;8;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/63462234_COVID_19_recession.txt;73764;52;80;80;52;52;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/69605317_2021_2023_inflation_surge.txt;49087;34;43;43;34;34;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/735925_Panic_of_1907.txt;33302;25;27;27;25;25;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/896632_Savings_and_loan_crisis.txt;28544;19;22;22;19;19;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/9021_Dot_com_bubble.txt;19854;14;19;19;14;14;Documento en piloto
+data/raw/wikipedia/crises_and_recessions/939599_1998_2002_Argentine_great_depression.txt;31575;22;27;27;22;22;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/10623551_Economic_history_of_Greece_and_the_Greek_world.txt;35131;0;0;36;36;36;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/11186404_Economic_history_of_South_Africa.txt;16836;0;0;17;17;17;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/14690_Economy_of_Israel.txt;53273;0;0;45;45;45;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/1610496_Economic_history_of_the_United_States.txt;195922;136;172;172;136;136;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/1643390_Economic_history_of_France.txt;117642;83;87;87;83;83;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/16579214_Economic_history_of_Vietnam.txt;52274;0;0;37;37;37;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/16669903_Economic_history_of_Taiwan.txt;11836;0;0;9;9;9;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/1954058_Economic_history_of_India.txt;64952;46;53;53;46;46;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/2268889_Economic_history_of_Spain.txt;49671;33;42;42;33;33;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/23019_Economy_of_Poland.txt;25396;0;0;33;33;33;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/24839344_Economic_history_of_the_Russian_Federation.txt;47564;33;37;37;33;33;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/2505080_Economic_history_of_Australia.txt;53452;0;0;44;44;44;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/26294015_Economic_history_of_Italy.txt;39653;29;37;37;29;29;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/2652884_1977_Spanish_general_election.txt;8895;6;8;8;6;6;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/27024_Economy_of_South_Korea.txt;39546;26;39;39;26;26;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/27393_Economy_of_Spain.txt;40704;28;36;36;28;28;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/28178839_Reform_and_opening_up.txt;54449;36;42;42;36;36;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/3266013_Economic_history_of_Portugal.txt;113284;76;82;82;76;76;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/33643110_Economic_history_of_the_United_Kingdom.txt;179454;125;134;134;125;125;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/36524042_Economic_history_of_Indonesia.txt;27641;0;0;22;22;22;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/41585753_Economy_of_the_Soviet_Union.txt;39526;26;29;29;26;26;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/4305089_Economic_history_of_Nigeria.txt;15773;0;0;13;13;13;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/4311656_Economic_history_of_Brazil.txt;55481;37;42;42;37;37;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/4337123_Economic_history_of_Germany.txt;69860;50;57;57;50;50;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/4337404_Economic_history_of_Turkey.txt;27814;0;0;21;21;21;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/4407188_Economic_history_of_China_1949_present.txt;57233;37;38;38;37;37;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/4577825_Economic_history_of_Mexico.txt;85073;56;63;63;56;56;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/495103_Economic_history_of_Japan.txt;84687;58;65;65;58;58;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/57011_Economy_of_Singapore.txt;43338;0;0;43;43;43;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/598743_Economic_history_of_Canada.txt;50233;0;0;43;43;43;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/67340_Economic_history_of_Argentina.txt;65520;45;48;48;45;45;Documento en piloto
+data/raw/wikipedia/economic_history_by_country/759667_Spanish_miracle.txt;4221;3;6;6;3;3;Documento en piloto
+data/raw/wikipedia/economics_and_labour/12594_Gross_domestic_product.txt;43579;30;38;38;30;30;Documento en piloto
+data/raw/wikipedia/economics_and_labour/168918_Business_cycle.txt;42377;28;37;37;28;28;Documento en piloto
+data/raw/wikipedia/economics_and_labour/317064_Balance_of_payments.txt;49265;34;39;39;34;34;Documento en piloto
+data/raw/wikipedia/economics_and_labour/31741_Unemployment.txt;76643;52;63;63;52;52;Documento en piloto
+data/raw/wikipedia/economics_and_labour/38286_Inflation.txt;67684;46;54;54;46;46;Documento en piloto
+data/raw/wikipedia/economics_and_labour/457426_Income_distribution.txt;32003;23;31;31;23;23;Documento en piloto
+data/raw/wikipedia/economics_and_labour/48847_Deflation.txt;38380;28;35;35;28;28;Documento en piloto
+data/raw/wikipedia/economics_and_labour/64489_Purchasing_power_parity.txt;30759;21;30;30;21;21;Documento en piloto
+data/raw/wikipedia/economics_and_labour/69415_Economic_growth.txt;65705;44;49;49;44;44;Documento en piloto
+data/raw/wikipedia/economics_and_labour/695460_Government_debt.txt;16642;11;14;14;11;11;Documento en piloto
+data/raw/wikipedia/energy_and_geopolitics/1197343_2000s_energy_crisis.txt;33287;0;0;27;27;27;Documento en piloto
+data/raw/wikipedia/energy_and_geopolitics/1417710_Energy_policy.txt;6831;0;0;9;9;9;Documento en piloto
+data/raw/wikipedia/energy_and_geopolitics/15034446_1980s_oil_glut.txt;9180;0;0;13;13;13;Documento en piloto
+data/raw/wikipedia/energy_and_geopolitics/166346_OPEC.txt;54503;0;0;44;44;44;Documento en piloto
+data/raw/wikipedia/energy_and_geopolitics/182000_Gulf_War.txt;118262;0;0;94;94;94;Documento en piloto
+data/raw/wikipedia/energy_and_geopolitics/261316_Energy_crisis.txt;16508;0;0;16;16;16;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/12831_General_Agreement_on_Tariffs_and_Trade.txt;20181;14;21;21;14;14;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/13636_History_of_computing_hardware.txt;68214;0;0;51;51;51;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/1374927_Structural_adjustment.txt;32875;21;30;30;21;21;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/140763_Import_substitution_industrialization.txt;26058;17;19;19;17;17;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/14232594_Financialization.txt;23125;0;0;19;19;19;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/14567_International_trade.txt;16104;10;18;18;10;10;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/148131_Economic_development.txt;24703;0;0;21;21;21;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/14914_Industrial_Revolution.txt;112038;75;92;92;75;75;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/15377553_Great_Moderation.txt;8078;0;0;12;12;12;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/1582335_World_systems_theory.txt;42498;0;0;30;30;30;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/173354_Automation.txt;55272;0;0;51;51;51;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/1908551_Aid.txt;37752;0;0;33;33;33;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/214491_Multinational_corporation.txt;22555;0;0;23;23;23;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/2777609_History_of_capitalism.txt;35834;24;28;28;24;24;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/2878852_Financial_crisis.txt;42124;0;0;38;38;38;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/305257_Washington_Consensus.txt;46907;31;35;35;31;31;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/314544_Black_Monday_1987.txt;35438;0;0;26;26;26;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/359626_Second_Industrial_Revolution.txt;52130;35;42;42;35;35;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/36674345_Information_technology.txt;19071;0;0;18;18;18;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/380509_Terms_of_trade.txt;5924;0;0;8;8;8;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/387109_Fordism.txt;13684;0;0;12;12;12;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/38776986_Economic_globalization.txt;28514;18;26;26;18;18;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/440125_Post_Fordism.txt;19704;0;0;15;15;15;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/46313_Globalization.txt;86598;55;61;61;55;55;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/541795_Foreign_direct_investment.txt;18329;12;22;22;12;12;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/7391958_Great_Divergence.txt;67649;45;53;53;45;45;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/7695749_Deindustrialization.txt;5439;3;9;9;3;3;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/7881361_History_of_economic_thought.txt;111358;74;119;119;74;74;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/84632_Information_Age.txt;47958;32;39;39;32;32;Documento en piloto
+data/raw/wikipedia/global_trade_and_development/93088_Neoliberalism.txt;104492;0;0;83;83;83;Documento en piloto
+data/raw/wikipedia/Great_Depression.txt;98683;0;0;0;0;0;Mismo contenido sin marcas de encabezado y espacios que 19283335_Great_Depression.txt. Sin revision propia
+data/raw/wikipedia/historical_gaps/cold_war/1105954_United_States_embargo_against_Cuba.txt;37808;0;0;29;0;29;Documento en piloto
+data/raw/wikipedia/historical_gaps/cold_war/2589713_Chernobyl_disaster.txt;73936;0;0;57;0;57;Documento en piloto
+data/raw/wikipedia/historical_gaps/cold_war/268111_Cuban_Revolution.txt;76977;0;0;60;0;60;Documento en piloto
+data/raw/wikipedia/historical_gaps/cold_war/32611_Vietnam_War.txt;98459;0;0;80;0;80;Documento en piloto
+data/raw/wikipedia/historical_gaps/cold_war/40494892_Dissolution_of_the_Soviet_Union.txt;108236;0;0;86;0;86;Documento en piloto
+data/raw/wikipedia/historical_gaps/cold_war/585704_Nuclear_arms_race.txt;42457;0;0;34;0;34;Documento en piloto
+data/raw/wikipedia/historical_gaps/cold_war/61917089_Fall_of_the_Berlin_Wall.txt;27530;0;0;24;0;24;Documento en piloto
+data/raw/wikipedia/historical_gaps/cold_war/6827_Cuban_Missile_Crisis.txt;106260;0;0;86;0;86;Documento en piloto
+data/raw/wikipedia/historical_gaps/geopolitics_21c/70149799_Russo_Ukrainian_war_2022_present.txt;101996;0;0;86;0;86;Documento en piloto
+data/raw/wikipedia/historical_gaps/global_trade_and_development/4051392_Deglobalization.txt;16293;0;0;20;0;20;Documento en piloto
+data/raw/wikipedia/historical_gaps/technology/1164_Artificial_intelligence.txt;87954;0;0;83;0;83;Documento en piloto
+data/raw/wikipedia/historical_gaps/technology/612813_Semiconductor_industry.txt;7823;0;0;8;0;8;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/10819_Federal_Reserve.txt;64611;45;61;61;45;45;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/15251_International_Monetary_Fund.txt;61450;42;54;54;42;42;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/184391_Eurozone.txt;24705;17;24;24;17;17;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/20803_Maastricht_Treaty.txt;24793;16;20;20;16;16;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/26267738_Economic_and_Monetary_Union_of_the_European_Union.txt;27792;19;25;25;19;19;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/31277859_European_Stability_Mechanism.txt;26913;0;0;21;21;21;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/33873_World_Trade_Organization.txt;39622;26;33;33;26;26;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/36752_World_Bank_Group.txt;49810;33;49;49;33;33;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/38055_Bank_for_International_Settlements.txt;38402;26;35;35;26;26;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/713032_European_Monetary_System.txt;10852;7;12;12;7;7;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/8459263_History_of_the_euro.txt;35591;25;37;37;25;25;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/9317_European_Union.txt;100121;68;79;79;68;68;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/9474_European_Central_Bank.txt;75515;52;64;64;52;52;Documento en piloto
+data/raw/wikipedia/institutions_and_europe/9578_European_Economic_Community.txt;25515;17;23;23;17;17;Documento en piloto
+data/raw/wikipedia/monetary_systems/17285549_Hyperinflation_in_the_Weimar_Republic.txt;20137;14;16;16;14;14;Documento en piloto
+data/raw/wikipedia/monetary_systems/1817091_Petrodollar_recycling.txt;9622;6;10;10;6;6;Documento en piloto
+data/raw/wikipedia/monetary_systems/193778_Bretton_Woods_Conference.txt;14864;10;14;14;10;10;Documento en piloto
+data/raw/wikipedia/monetary_systems/22024384_International_monetary_system.txt;22142;15;18;18;15;15;Documento en piloto
+data/raw/wikipedia/monetary_systems/24292743_1973_1975_recession.txt;13050;9;13;13;9;9;Documento en piloto
+data/raw/wikipedia/monetary_systems/244180_1973_oil_crisis.txt;86913;62;69;69;62;62;Documento en piloto
+data/raw/wikipedia/monetary_systems/264875_1979_oil_crisis.txt;11571;8;11;11;8;8;Documento en piloto
+data/raw/wikipedia/monetary_systems/297032_Monetary_policy.txt;51645;35;41;41;35;35;Documento en piloto
+data/raw/wikipedia/monetary_systems/341993_Plaza_Accord.txt;9834;7;10;10;7;7;Documento en piloto
+data/raw/wikipedia/monetary_systems/3606600_Nixon_shock.txt;12106;8;13;13;8;8;Documento en piloto
+data/raw/wikipedia/monetary_systems/37412_Gold_standard.txt;71267;49;52;52;49;49;Documento en piloto
+data/raw/wikipedia/monetary_systems/395888_Bretton_Woods_system.txt;67095;46;60;60;46;46;Documento en piloto
+data/raw/wikipedia/monetary_systems/399213_Paul_Volcker.txt;22216;16;22;22;16;16;Documento en piloto
+data/raw/wikipedia/monetary_systems/4394388_Smithsonian_Agreement.txt;3873;3;6;6;3;3;Documento en piloto
+data/raw/wikipedia/monetary_systems/7235622_Quantitative_easing.txt;47389;33;40;40;33;33;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/16772_Korean_War.txt;120209;85;94;94;85;85;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/192302_Oil_crisis.txt;902;1;2;2;1;1;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/19766_Marshall_Plan.txt;71674;49;58;58;49;49;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/20777175_German_rearmament.txt;25072;0;0;20;20;20;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/2194173_Home_front_during_World_War_II.txt;98959;0;0;98;98;98;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/24854552_Post_World_War_II_economic_expansion.txt;24400;17;29;29;17;17;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/266937_Locarno_Treaties.txt;18294;0;0;19;19;19;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/2685269_Great_Depression_in_the_United_States.txt;72874;53;55;55;53;53;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/2911184_Reconstruction_of_Germany.txt;5017;4;5;5;4;4;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/30030_Treaty_of_Versailles.txt;88010;0;0;66;66;66;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/325329_Cold_War.txt;103716;70;83;83;70;70;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/32928813_World_War_II_reparations.txt;23937;0;0;25;25;25;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/33112_World_War_I_reparations.txt;67678;48;49;49;48;48;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/34276_Yom_Kippur_War.txt;147934;0;0;116;116;116;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/3433405_Japanese_economic_miracle.txt;21895;15;17;17;15;15;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/347268_Iranian_Revolution.txt;111147;0;0;92;92;92;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/384307_Comecon.txt;41940;0;0;36;36;36;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/41003457_Economic_history_of_World_War_I.txt;60985;48;58;58;48;48;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/524119_Dawes_Plan.txt;9885;0;0;9;9;9;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/524123_Young_Plan.txt;16406;0;0;13;13;13;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/55832_Lend_Lease.txt;44276;0;0;37;37;37;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/562666_War_economy.txt;11115;8;11;11;8;8;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/58568_Suez_Crisis.txt;62178;0;0;62;62;62;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/7062377_Aftermath_of_World_War_II.txt;58314;40;51;51;40;40;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/71262_Great_Leap_Forward.txt;67792;0;0;51;51;51;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/78006_Treaty_of_Rome.txt;9739;0;0;12;12;12;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/9577_European_Coal_and_Steel_Community.txt;26125;0;0;25;25;25;Documento en piloto
+data/raw/wikipedia/wars_and_reconstruction/97477_Eastern_Bloc.txt;107803;0;0;80;80;80;Documento en piloto
+data/raw/world_bank/.gitkeep;0;;;;;;Marcador de carpeta
+data/raw/world_bank/58b08a70-b1a9-47db-af71-ee7ca3115276_Data.csv;1580270;;;;;;Fuente usada por el proceso de datos. Tabla presente sin validacion fila a fila
+data/raw/world_bank/58b08a70-b1a9-47db-af71-ee7ca3115276_Series - Metadata.csv;1628318;;;;;;Metadatos auxiliares de series

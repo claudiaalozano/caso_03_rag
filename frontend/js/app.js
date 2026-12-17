@@ -244,7 +244,7 @@ async function ask(chat,question) {
   let answer;
   try {
     const normalized=question.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-    const asksChart=/\b(grafica|grafico|muestrame|visualiza|representa|evolucion|serie historica|compara)\b/.test(normalized);
+    const asksChart=/\b(graficar?|grafico|muestrame|visualizar?|representar?|dibujar?|trazar?|evolucion|serie historica|compara)\b/.test(normalized);
     let visualization=null,chartError=null;
     if(asksChart){
       const chartResponse=await fetch("/api/visualize",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question}),signal:AbortSignal.timeout(30000)});

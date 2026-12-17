@@ -25,6 +25,55 @@ class Fixture:
 
 
 class TestHybrid(unittest.TestCase):
+    def test_broad_impact_retrieval_keeps_question_and_country(self):
+        q = '¿Cómo afectó la pandemia a EEUU?'
+        expanded = r.english_query(q)
+        self.assertIn('united states', expanded)
+        self.assertIn(q, hybrid.broad_impact_query(q))
+        self.assertIn('employment', hybrid.broad_impact_query(q))
+        self.assertIsNone(hybrid.broad_impact_query('¿Qué tasa de inflación tuvo Francia en 1991?'))
+
+    def test_soviet_aliases_are_search_terms_not_country_substitutions(self):
+        for alias in ('URSS', 'URRS', 'Unión Soviética'):
+            q = f'¿Qué coste tuvo el accidente de Chernóbil en la {alias}?'
+            expanded = r.english_query(q)
+            self.assertIn(q, expanded)
+            self.assertIn('soviet union', expanded)
+            self.assertIn('chernobyl', expanded)
+            self.assertNotIn('russia', expanded)
+        self.assertNotIn('soviet union', r.english_query('¿Qué pasó en Rusia?'))
+
+    def test_documentary_expansion(self):
+        question = '¿Cómo evolucionó la producción industrial japonesa en la posguerra?'
+        query = r.english_query(question)
+        self.assertIn(question, query)
+        self.assertIn('japan', query)
+        self.assertIn('manufacturing output', query)
+        self.assertIn('postwar', query)
+        self.assertIn('world war i wartime', r.english_query('Primera Guerra Mundial'))
+        self.assertNotIn('world war ii', r.english_query('Primera Guerra Mundial'))
+        self.assertEqual(production()['english_query'](question), query)
+
+    def test_complementary_evidence_needs_direct_support(self):
+        chosen = [dict(metadata={'document': 'A'}, text=t) for t in ('one', 'two')]
+        evidence = dict(id='b', metadata={'document':'B', 'page':7},
+                        text='In 1985 trade restrictions changed the market.',
+                        ranks={'vector':3, 'bm25':12}, rerank_score=.6, rrf_score=.05)
+
+        def find(rows, selected=chosen):
+            return hybrid.complementary_source(rows, selected, 'trade restrictions 1985',
+                                               ['1985'], 18)
+
+        self.assertIs(find([evidence]), evidence)
+        self.assertIsNone(find([evidence], []))
+        self.assertIsNone(find([evidence], chosen[:1]))
+        for change in (dict(ranks={'vector':1}), dict(rerank_score=-1),
+                       dict(context_score=-5), dict(adjacent_to='other'),
+                       dict(metadata={'document':'A'}), dict(text='In 1985 trade grew'),
+                       dict(text='Trade restrictions in 1990')):
+            with self.subTest(change=change):
+                self.assertIsNone(find([dict(evidence, **change)]))
+
     def test_review_scope(self):
         selected = [dict(metadata={'document':'Example'}, text=t) for t in ('unrelated','support')]
         with patch.object(r,'call_claude',return_value='{"supported":true}') as call:

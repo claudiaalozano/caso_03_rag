@@ -1,0 +1,214 @@
+{
+  "timestamp": "20261217_012504_218413",
+  "default_collection": "economic_history_e5_v1",
+  "catalogs": [
+    {
+      "folder": "vector",
+      "collection": "economic_history_e5_v1",
+      "dimension": 384,
+      "records": 14926,
+      "document_labels": 138,
+      "wiki_ids": 100
+    },
+    {
+      "folder": "vector",
+      "collection": "economic_history_e5_v2",
+      "dimension": 384,
+      "records": 15664,
+      "document_labels": 138,
+      "wiki_ids": 100
+    },
+    {
+      "folder": "vector_clean_piloto_20261217_010328",
+      "collection": "economic_history_e5_clean_piloto_20261217_010328",
+      "dimension": 384,
+      "records": 18105,
+      "document_labels": 200,
+      "wiki_ids": 162
+    },
+    {
+      "folder": "vector_v3_experimental",
+      "collection": "economic_history_e5_v3_experimental",
+      "dimension": 384,
+      "records": 16714,
+      "document_labels": 188,
+      "wiki_ids": 150
+    },
+    {
+      "folder": "vector_v4_experimental",
+      "collection": "economic_history_e5_v4_experimental",
+      "dimension": 384,
+      "records": 17367,
+      "document_labels": 200,
+      "wiki_ids": 162
+    }
+  ],
+  "world_bank": [
+    215,
+    9,
+    1960,
+    2025
+  ],
+  "development": [
+    {
+      "question": "¿Cuál es el PIB de Kazajistán?",
+      "country": "KAZ",
+      "indicator": "NY.GDP.MKTP.CD",
+      "sql": [
+        2025,
+        306239209650.024,
+        "current USD"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nKazakhstan (KAZ)\n  2025: 306.239.209.650,02\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD",
+      "matched": true
+    },
+    {
+      "question": "Dime el PIB de Kazakhstan",
+      "country": "KAZ",
+      "indicator": "NY.GDP.MKTP.CD",
+      "sql": [
+        2025,
+        306239209650.024,
+        "current USD"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nKazakhstan (KAZ)\n  2025: 306.239.209.650,02\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD",
+      "matched": true
+    },
+    {
+      "question": "¿A cuánto asciende el PIB de Portugal?",
+      "country": "PRT",
+      "indicator": "NY.GDP.MKTP.CD",
+      "sql": [
+        2025,
+        346639825141.821,
+        "current USD"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nPortugal (PRT)\n  2025: 346.639.825.141,82\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD",
+      "matched": true
+    },
+    {
+      "question": "¿Cuál fue el PIB real de Suecia en 2003?",
+      "country": "SWE",
+      "indicator": "NY.GDP.MKTP.KD",
+      "sql": [
+        2003,
+        389462280395.789,
+        "constant 2015 USD"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: GDP (constant 2015 US$)\nUnidad: constant 2015 USD\n\nSweden (SWE)\n  2003: 389.462.280.395,79\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD\nUnidad original: constant 2015 USD",
+      "matched": true
+    },
+    {
+      "question": "¿Cuánto creció el PIB de Corea del Sur en 1998?",
+      "country": "KOR",
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "sql": [
+        1998,
+        -4.9389297463141,
+        "annual %"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: GDP growth (annual %)\nUnidad: annual %\n\nKorea, Rep. (KOR)\n  1998: -4,94\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.KD.ZG\nUnidad original: annual %",
+      "matched": true
+    },
+    {
+      "question": "¿Cuál fue la inflación de México en 1995?",
+      "country": "MEX",
+      "indicator": "FP.CPI.TOTL.ZG",
+      "sql": [
+        1995,
+        34.9992712889592,
+        "annual %"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: Inflation, consumer prices (annual %)\nUnidad: annual %\n\nMexico (MEX)\n  1995: 35,00\n\nFuente: World Bank\nCodigo: FP.CPI.TOTL.ZG\nUnidad original: annual %",
+      "matched": true
+    },
+    {
+      "question": "Dame el PIB nominal de Canadá en 1987",
+      "country": "CAN",
+      "indicator": "NY.GDP.MKTP.CD",
+      "sql": [
+        1987,
+        433134238310.709,
+        "current USD"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: GDP (current US$)\nUnidad: current USD\n\nCanada (CAN)\n  1987: 433.134.238.310,71\n\nFuente: World Bank\nCodigo: NY.GDP.MKTP.CD\nUnidad original: current USD",
+      "matched": true
+    },
+    {
+      "question": "¿Cuál era la tasa de paro de Italia en 2017?",
+      "country": "ITA",
+      "indicator": "SL.UEM.TOTL.ZS",
+      "sql": [
+        2017,
+        11.211,
+        "% of labor force"
+      ],
+      "numeric_route": true,
+      "evidence": "Indicador: Unemployment, total (% of total labor force) (modeled ILO estimate)\nUnidad: % of labor force\n\nItaly (ITA)\n  2017: 11,21\n\nFuente: World Bank\nCodigo: SL.UEM.TOTL.ZS\nUnidad original: % of labor force",
+      "matched": true
+    }
+  ],
+  "chart": {
+    "question": "Gráfica del PIB real de Francia entre 2001 y 2005",
+    "http": 200,
+    "matched": true,
+    "sql": [
+      [
+        2001,
+        2064338989612.96,
+        "constant 2015 USD"
+      ],
+      [
+        2002,
+        2086380974762.6,
+        "constant 2015 USD"
+      ],
+      [
+        2003,
+        2106573536968.08,
+        "constant 2015 USD"
+      ],
+      [
+        2004,
+        2166995343501.89,
+        "constant 2015 USD"
+      ],
+      [
+        2005,
+        2207920477337.34,
+        "constant 2015 USD"
+      ]
+    ],
+    "datasets": [
+      {
+        "data": [
+          2064338989612.96,
+          2086380974762.6,
+          2106573536968.08,
+          2166995343501.89,
+          2207920477337.34
+        ],
+        "label": "France",
+        "missing_years": [],
+        "provenance": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2015. This indicator is expressed in United States dollars. | CC BY-4.0",
+        "source": "World Bank",
+        "statuses": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "warnings": []
+      }
+    ],
+    "indicator": "NY.GDP.MKTP.KD"
+  }
+}

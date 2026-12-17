@@ -12,7 +12,7 @@ from typing import Any, Iterable
 
 import duckdb
 
-from src.consultas_economicas import DB_PATH, PAISES_ES
+from src.consultas_economicas import DB_PATH, PAISES_ES, pide_crecimiento_pib, texto_economico
 
 STAGING_DB_PATH = DB_PATH.parent / "economic_history_staging.duckdb"
 
@@ -368,10 +368,11 @@ def _has_phrase(text: str, phrase: str) -> bool:
 
 def classify_visualization_question(question: str) -> dict[str, Any] | None:
     """Recognize a bounded, data-only chart request; leave other questions to RAG."""
-    text = _normalize_question(question)
+    text = texto_economico(question)
     chart_intent = any(_has_phrase(text, phrase) for phrase in (
         "grafica", "grafico", "muestrame", "visualiza", "representa", "evolucion",
-        "serie historica", "compara",
+        "serie historica", "compara", "dibuja", "traza",
+        "graficar", "dibujar", "trazar", "representar", "visualizar",
     ))
     if not chart_intent:
         return None
@@ -389,9 +390,13 @@ def classify_visualization_question(question: str) -> dict[str, Any] | None:
 
     per_capita = any(_has_phrase(text, phrase) for phrase in ("per capita", "por habitante", "por persona"))
     ppp = any(_has_phrase(text, phrase) for phrase in ("ppa", "paridad de poder adquisitivo", "purchasing power parity"))
-    real = any(_has_phrase(text, phrase) for phrase in ("real", "constante", "constant"))
-    nominal = any(_has_phrase(text, phrase) for phrase in ("nominal", "corriente", "current"))
-    if any(_has_phrase(text, phrase) for phrase in ("crecimiento del pib", "crecimiento pib", "variacion del pib", "gdp growth")):
+    real = any(_has_phrase(text, phrase) for phrase in ("real", "reales", "constante", "constantes", "constant"))
+    nominal = any(_has_phrase(text, phrase) for phrase in ("nominal", "corriente", "corrientes", "current"))
+    if real and nominal:
+        raise ValueError("Incompatible price bases")
+    if pide_crecimiento_pib(text):
+        if nominal or per_capita or ppp:
+            raise ValueError("The available growth series measures total real GDP")
         source, indicator = "world_bank", "NY.GDP.MKTP.KD.ZG"
     elif any(_has_phrase(text, phrase) for phrase in ("inflacion", "inflation")):
         source, indicator = "world_bank", "FP.CPI.TOTL.ZG"
@@ -498,7 +503,7 @@ def latest_available_year(
 
 def resolve_visualization_entities(question: str, con: duckdb.DuckDBPyConnection, source: str) -> list[dict[str, str]]:
     """Resolve country names or common Spanish demonyms against stored entity IDs."""
-    text = _normalize_question(question)
+    text = texto_economico(question)
     if source == "un_population":
         rows = con.execute("""
             SELECT DISTINCT CAST(LocID AS VARCHAR) id, Location name, ISO3_code code
@@ -517,15 +522,8 @@ def resolve_visualization_entities(question: str, con: duckdb.DuckDBPyConnection
             entity = {"entity": name, "entity_name": name, "code": code}
         by_code.setdefault(str(code).upper(), []).append(entity)
 
-    aliases = {**PAISES_ES}
-    aliases.update({
-        "espanol": "ESP", "espanola": "ESP", "aleman": "DEU", "alemana": "DEU",
-        "frances": "FRA", "francesa": "FRA", "italiano": "ITA", "italiana": "ITA",
-        "britanico": "GBR", "britanica": "GBR", "estadounidense": "USA",
-        "japones": "JPN", "japonesa": "JPN", "chino": "CHN", "china": "CHN",
-    })
     found: dict[str, dict[str, str]] = {}
-    for alias, code in aliases.items():
+    for alias, code in PAISES_ES.items():
         if _has_phrase(text, _normalize_question(alias)):
             for entity in by_code.get(str(code).upper(), []):
                 found[entity["entity"]] = entity

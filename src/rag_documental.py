@@ -19,14 +19,16 @@ from dotenv import load_dotenv
 
 if __package__:
     from . import hybrid
-    from .consultas_economicas import responder_pib
+    from .government_analysis import government_growth
+    from .consultas_economicas import responder_pib, pide_ultimo_dato, texto_economico
     from .consultas_fuentes import responder_fuentes
     from .consultas_imf import responder_imf
     from .consultas_un_accounts import COUNTRIES_ES, responder_un_accounts
 else:
     import hybrid
+    from government_analysis import government_growth
     # Ejecución directa con python src/rag_documental.py.
-    from consultas_economicas import responder_pib
+    from consultas_economicas import responder_pib, pide_ultimo_dato, texto_economico
     from consultas_fuentes import responder_fuentes
     from consultas_imf import responder_imf
     from consultas_un_accounts import COUNTRIES_ES, responder_un_accounts
@@ -161,7 +163,7 @@ def years_in_question(question):
 
 
 def english_query(question):
-    return hybrid.expand(question, detect_target_countries(question))
+    return hybrid.expand(question, detect_target_countries(texto_economico(question)))
 
 
 def subqueries(question):
@@ -187,6 +189,10 @@ def retrieve_multi_query(question, numeric_question=None, explanatory_question=N
     if collection is None:
         load_retriever()
     queries = [question, english_query(question)]
+    broad = hybrid.broad_impact_query(question)
+    if broad:
+        queries.append(english_query(broad))
+    queries.extend(english_query(part) for part in hybrid.enumeration_queries(question))
     if explanatory_question:
         queries.append(english_query(explanatory_question + ' | ' + question))
     if retry:
@@ -420,9 +426,9 @@ Si debes corregir, elimina en vez de ampliar. Redacta en español sencillo,
 con verbos directos. Trata con cautela las interpretaciones discutidas.
 No empieces mencionando documentos, fuentes ni fragmentos. Usa una cita al
 final de cada idea o párrafo. No anuncies una lista ni un número de factores.
-Para corregir una explicación histórica, conserva solo las dos ideas de mayor
-respaldo y descarta las dudosas. Omite las estadísticas y cronologías accesorias.
-Usa dos o tres frases cortas, como máximo 65 palabras en corrected_answer.
+Para corregir una explicación histórica, conserva las ideas relevantes que
+estén respaldadas y descarta las dudosas. Omite estadísticas accesorias.
+Usa frases breves, hasta 65 palabras en corrected_answer.
 Conserva siempre el dato solicitado de DuckDB con su signo y su unidad si existe.
 Devuelve ÚNICAMENTE un JSON válido sin envolverlo en un bloque de código.
 Limita reason a una frase breve. Escapa los saltos de línea de corrected_answer
@@ -596,16 +602,32 @@ def draft_documentary_answer(question, context):
             'la gravedad o duración posterior en bloques separados, cada uno '
             'con su cita. Omite mecanismos sin respaldo directo y bibliografías.'
         )
-    elif re.search(r'\b(consecuencias|efectos|impacto)\b', q):
+    elif re.search(r'\b(consecuencias|efectos|impacto|influyo|afecto|costes?|costos?)\b', q):
         focus = (
             'Explica qué cambió y dónde. Elige consecuencias que se vinculen '
-            'de forma explícita al hecho. No generalices un país a todos los demás. '
+            'de forma explícita al hecho. Si la pregunta es general, prioriza '
+            'el alcance económico general y explica varios efectos distintos '
+            'cuando las fuentes los respalden. Un ejemplo sectorial por sí solo '
+            'no describe toda la economía. Si solo existe evidencia parcial, '
+            'explica únicamente esa parte sin generalizar. No atribuyas al suceso medidas previas, '
+            'ni confundas los costes de respuesta con el daño total o con gastos '
+            'posteriores de países sucesores. Separa las obligaciones impuestas '
+            'de su cumplimiento y de las interpretaciones sobre su impacto. '
+            'Si el efecto final es discutido, conserva los hechos verificables. '
+            'No generalices un país a todos los demás. '
             'Distingue los precios de su tasa de variación y el crecimiento del nivel.'
         )
     else:
         focus = 'Ajusta el detalle a lo que se pregunta y evita las repeticiones.'
+    # El estilo de las citas de la respuesta publicada no es el del JSON.
+    # La instrucción del sistema y la del usuario deben pedir el mismo formato.
     raw = call_claude(
-        SYSTEM_PROMPT,
+        SYSTEM_PROMPT + """
+Para el borrador JSON, las citas van exclusivamente en la lista "fuentes"
+de cada bloque como identificadores simples ("F1", "F2"). El programa añade
+los corchetes al publicar. No escribas las citas dentro de "texto".
+Comprueba también los últimos pasajes. Si solo puedes demostrar una parte
+útil, responde con ese hecho preciso sin completar lo que falta.""",
         f'EVIDENCIA DOCUMENTAL:\n{context}\n\nPREGUNTA:\n{question}\n\n'
         f'{focus}\n'
         'Responde solo con un objeto JSON del tipo '
@@ -618,15 +640,18 @@ def draft_documentary_answer(question, context):
         'activo y palabras comunes. No des listas de conceptos sin explicarlos. '
         'Cuando se pida un dato histórico, limita la respuesta a ese indicador, '
         'con el periodo y la unidad que consten en la cita. Omite otras series. '
-        'No uses estadísticas, porcentajes ni fechas exactas que no te pidan. '
+        'Incluye cifras, fechas o porcentajes pertinentes cuando estén explícitos '
+        'y sus unidades, país y periodo sean claros. '
         'Las fuentes deben justificar todo el texto de su bloque. No escribas las '
         'citas dentro de texto, las insertará la aplicación. Usa lista=true si '
         'los bloques posteriores al primero enumeran efectos o factores. '
-        'No incluyas títulos ni recuentos de factores. Máximo 110 palabras en total. '
+        'No incluyas títulos ni recuentos de factores. Para preguntas amplias '
+        'desarrolla los efectos principales respaldados, hasta 180 palabras. '
         f'Si no hay respaldo suficiente devuelve exactamente: {REFUSAL}',
-        max_tokens=700
+        max_tokens=1000
     )
     if raw == REFUSAL:
+        debug('El generador declaró evidencia insuficiente.')
         return REFUSAL
     parsed = _parse_json_response(raw)
     if not parsed:
@@ -641,11 +666,17 @@ def draft_documentary_answer(question, context):
         if not isinstance(block, dict):
             return REFUSAL
         text, refs = block.get('texto'), block.get('fuentes')
+        # Un bloque explícitamente sin respaldo nunca se publica ni hereda
+        # referencias. Los bloques restantes siguen sujetos a ambas revisiones.
+        if refs == [] and isinstance(text, str) and not re.search(r'[\[\]]', text):
+            debug('Bloque sin fuentes omitido antes de la verificación.')
+            continue
         if (not isinstance(text, str) or not text.strip() or not isinstance(refs, list)
-                or not refs or not all(isinstance(s, str) and re.fullmatch(r'F[1-9]\d*', s)
-                                       for s in refs)):
+                or not refs or not all(isinstance(s, str) and re.fullmatch(
+                    r'(?:F[1-9]\d*|\[F[1-9]\d*\])', s.strip()) for s in refs)):
+            debug('Bloque documental con texto o referencias inválidos.')
             return REFUSAL
-        refs = tuple(dict.fromkeys(refs))
+        refs = tuple(dict.fromkeys(s.strip().strip('[]') for s in refs))
         if not set(re.findall(r'\[(F\d+)\]', text)).issubset(refs):
             return REFUSAL
         text = re.sub(r'\s*\[F\d+\]', '', text).strip().rstrip('.')
@@ -656,11 +687,13 @@ def draft_documentary_answer(question, context):
             grouped[-1] = (grouped[-1][0] + '. ' + text, refs)
         else:
             grouped.append((text, refs))
+    if not grouped:
+        return REFUSAL
     lines = []
     for text, refs in grouped:
         labels = ' '.join(f'[{ref}]' for ref in refs)
         lines.append(f'{text} {labels}.')
-    if use_list:
+    if use_list and len(lines) > 1:
         return lines[0] + '\n\n- ' + '\n- '.join(lines[1:])
     return '\n\n'.join(lines)
 
@@ -708,44 +741,46 @@ partes de la pregunta. Si alguna carece de respaldo responde exactamente: {REFUS
 # 6. CONSULTAS MIXTAS Y NUMÉRICAS
 # --------------------------------------------------
 
-# Normalización lingüística, independiente del tema y de la fuente.
-DEMONYMS = {
-    'espanol': 'espana', 'aleman': 'alemania', 'frances': 'francia',
-    'portugues': 'portugal', 'italian': 'italia', 'britanic': 'reino unido',
-    'estadounidense': 'estados unidos', 'japones': 'japon', 'mexican': 'mexico',
-    'brasilen': 'brasil', 'canadiense': 'canada', 'australian': 'australia',
-    'rus': 'rusia', 'chilen': 'chile', 'colombian': 'colombia', 'peruan': 'peru',
-    'argentin': 'argentina', 'polac': 'polonia', 'suiz': 'suiza',
-}
 INDICATOR = r'\b(pib|gdp|producto (?:interior|interno) bruto|inflacion|desempleo|paro|poblacion|habitantes|deuda|consumo|inversion|exportaciones|importaciones|salario|crecimiento)\b'
 FORECAST = r'\b(preve|previst\w*|prevision\w*|proyectad\w*|proyeccion\w*|pronostic\w*|forecast\w*)\b'
 EXPLAIN = r'\b(por que|causas?|motivos?|explica\w*|factores|consecuencias|efectos|como afecto|que ocurrio|que es|define|que significa|impacto|provoco|papel|origen)\b'
 
 
 def lookup_text(question):
-    q = normalize(question)
-    for stem, country in DEMONYMS.items():
-        q = re.sub(r'\b' + stem + r'(?:a|o|as|os|es|s)?\b', country, q)
-    return re.sub(r'\bproducto (?:interno|interior) bruto\b', 'pib', q)
+    return texto_economico(question)
 
 
 def needs_series(question):
-    q = normalize(question)
+    q = lookup_text(question)
     if not re.search(INDICATOR, q) or re.search(EXPLAIN, q):
         return False
-    return bool(years_in_question(q) or re.search(FORECAST, q) or
+    # Una profesión, un instrumento o una institución pueden contener el
+    # nombre de un indicador sin pedir el valor de una serie temporal.
+    if re.search(r'\b(?:quien(?:es)?|como se (?:llam\w*|denomin\w*|conoce)|'
+                 r'que (?:tipo de |dos )?(?:banco|organizacion|'
+                 r'institucion|fenomeno|principio|politica|plan|proceso|'
+                 r'economista|innovacion|termino|acontecimiento)s?)\b', q):
+        return False
+    return bool(years_in_question(q) or re.search(FORECAST, q) or pide_ultimo_dato(q) or
                 re.search(r'\b(cuant[ao]s?|dame|cifra|valor|tasa|porcentaje)\b', q))
 
 
 def split_mixed_question(question):
     for m in re.finditer(r'\s*(?:\by\b|[?;,])\s*¿?(?=por que|que |cual|como |explica|a que|causas|consecuencias|cuanto)', normalize(question)):
         left, right = question[:m.start()].strip(' ¿?'), question[m.end():].strip(' ¿?')
+        # La coma tras un complemento de fuente, tiempo o lugar no separa
+        # dos peticiones. Mantener el complemento junto al indicador.
+        if (',' in m[0] and not re.search(EXPLAIN, normalize(left))
+                and not needs_series(left)):
+            continue
         if needs_series(left) != needs_series(right):
             return (left, right) if needs_series(left) else (right, left)
     return None
 
 
 def get_numeric_evidence(question):
+    if pide_ultimo_dato(question):
+        return responder_pib(question)
     if re.search(r'\bbanco mundial\b|\bworld bank\b', normalize(question)):
         return responder_pib(question)
     for resolver in (responder_fuentes, responder_un_accounts, responder_imf, responder_pib):
@@ -798,7 +833,7 @@ def numeric_source(question, evidence):
         (r'\b(?:pib|gdp)\b', r'\b(?:pib|gdp)\b|gross domestic product'),
         (r'crecimiento|variacion anual|crecio|cayo|aumento el pib|disminuyo el pib',
          r'growth|percent change|variacion anual|tasa de variacion'),
-        (r'precios constantes|pib real', 'constant|real|growth|percent change'),
+        (r'precios constantes|pib (?:per capita )?real', 'constant|real|growth|percent change'),
     ]
     if any(re.search(signal, q) and not re.search(expected, data)
            for signal, expected in requirements):
@@ -842,6 +877,7 @@ def collect_documents(question, parts=None):
     if not parts:
         queries += [p + ' | ' + question for p in subqueries(question)]
     groups = []
+    scored = []
     seed_limit = max(N_FINAL, 3)
     for query in queries:
         retained = {}
@@ -849,6 +885,8 @@ def collect_documents(question, parts=None):
             args = {'retry': True} if retry else {}
             pool = retrieve_multi_query(query, *(parts or ()), **args)
             docs = relevant_documents(query, pool, rerank(query, pool))
+            if docs:
+                scored.extend(pool)
             for item in docs:
                 retained[item['text']] = item
             if docs and (retry or any(i['rerank_score'] > 0 for i in docs)):
@@ -876,9 +914,31 @@ def collect_documents(question, parts=None):
             if rank < len(group):
                 item = group[rank]
                 merged.setdefault(item['text'], item)
-    return hybrid.select_diverse(list(merged.values()) +
+    selected = hybrid.select_diverse(list(merged.values()) +
         [x for x in expanded.values() if x['text'] not in merged],
         N_FINAL + min(3, len(groups)-1), per_document=3, per_section=2)
+    # Preservar el contexto contiguo. Como máximo una fuente adicional, sin
+    # convertir una búsqueda rechazada en una respuesta ni superar ocho pasajes.
+    if selected and len(selected) < N_FINAL + 3:
+        extra = hybrid.complementary_source(scored, selected, english_query(question),
+                                            years_in_question(question), MAX_RERANK)
+        if extra and relevant_documents(question, scored, [extra]):
+            selected.append(extra)
+    # Las listas largas pueden quedar dominadas por un solo tema. Comprobar
+    # por separado los conceptos ausentes antes de sumar evidencia original.
+    for topic in hybrid.missing_topics(question, selected):
+        if len(selected) >= N_FINAL + 3:
+            break
+        pool = retrieve_multi_query(topic)
+        matches = relevant_documents(topic, pool, rerank(topic, pool))
+        terms = set(hybrid.tokens(english_query(topic)))
+        for item in matches:
+            if (item['rerank_score'] > 0 and item.get('context_score', 0) >= 0
+                    and terms.intersection(hybrid.tokens(item['text']))
+                    and all(item['text'] != old['text'] for old in selected)):
+                selected.append(item)
+                break
+    return selected
 
 
 def ask_rag(question):
@@ -886,6 +946,12 @@ def ask_rag(question):
     rejected = REFUSAL, [], set()
     if not in_domain(question):
         return rejected
+    analysis = government_growth(lookup_text(question))
+    if analysis:
+        # Estadística descriptiva calculada en Python, sin prosa generada.
+        text, sources = analysis
+        checked, refs = validate_citations(text, sources)
+        return (checked, sources, refs) if refs else rejected
     parts = split_mixed_question(question)
     focus = parts[0] if parts else question
     lookup = lookup_text(focus)
@@ -906,6 +972,8 @@ def ask_rag(question):
     if not selected:
         return rejected
     prompt = question
+    if series and pide_ultimo_dato(lookup):
+        prompt += '\nDa el último dato disponible en la serie e indica expresamente el año y la unidad.'
     missing = ''
     if parts and not series:
         prompt += '\nResponde solo a la parte explicativa. Omite la cifra solicitada.'
@@ -921,6 +989,13 @@ def ask_rag(question):
     if answer == REFUSAL:
         debug('No se obtuvo una respuesta verificada.')
         return rejected
+    if series and not parts and pide_ultimo_dato(lookup):
+        years = re.findall(r'^\s*(\d{4}):', series['text'], re.M)
+        if len(years) == 1 and years[0] not in years_in_question(answer):
+            answer = f"Último dato disponible ({years[0]}) [F1].\n\n{answer}"
+            answer, cited = validate_citations(answer, selected)
+            if not cited:
+                return rejected
     return answer + ('\n\n' + missing if missing else ''), selected, cited
 
 
