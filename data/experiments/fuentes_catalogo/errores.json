@@ -1,0 +1,52 @@
+{
+  "https://www.imf.org/-/media/files/publications/weo/2020/october/english/text.pdf": {
+    "grupo": "pdf",
+    "titulo": "IMF World Economic Outlook, October 2020: A Long and Difficult Ascent",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/-/media/files/publications/weo/2020/october/english/text.pdf"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/countries": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI DataMapper: lista de countries",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/countries"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/groups": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI DataMapper: lista de groups",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/groups"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/regions": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI DataMapper: lista de regions",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/regions"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI WEO DataMapper BCA_NGDPD",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI WEO DataMapper GGXCNL_NGDP",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI WEO DataMapper GGXWDG_NGDP",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/LUR": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI WEO DataMapper LUR",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/LUR"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI WEO DataMapper NGDP_RPCH",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH"
+  },
+  "https://www.imf.org/external/datamapper/api/v1/PCPIPCH": {
+    "grupo": "serie/fmi_weo",
+    "titulo": "FMI WEO DataMapper PCPIPCH",
+    "error": "403 Client Error: Forbidden for url: https://www.imf.org/external/datamapper/api/v1/PCPIPCH"
+  }
+}

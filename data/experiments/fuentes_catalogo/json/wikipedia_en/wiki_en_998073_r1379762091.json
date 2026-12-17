@@ -1,0 +1,160 @@
+{
+  "document_id": "wiki_en_998073_r1379762091",
+  "document": "United Nations Economic Commission for Latin America and the Caribbean",
+  "title": "United Nations Economic Commission for Latin America and the Caribbean",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/89696275d4f2d6b880af.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/United_Nations_Economic_Commission_for_Latin_America_and_the_Caribbean",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1379762091",
+  "revision_id": 1379762091,
+  "revision_timestamp": "2026-10-11T20:29:32Z",
+  "page_id": 998073,
+  "downloaded_at_utc": "2026-12-17T15:45:01.666674+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "229621426847aace23cd3650ae2eda2fac71f78fbe4dd4a4d4311981abd42ede",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "United Nations Economic Commission for Latin America and the Caribbean",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_Economic_Commission_for_Latin_America_and_the_Caribbean",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:20",
+    "archivo_local": "data/documentos/wikipedia_en/economic-commission-for-latin-america-and-the-caribbean.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/United_Nations_Economic_Commission_for_Latin_America_and_the_Caribbean"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The United Nations Economic Commission for Latin America and the Caribbean (UNECLAC or ECLAC; Spanish: Comisión Económica para América Latina y el Caribe, CEPAL) is a United Nations regional commission to encourage economic cooperation. ECLAC includes 46 member states (20 in Latin America, 13 in the Caribbean and 13 from outside the region), and 14 associate members which are various non-independent territories, associated island countries and a commonwealth in the Caribbean. ECLAC publishes statistics covering the countries of the region and makes cooperative agreements with non-profit institutions. The headquarters of ECLAC is in Santiago, Chile.\nECLAC was established in 1948 as the Economic Commission for Latin America (ECLA). In 1984, a resolution was passed to include the countries of the Caribbean in the name.  It reports to the UN Economic and Social Council (ECOSOC).\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s1",
+      "section_index": 1,
+      "section_title": "Executive secretaries",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Executive secretaries ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s2",
+      "section_index": 2,
+      "section_title": "Themes and programmes",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Themes and programmes ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s3",
+      "section_index": 3,
+      "section_title": "Implementing Sustainable Development Goals",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_998073_r1379762091_s2",
+      "page": null,
+      "raw_heading": "=== Implementing Sustainable Development Goals ===\n",
+      "text": "A mapping of ECLAC's activities to the Sustainable Development Goals (in 2023) shows that its current work emphasizes four SDGs; namely, SDG 17 on partnerships, SDG 8 on decent work, SDG 10 on reduced inequalities, and SDG 16 on peace and justice. In practice, ECLAC strives toward its own regional paradigm, called Global Environmental Keynesianism, which promotes multidimensional equality as the purpose of development. The commission seeks to balance the new SDGs with its earlier focus on equality and to better emphasize the environmental dimension of economic development.\nECLAC has been working on a debt-swap strategy since 2016, titled the Debt for Climate Adaptation Swap and Caribbean Resilience Fund. This fund aims to reduce the debt and fiscal constraints for investment in green industries, stimulate growth, promote economic transformation, and expand fiscal space for public investment such as for the SDGs.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s4",
+      "section_index": 4,
+      "section_title": "Locations",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Locations ==\n",
+      "text": "\nSantiago, Chile (headquarters)\nMexico City, Mexico (Central American subregional headquarters)\nPort of Spain, Trinidad and Tobago (Caribbean subregional headquarters)\nBogotá, Colombia (country office)\nBrasília, Brazil (country office)\nBuenos Aires, Argentina (country office)\nMontevideo, Uruguay (country office)\nWashington, DC, United States of America (liaison office)\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s5",
+      "section_index": 5,
+      "section_title": "Member states",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Member states ==\n",
+      "text": "\nThe following are all member states of ECLAC:\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s6",
+      "section_index": 6,
+      "section_title": "Associate members",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_998073_r1379762091_s5",
+      "page": null,
+      "raw_heading": "=== Associate members ===\n",
+      "text": "The following are all associate members of ECLAC:\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s7",
+      "section_index": 7,
+      "section_title": "Former member states",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_998073_r1379762091_s5",
+      "page": null,
+      "raw_heading": "=== Former member states ===\n",
+      "text": " United States of America\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s8",
+      "section_index": 8,
+      "section_title": "Foreign investment",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Foreign investment ==\n",
+      "text": "A number of the political governments of the region maintain foreign direct investment promotion agencies in partnership with entities such as the World Association of Investment Promotion Agencies. Additionally ECLAC/CEPAL cooperates on regional annual conferences with CAF – Development Bank of Latin America and the Caribbean and the bloc overlaps with the Community of Latin American and Caribbean States based in Uruguay.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s9",
+      "section_index": 9,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "List of currencies in the Americas\nList of stock exchanges in the Americas\nLibrary of the Economic Commission for Latin America and the Caribbean\nOrganization of Latin American and Caribbean Supreme Audit Institutions\nUnited Nations System\nELAC Action Plans – Intergovernmental strategy\nAssociation of Caribbean States\nCommunity of Latin American and Caribbean States\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s10",
+      "section_index": 10,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_998073_r1379762091_s11",
+      "section_index": 11,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "\nOfficial website – UN Economic Commission for Latin America and the Caribbean (U.N. ECLAC)"
+    }
+  ],
+  "total_sections": 12,
+  "characters": 3493,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

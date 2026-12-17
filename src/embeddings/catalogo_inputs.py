@@ -44,5 +44,3 @@ def prepare(path=OUTPUT):
     if len(rows)!=report['unique_chunks']:
         raise ValueError('Recuento de chunks incorrecto')
     return rows
-
-

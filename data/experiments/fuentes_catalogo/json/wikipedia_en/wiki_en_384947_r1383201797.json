@@ -1,0 +1,110 @@
+{
+  "document_id": "wiki_en_384947_r1383201797",
+  "document": "Zero interest-rate policy",
+  "title": "Zero interest-rate policy",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/f6b12c28050f9c8b0ed7.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Zero_interest-rate_policy",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1383201797",
+  "revision_id": 1383201797,
+  "revision_timestamp": "2026-11-01T14:12:43Z",
+  "page_id": 384947,
+  "downloaded_at_utc": "2026-12-17T15:48:25.817810+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "33d05de33b5358297f369780faa52b6774794a72005ad77164ab97f70954aea3",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Zero interest-rate policy",
+    "url": "https://en.wikipedia.org/wiki/Zero_interest-rate_policy",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:29:38",
+    "archivo_local": "data/documentos/wikipedia_en/zero-interest-rate-policy.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Zero_interest-rate_policy"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_384947_r1383201797_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "Zero interest-rate policy (ZIRP) is a macroeconomic concept describing conditions with a very low nominal interest rate, such as those in contemporary Japan and in the United States from December 2008 through December 2015 and again from March 2020 until March 2022 amid the COVID-19 pandemic. ZIRP is considered to be an unconventional monetary policy instrument and can be associated with slow economic growth, deflation and deleverage. ZIRP could also describe an interest-free economy.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_384947_r1383201797_s1",
+      "section_index": 1,
+      "section_title": "Overview",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Overview ==\n",
+      "text": "Under ZIRP, the central bank maintains a 0% nominal interest rate. The ZIRP is an important milestone in monetary policy because the central bank is typically no longer able to reduce nominal interest rates. ZIRP is very closely related to the problem of a liquidity trap, where nominal interest rates cannot adjust downward at a time when savings exceed investment.\nHowever, some economists—such as market monetarists—believe that unconventional monetary policy such as quantitative easing can be effective at the zero lower bound.\nOthers argue that when monetary policy is already used to the maximal extent, governments must be willing to use fiscal policy to create jobs. The fiscal multiplier of government spending is expected to be larger when nominal interest rates are zero than they would be when nominal interest rates are above zero. Keynesian economics holds that the multiplier is above one, meaning government spending effectively boosts output.  In his paper on this topic, Michael Woodford finds that, in a ZIRP situation, the optimal policy for government is to spend enough in stimulus to cover the entire output gap.\nChris Modica and Warren Sulmasy find that the ZIRP policy follows from the need to refinance a high level of  US public debt and from the need to recapitalize the world's banking system in the wake of the 2008 financial crisis.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_384947_r1383201797_s2",
+      "section_index": 2,
+      "section_title": "Zero lower bound",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Zero lower bound ==\n",
+      "text": "The zero lower bound problem refers to a situation in which the short-term nominal interest rate is zero, or just above zero, causing a liquidity trap and limiting the capacity that the central bank has for inflation targeting. This problem returned to prominence with  Japan's experience during the 1990s and more recently with the American subprime crisis. Paul Krugman, Michael Woodford, and Milton Friedman argued that a zero nominal interest rate presents no problem for monetary policy, as a central bank can increase the monetary base only if it continues buying bonds.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_384947_r1383201797_s3",
+      "section_index": 3,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_384947_r1383201797_s4",
+      "section_index": 4,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_384947_r1383201797_s5",
+      "section_index": 5,
+      "section_title": "Further reading",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Further reading ==\n",
+      "text": "Eggertsson, Gauti B.; Woodford, Michael (2003). \"The Zero Bound on Interest Rates and Optimal Monetary Policy\". Brookings Papers on Economic Activity. 2003 (1): 139–211. doi:10.1353/eca.2003.0010. JSTOR 1209148. S2CID 153895795.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_384947_r1383201797_s6",
+      "section_index": 6,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "Monetary Policy Alternatives at the Zero Bound: An Empirical Assessment\nFed Funds Rate: Turning Japanese, I Really Think So\nNominal Interest Rates: Less Than Zero?\nMacroeconomics Wiki: Zero Lower Bound Problem"
+    }
+  ],
+  "total_sections": 7,
+  "characters": 2995,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

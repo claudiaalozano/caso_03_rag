@@ -1,0 +1,24 @@
+{
+  "input_records": 15,
+  "generated": 15,
+  "errors": [],
+  "warnings": [],
+  "json_files": [
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_bc35422777f51abe7c9c2879.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_35268af78ba7d36a07960481.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_fee3122aff385dcc56616296.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_2d144c6c55bd53b6b20f20d7.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_5a756e435e33bbe0cccabfa3.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_f42952311cb531f097492169.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_61308a3595757267c82049a5.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_f3cdebce42bb1ce88cf73978.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_9dad4051c5341828e597760b.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_cff7a1ad3946fd10afcb3a88.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_0be962ab70a6157fd80d400a.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_66c72d61504af25f3a89ef31.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_a7882462a3d73f119d6be169.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_934e0abad2a86b68362beafd.json",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_be9bd38e26d8691e42f3cb37.json"
+  ],
+  "duplicates": []
+}

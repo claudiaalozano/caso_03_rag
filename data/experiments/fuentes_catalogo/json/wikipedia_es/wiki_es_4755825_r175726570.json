@@ -1,0 +1,130 @@
+{
+  "document_id": "wiki_es_4755825_r175726570",
+  "document": "Prima de riesgo",
+  "title": "Prima de riesgo",
+  "source": "Wikipedia (es)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_es/4d34d8a2f7e6b8364c0c.txt",
+  "language": "es",
+  "url": "https://es.wikipedia.org/wiki/Prima_de_riesgo",
+  "resolved_url": null,
+  "permanent_url": "https://es.wikipedia.org/w/index.php?oldid=175726570",
+  "revision_id": 175726570,
+  "revision_timestamp": "2026-10-08T16:24:09Z",
+  "page_id": 4755825,
+  "downloaded_at_utc": "2026-12-17T15:52:04.451969+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "a0befd21c5ce023bbb265c61f50eb8936cbd03533a14387e87ca7a98c4ca25aa",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Prima de riesgo",
+    "url": "https://es.wikipedia.org/wiki/Prima_de_riesgo",
+    "editor": "Wikipedia (es)",
+    "idioma": "es",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:31:07",
+    "archivo_local": "data/documentos/wikipedia_es/prima-de-riesgo.txt",
+    "grupo": "wikipedia_es",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://es.wikipedia.org/wiki/Prima_de_riesgo"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "En economía, la prima de riesgo es la diferencia en la tasa de interés que un inversor exige a un determinado activo por asumir un mayor riesgo en relación con otro activo libre de riesgo que se toma como referencia.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s1",
+      "section_index": 1,
+      "section_title": "Introducción",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Introducción ==\n",
+      "text": "La prima de un país se calcula como la diferencia entre el interés que se paga por la deuda de ese país y el que se paga por la de otro considerado sin riesgo. \nSi un estado puede pagar sus préstamos sin problemas tendrá menor tasa interés que uno que pueda tener problemas de liquidez o solvencia. Para calcular la prima de riesgo, medida en puntos, se escoge el país con menos interés de deuda y se compara su interés con el de los demás. Por ejemplo, si el interés de un país \"A\" (país con menor tasa interés y usado como referencia) es del 1% y el del país \"I\" es del 5%, la prima de riesgo del país \"I\" se obtiene restando ambos porcentajes y multiplicando por 100, es decir, 5% - 1% = 4%, que equivale a 400 puntos básicos.\nEsta definición general admite dos acepciones particulares:\n\nLa prima de riesgo teórica, que sería la mínima propensión a pagar un precio por el riesgo y se basaría en un cálculo de probabilidades objetivo.\nLa prima de riesgo subjetiva o negociada, que sería el valor estimado por un mecanismo de mercado sobre el verdadero valor de la prima de riesgo teórica, que en muchas ocasiones, debido a que las probabilidades son desconocidas, no puede estimarse objetivamente.\nEn el mercado de deuda pública, la prima de riesgo, también conocida como diferencial de deuda, es el sobreprecio que paga un país para financiarse en los mercados en comparación con otros países.​​​​ Este diferencial de deuda es un tipo de prima de riesgo subjetiva o negociada, que refleja el consenso o estimación obtenido en los mercados financieros. Su valor puede diferir de la prima de riesgo teórica, ya que se encuentra influida por rumores y su valor podría cambiar aún en presencia de informaciones económicas falsas.\nDe esta forma, cuanto mayor es el riesgo país, más alta será su prima de riesgo, más alto, será el tipo de interés de su deuda.​ \nDicho de otra forma, es la rentabilidad que exigen los inversores (interés) a un país para comprar su deuda soberana en comparación con la que exigen a otro país considerado sin riesgo de impago. La prima de riesgo significa, de este modo, la confianza de los inversores en la solvencia de una economía y su capacidad para devolver sus préstamos.​\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s2",
+      "section_index": 2,
+      "section_title": "Definición formal",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Definición formal ==\n",
+      "text": "Sea u la función de utilidad von Neumann-Morgenstern, creciente y cóncava, siendo rf el rendimiento de un activo libre de riesgo, y r el rendimiento aleatorio de un activo con riesgo. Escribiendo r como la suma de sus rendimientos hipotéticos esperados rf + π y su componente de riesgo de media cero x. Entonces, la prima de riesgo teórica π se define implícitamente como el único valor que satisface que:\n\nu(rf)=⟨u(rf+π+x)⟩,⟨⋅⟩=valor esperado\n\nAsí, la prima de riesgo será el importe en el cual el rendimiento esperado del activo con riesgo debería exceder el rendimiento del activo sin riesgo para hacer que el activo con riesgo y el activo sin riesgo sean igualmente atractivos.\nMás allá, la identidad equivalente C se define por:\n\nu(C)=⟨u(r)⟩\n\nAsí, esta identidad equivalente es el valor que es igualmente atractivo al activo con riesgo. Como consecuencia de la aversión al riesgo, esta identidad equivalente será menor al rendimiento esperado del activo con riesgo.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s3",
+      "section_index": 3,
+      "section_title": "Ejemplo",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Ejemplo ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s4",
+      "section_index": 4,
+      "section_title": "En general",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_es_4755825_r175726570_s3",
+      "page": null,
+      "raw_heading": "=== En general ===\n",
+      "text": "Este ejemplo analiza un caso en que la prima de riesgo teórica es calculable debido a que las probabilidades objetivas se conocen. Considérese un programa de concursos televisivo en el cual un participante puede escoger una puerta entre dos posibles. Una esconde 1000 euros y la otra esconde cero euros. Además, supongamos que el anfitrión también permite al competidor tomar 500 euros en vez de tener que elegir una puerta. Las dos opciones (escoger entre la puerta 1 y la puerta 2, o tomar 500 euros) tienen el mismo valor esperado de 500 euros, de modo que no existe ninguna prima de riesgo en la elección entre dos puertas o los 500 euros garantizados.\nUn individuo neutral al riesgo será indiferente entre las dos opciones. Sin embargo, un competidor averso al riesgo no escogerá ninguna puerta y se quedará con los 500 euros garantizados.\nSi un número demasiado elevado de participantes son aversos al riesgo, la dirección del programa de concursos podría incentivar la elección más arriesgada (apostar a una de las dos puertas) a través del ofrecimiento de una prima de riesgo. Si el juego ofreciera 1.600 euros detrás de la puerta buena, aumentando a 800 euros el valor esperado de escoger entre las puertas 1 y 2, la prima de riesgo sería entonces 300 euros (esto es, los 800 euros de valor esperado menos 500 euros garantizados). Los competidores que necesiten una compensación de riesgo inferior a 300 euros escogerán una puerta en lugar de aceptar los 500 euros garantizados.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s5",
+      "section_index": 5,
+      "section_title": "En el mercado internacional de bonos",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_es_4755825_r175726570_s3",
+      "page": null,
+      "raw_heading": "=== En el mercado internacional de bonos ===\n",
+      "text": "Los países necesitan emitir bonos de deuda pública de forma regular para financiarse.\nSi la rentabilidad de los bonos de un país (País 1) a diez años es del 6,099%, y la de bonos de otro país considerado como de referencia (País 2) del 2,621%, la diferencia es del 3,478% (la resta entre 6,099 y 2,621). Esto es, de 347 puntos básicos. En este caso, la prima de riesgo del país 1 sería de 347 puntos.​ Este sería un caso de prima de riesgo subjetiva o negociada, ya que las probabilidades reales de impago no se conocen con certeza, y se basan en conjeturas y expectativas subjetivas de los agentes económicos.\nLa prima de riesgo de los países de la Unión Europea se calcula respecto de Alemania porque se supone que su deuda pública es la que tiene menor riesgo de impago. Incluso se suele aceptar que su riesgo de impago es 0.​\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s6",
+      "section_index": 6,
+      "section_title": "Véase también",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Véase también ==\n",
+      "text": "Agencia de calificación de riesgos\nDeuda pública\nRescate financiero\nRiesgo país\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s7",
+      "section_index": 7,
+      "section_title": "Referencias",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Referencias ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_4755825_r175726570_s8",
+      "section_index": 8,
+      "section_title": "Enlaces externos",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Enlaces externos ==\n",
+      "text": "González, Román (10 de octubre de 2012). «La prima de riesgo, qué es y cómo se calcula». Prima Riesgo. Archivado desde el original el 13 de octubre de 2012. Consultado el 12 de octubre de 2012. \nEarnings Quality and the Equity Risk Premium: A Benchmark Model\nRuben D. Cohen (2002) \"The Relationship Between the Equity Risk Premium, Duration and Dividend Yield (download)\", Wilmott Magazine, pp 84-97, noviembre.\nRuben D. Cohen. \"The Long-run Behaviour of the S&P Composite Price Index and its Risk Premium (download).\""
+    }
+  ],
+  "total_sections": 9,
+  "characters": 6509,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

@@ -1,0 +1,100 @@
+{
+  "document_id": "wiki_en_2793379_r1381666922",
+  "document": "Trente Glorieuses",
+  "title": "Trente Glorieuses",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/b86c584476169c622f84.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Trente_Glorieuses",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1381666922",
+  "revision_id": 1381666922,
+  "revision_timestamp": "2026-10-24T00:44:38Z",
+  "page_id": 2793379,
+  "downloaded_at_utc": "2026-12-17T15:44:13.397911+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "7ed71233197b0292430e4d71ca563b2ce7bee2fc37370b8d5c515736f183500a",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Trente Glorieuses",
+    "url": "https://en.wikipedia.org/wiki/Trente_Glorieuses",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:11",
+    "archivo_local": "data/documentos/wikipedia_en/trente-glorieuses.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Trente_Glorieuses"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_2793379_r1381666922_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "Les Trente Glorieuses (French pronunciation: [le tʁɑ̃t ɡlɔʁjøz]; lit. 'The Thirty Glorious (Years)') was a thirty-year period of economic growth in France between 1945 and 1975, following the end of the Second World War.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2793379_r1381666922_s1",
+      "section_index": 1,
+      "section_title": "Etymology",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Etymology ==\n",
+      "text": "The name was first used by the French demographer Jean Fourastié, who coined the term in 1979 with the publication of his book Les Trente Glorieuses, ou la révolution invisible de 1946 à 1975 ('The Glorious Thirty, or the Invisible Revolution from 1946 to 1975'). The term is derived from Les Trois Glorieuses ('The Glorious Three'), the three days of revolution from 27 to 29 July 1830 in France.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2793379_r1381666922_s2",
+      "section_index": 2,
+      "section_title": "Dynamics",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Dynamics ==\n",
+      "text": "As early as 1944, after returning to a still partially occupied France as leader of the Free French, Charles de Gaulle introduced a dirigiste economic policy, which included substantial state-directed control over a capitalist economy that since 1940 had been controlled by German occupation. This was followed by thirty years of unprecedented growth, known as the Trente Glorieuses. Over this thirty-year period, France's economy grew rapidly, like economies of other developed countries within the framework of the Marshall Plan, such as West Germany, Italy, and Japan.\nFrom 1946 to 1950, France, paralysed by an obsolete economy and infrastructure, did not achieve real growth, and living conditions remained very difficult after the war and the penury which resulted from it. The cost of living rose. Rationing, present until 1947–1948, and the housing crisis accentuated the problems of a people still scarred by World War II.\nWith restored borders and tariffs, this interchange was limited. With the 1951 introduction of the \"Montanunion\" European Coal and Steel Community trade according to supranational High Authority decisions, efficiency and prosperity rose.\nThese decades of economic prosperity combined high productivity with high average wages and high consumption, and were also characterised by a highly developed system of social benefits. The real purchasing power of the average French worker's salary went up by 170% between 1950 and 1975, while overall private consumption increased by 174% in the period 1950–1974.\nThe French standard of living, which had been damaged by both World Wars, became one of the world's highest. The population became far more urbanised. Many rural départements experienced a population decline, while the larger metropolitan areas grew considerably, especially Paris. Ownership of household goods and amenities increased considerably, while the wages of the French working class rose significantly as the economy became more prosperous. As noted by the historians Jean Blondel and Donald Geoffrey Charlton in 1974,\n\nIf it is still the case that France lags in the number of its telephones, working-class housing has improved beyond recognition and the various 'gadgets' of the consumer society—from television to motor cars—are now purchased by the working class on an even more avid basis than in other Western European countries.\nIn 1977, 67.8% of households by that time had a car, 75% a washing machine, 80% a vacuum cleaner, 77% a food mixer, 88% a television, 43% a cassette recorder, 94% a still camera and 95% a transistor radio, while in 1976 13% of households had a radio recorder, 47% a tape recorder, and 47% a record player.\nIn his 2013 book Capital in the Twenty-First Century, French economist Thomas Piketty describes the Trente Glorieuses as an exceptional 'catch up' period following the two world wars. He cites statistics showing that normal growth in wealthy countries is about 1.5–2%, whereas in Europe growth dropped to 0.5% between 1913 and 1950, and then 'caught up' with a growth rate of 4% between 1950 and 1970, until settling back to 1.5–2% from 1970 onward.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2793379_r1381666922_s3",
+      "section_index": 3,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "Economic history of France\nJapanese economic miracle\nItalian economic miracle\nGreek economic miracle\nPost–World War II economic expansion\nRecord years\nSpanish miracle\nWirtschaftswunder\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2793379_r1381666922_s4",
+      "section_index": 4,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2793379_r1381666922_s5",
+      "section_index": 5,
+      "section_title": "Further reading",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Further reading ==\n",
+      "text": "Fontanela, Jacques; Hébert, Jean-Paul (19 October 2007). \"The end of the 'French grandeur policy'\" (PDF). Defence and Peace Economics. 8 (1): 37–55. doi:10.1080/10430719708404868.\nVolkmar Lauber, The political economy of France: from Pompidou to Mitterrand (Praeger Publishers, 1983)."
+    }
+  ],
+  "total_sections": 6,
+  "characters": 4322,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

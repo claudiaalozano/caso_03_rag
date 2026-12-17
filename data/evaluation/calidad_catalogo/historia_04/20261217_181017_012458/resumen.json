@@ -1,0 +1,37 @@
+{
+  "collection": "economic_history_e5_clean_historia_04",
+  "build": "historia_04",
+  "claude_model": "claude-haiku-4-5-20251001",
+  "created_utc": "20261217_181017_012458",
+  "planned_ids": [
+    "factual",
+    "petroleo",
+    "versalles",
+    "covid",
+    "comparacion",
+    "numerica",
+    "negativa"
+  ],
+  "code_sha256": {
+    "src/rag_documental.py": "c0112a207ea053fa66947b469b93e75de44ad0990c034483669e462f3271f208",
+    "src/hybrid.py": "133227295679211a654eac1f5a531ebdf171850ea0d3a6c2922d4cef7f5b72fd",
+    "src/api/backend.py": "f6a900aca56aca7a8a3b715c093633ba694ea8f4ba4c46ea906d389248e3f08d",
+    "src/api/main.py": "afb03468aeb9ccea9f768a76b025e24d8ace87479aa70935d40f43852b4310aa",
+    "src/evaluation/calidad_catalogo.py": "a724cf75b33862ed412a767603b277bf5962723681a496cc1dacf1f0c44502c9"
+  },
+  "completed": 7,
+  "outcomes": {
+    "respuesta_emitida": 5,
+    "rechazo": 2,
+    "error_tecnico": 0,
+    "respuesta_invalida": 0
+  },
+  "api_calls": 21,
+  "tokens": {
+    "input_tokens": 84158,
+    "output_tokens": 5479,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "quality": "Pendiente de revisión humana de afirmaciones y cobertura"
+}

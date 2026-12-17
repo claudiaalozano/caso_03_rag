@@ -1,0 +1,70 @@
+{
+  "document_id": "wiki_es_5939067_r147007211",
+  "document": "Plan de desarrollo",
+  "title": "Plan de desarrollo",
+  "source": "Wikipedia (es)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_es/8b3fa46a1bfd095d8b8a.txt",
+  "language": "es",
+  "url": "https://es.wikipedia.org/wiki/Plan_de_desarrollo",
+  "resolved_url": null,
+  "permanent_url": "https://es.wikipedia.org/w/index.php?oldid=147007211",
+  "revision_id": 147007211,
+  "revision_timestamp": "2022-10-31T02:46:28Z",
+  "page_id": 5939067,
+  "downloaded_at_utc": "2026-12-17T15:52:01.687320+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "511dda69464b52472a0d94872380597b9c6c2b3db8a332a6d4e0a8b60e195712",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Plan de desarrollo",
+    "url": "https://es.wikipedia.org/wiki/Plan_de_desarrollo",
+    "editor": "Wikipedia (es)",
+    "idioma": "es",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:30:55",
+    "archivo_local": "data/documentos/wikipedia_es/planes-de-desarrollo.txt",
+    "grupo": "wikipedia_es",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://es.wikipedia.org/wiki/Plan_de_desarrollo"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_es_5939067_r147007211_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "Un plan de desarrollo es un instrumento de gestión pública empleado para propulsar el desarrollo social de un determinado territorio, que puede ser el Estado en su conjunto o una subdivisión del mismo (una región rural, un barrio, etc).\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_5939067_r147007211_s1",
+      "section_index": 1,
+      "section_title": "Planes de desarrollo por país",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Planes de desarrollo por país ==\n",
+      "text": "Plan Nacional de Desarrollo de Chile.\nPlan Nacional de Desarrollo de Colombia.\nPlanes de Desarrollo de España, conjunto de tres planes que se llevaron a cabo entre 1964 y 1975.\nPrimer y Segundo Plan de Malasia, dos planes de desarrollo realizados por el gobierno malayo entre 1966 y 1975 para reducir la pobreza y la dependencia de potencias extranjeras.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_es_5939067_r147007211_s2",
+      "section_index": 2,
+      "section_title": "Términos relacionados",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Términos relacionados ==\n",
+      "text": "Plan quinquenal, plan que establece unos objetivos de producción económica por un periodo de cinco años.\nPolítica económica anticíclica."
+    }
+  ],
+  "total_sections": 3,
+  "characters": 796,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

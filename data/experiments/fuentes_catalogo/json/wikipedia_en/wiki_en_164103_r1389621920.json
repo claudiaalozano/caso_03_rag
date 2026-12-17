@@ -1,0 +1,340 @@
+{
+  "document_id": "wiki_en_164103_r1389621920",
+  "document": "Gramm–Leach–Bliley Act",
+  "title": "Gramm–Leach–Bliley Act",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/1b42dc347525a78cd1d8.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Gramm%E2%80%93Leach%E2%80%93Bliley_Act",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1389621920",
+  "revision_id": 1389621920,
+  "revision_timestamp": "2026-12-04T19:53:47Z",
+  "page_id": 164103,
+  "downloaded_at_utc": "2026-12-17T15:37:01.103774+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "d53b7c19e3e98eee6eb771a177f137785cbe8884097686666a0c651c49d7fa8a",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Gramm–Leach–Bliley Act",
+    "url": "https://en.wikipedia.org/wiki/Gramm%E2%80%93Leach%E2%80%93Bliley_Act",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:29:14",
+    "archivo_local": "data/documentos/wikipedia_en/grammleachbliley-act.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Gramm–Leach–Bliley_Act"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The Gramm–Leach–Bliley Act (GLBA), also known as the Financial Services Modernization Act of 1999, (Pub. L. 106–102 (text) (PDF), 113 Stat. 1338, enacted November 12, 1999) is an Act of the 106th United States Congress (1999–2001). It repealed part of the Glass–Steagall Act of 1933, removing barriers in the market among banking companies, securities companies, and insurance companies that prohibited any one institution from acting as any combination of an investment bank, a commercial bank, and an insurance company. With the passage of the Gramm–Leach–Bliley Act, commercial banks, investment banks, securities firms, and insurance companies were allowed to consolidate. Furthermore, it failed to give to the SEC or any other financial regulatory agency the authority to regulate large investment bank holding companies. The legislation was signed into law by President Bill Clinton.\nA year before the law was passed, Citicorp, a commercial bank holding company, merged with the insurance company Travelers Group in 1998 to form the conglomerate Citigroup, a corporation combining banking, securities and insurance services under a house of brands that included Citibank, Smith Barney, Primerica, and Travelers. Because this merger was a violation of the Glass–Steagall Act and the Bank Holding Company Act of 1956, the Federal Reserve gave Citigroup a temporary waiver in September 1998. Less than a year later, GLBA was passed to legalize these types of mergers on a permanent basis. The law also repealed Glass–Steagall's conflict of interest prohibitions \"against simultaneous service by any officer, director, or employee of a securities firm as an officer, director, or employee of any member bank\".\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s1",
+      "section_index": 1,
+      "section_title": "Legislative history",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Legislative history ==\n",
+      "text": "The banking industry had been seeking the repeal of the 1933 Glass–Steagall Act since the 1980s, if not earlier. In 1987 the Congressional Research Service prepared a report that explored the cases for and against preserving the Glass–Steagall Act.\n\nRespective versions of the Financial Services Act were introduced in the U.S. Senate by Phil Gramm (R–Texas) and in the U.S. House of Representatives by Jim Leach (R-Iowa). The third lawmaker associated with the bill was Rep. Thomas J. Bliley Jr. (R-Virginia), Chairman of the House Commerce Committee from 1995 to 2001.\nDuring debate in the House of Representatives, Rep. John Dingell (D–Michigan) argued that the bill would result in banks becoming \"too big to fail\". Dingell further argued that this would necessarily result in a bailout by the Federal Government. The House passed its version of the Financial Services Act of 1999 on July 1, 1999, by a bipartisan vote of 343–86 (Republicans 205–16; Democrats 138–69; Independent 0–1), two months after the Senate had already passed its version of the bill on May 6 by a much narrower 54–44 vote along basically partisan lines (53 Republicans and 1 Democrat in favor; 44 Democrats opposed).\n\nWhen the two chambers could not agree on a joint version of the bill, the House voted on July 30 by a vote of 241–132 (R 58–131; D 182–1; Ind. 1–0) to instruct its negotiators to work for a law which ensured that consumers enjoyed medical and financial privacy as well as \"robust competition and equal and non-discriminatory access to financial services and economic opportunities in their communities\" (i.e., protection against exclusionary redlining).\nThe bill then moved to a joint conference committee to work out the differences between the Senate and House versions. Democrats agreed to support the bill after Republicans agreed to strengthen provisions of the anti-redlining Community Reinvestment Act and address certain privacy concerns; the conference committee then finished its work by the beginning of November. On November 4, the final bill resolving the differences was passed by the Senate 90–8, and by the House 362–57. The legislation was signed into law by President Bill Clinton on November 12, 1999.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s2",
+      "section_index": 2,
+      "section_title": "Changes caused by the Act",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Changes caused by the Act ==\n",
+      "text": "Many of the largest banks, brokerages, and insurance companies desired the Act at the time. The justification was that individuals usually put more money into investments when the economy is doing well, but they put most of their money into savings accounts when the economy turns bad. With the new Act, they would be able to do both 'savings' and 'investment' at the same financial institution, which would be able to do well in both good and bad economic times.\nPrior to the Act, most financial services companies were already offering both saving and investment opportunities to their customers. On the retail/consumer side, a bank called Norwest Corporation, which would later merge with Wells Fargo Bank, led the charge in offering all types of financial services products in 1986. American Express attempted to own participants in almost every field of financial business (although there was little synergy among them). Things culminated in 1998 when Citibank merged with The Travelers Companies, creating Citigroup. The merger violated the Bank Holding Company Act (BHCA), but Citibank was given a two-year forbearance that was based on an assumption that they would be able to force a change in the law. The Gramm–Leach–Bliley Act passed in November 1999, repealing portions of the BHCA and the Glass–Steagall Act, allowing banks, brokerages, and insurance companies to merge, thus making the CitiCorp/Travelers Group merger legal.\nAlso prior to the passage of the Act, there were many relaxations to the Glass–Steagall Act. For example, a few years earlier, commercial Banks were allowed to pursue investment banking, and before that banks were also allowed to begin stock and insurance brokerage. Insurance underwriting was the only main operation they weren't allowed to do, something rarely done by banks even after the passage of the Act. The Act further enacted three provisions that allow for bank holding companies to engage in physical commodity activities. Prior to the enactment of the Act those activities were limited to those that were so closely related to banking to be considered incidental to it. Under GLBA depending on the provision the institution falls into, bank holding companies can engage in physical commodity trading, energy tolling, energy management services, and merchant banking activities.\nMuch consolidation occurred in the financial services industry since, but not at the scale some had expected. Retail banks, for example, do not tend to buy insurance underwriters, as they seek to engage in a more profitable business of insurance brokerage by selling products of other insurance companies. Other retail banks were slow to market investments and insurance products and package those products in a convincing way. Brokerage companies had a hard time getting into banking, because they do not have a large branch and backshop footprint. Banks have recently tended to buy other banks, such as the 2004 Bank of America and Fleet Boston merger, yet they have had less success integrating with investment and insurance companies. Many banks have expanded into investment banking, but have found it hard to package it with their banking services, without resorting to questionable tie-ins which caused scandals at Smith Barney.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s3",
+      "section_index": 3,
+      "section_title": "Remaining restrictions",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Remaining restrictions ==\n",
+      "text": "Crucial to the passing of this Act was an amendment made to the GLBA, stating that no merger may go ahead if any of the financial holding institutions, or affiliates thereof, received a \"less than satisfactory  [sic] rating at its most recent CRA exam\", essentially meaning that any merger may only go ahead with the strict approval of the regulatory bodies responsible for the Community Reinvestment Act (CRA). This was an issue of hot contention, and the Clinton Administration stressed that it \"would veto any legislation that would scale back minority-lending requirements.\"\nGLBA also did not remove the restrictions on banks placed by the Bank Holding Company Act of 1956 which prevented financial institutions from owning non-financial corporations. It conversely prohibits corporations outside of the banking or finance industry from entering retail and/or commercial banking. Many assume Wal-Mart's desire to convert its industrial bank to a commercial/retail bank ultimately drove the banking industry to back the GLBA restrictions.\nSome restrictions remain to provide some amount of separation between the investment and commercial banking operations of a company. For example, licensed bankers must have separate business cards, e.g., \"Personal Banker, Wells Fargo Bank\" and \"Investment Consultant, Wells Fargo Private Client Services\". Much of the debate about financial privacy is specifically centered around allowing or preventing the banking, brokerage, and insurances divisions of a company from working together.\nIn terms of compliance, the key rules under the Act include The Financial Privacy Rule which governs the collection and disclosure of customers' personal financial information by financial institutions. It also applies to companies, regardless of whether they are financial institutions, that receive such information. The Safeguards Rule requires all financial institutions to design, implement and maintain safeguards to protect customer information. The Safeguards Rule applies not only to financial institutions that collect information from their own customers, but also to financial institutions – such as credit reporting agencies, appraisers, and mortgage brokers – that receive customer information from other financial institutions.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s4",
+      "section_index": 4,
+      "section_title": "Privacy",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Privacy ==\n",
+      "text": "GLBA compliance is mandatory; whether a financial institution discloses nonpublic information or not, there must be a policy in place to protect the information from foreseeable threats in security and data integrity.\nMajor components put into place to govern the collection, disclosure, and protection of consumers' nonpublic personal information; or personally identifiable information include:\nFinancial Privacy Rule\nSafeguards Rule\nPretexting Protection\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s5",
+      "section_index": 5,
+      "section_title": "Financial Privacy Rule",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s4",
+      "page": null,
+      "raw_heading": "=== Financial Privacy Rule ===\n",
+      "text": "(Subtitle A: Disclosure of Nonpublic Personal Information, codified at 15 U.S.C. §§ 6801–6809)\nThe Financial Privacy Rule requires financial institutions to provide each consumer with a privacy notice at the time the consumer relationship is established and annually thereafter. The privacy notice must explain the information collected about the consumer, where that information is shared, how that information is used, and how that information is protected. The notice must also identify the consumer's right to opt out of the information being shared with unaffiliated parties pursuant to the provisions of the Fair Credit Reporting Act. Should the privacy policy change at any point in time, the consumer must be notified again for acceptance. Each time the privacy notice is reestablished, the consumer has the right to opt out again. The unaffiliated parties receiving the nonpublic information are held to the acceptance terms of the consumer under the original relationship agreement. In summary, the financial privacy rule provides for a privacy policy agreement between the company and the consumer pertaining to the protection of the consumer's personal nonpublic information.\nOn November 17, 2009, eight federal regulatory agencies released the final version of a model privacy notice form to make it easier for consumers to understand how financial institutions collect and share information about consumers.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s6",
+      "section_index": 6,
+      "section_title": "Financial institutions",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s5",
+      "page": null,
+      "raw_heading": "==== Financial institutions ====\n",
+      "text": "GLBA defines financial institutions as: \"companies that offer financial products or services to individuals, like loans, financial or investment advice, or insurance\". The Federal Trade Commission (FTC) has jurisdiction over financial institutions similar to, and including, these:\n\nNon-bank mortgage lenders,\nReal estate appraisers,\nLoan brokers,\nSome financial or investment advisers,\nDebt collectors,\nTax return preparers,\nBanks, and\nReal estate settlement service providers.\nThese companies must also be considered significantly engaged in the financial service or production that defines them as a \"financial institution\".\nInsurance has jurisdiction first by the state, provided the state law at minimum complies with the GLB. State law can require greater compliance, but not less than what is otherwise required by the GLB.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s7",
+      "section_index": 7,
+      "section_title": "Consumer vs. customer defined",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s5",
+      "page": null,
+      "raw_heading": "==== Consumer vs. customer defined ====\n",
+      "text": "The Gramm–Leach–Bliley Act defines a \"consumer\" as\n\n\"an individual who obtains, from a financial institution, financial products or services which are to be used primarily for personal, family, or household purposes, and also means the legal representative of such an individual.\" (See 15 U.S.C. § 6809(9).)\nA customer is a consumer that has developed a relationship with privacy rights protected under the GLB. A customer is not someone using an automated teller machine (ATM) or having a check cashed at a cash advance business. These are not ongoing relationships like a customer might have—i.e., a mortgage loan, tax advising, or credit financing. A business is not an individual with personal nonpublic information, so a business cannot be a customer under the GLB. A business, however, may be liable for compliance to the GLB depending upon the type of business and the activities utilizing individual's personal nonpublic information.\n\nDefinition: A \"consumer\" is an individual who obtains or has obtained a financial product or service from a financial institution that is to be used primarily for personal, family, or household purposes, or that individual's legal representative.\nExamples of consumer relationships:\n\nApplying for a loan\nObtaining cash from a foreign ATM, even if it occurs on a regular basis\nCashing a check with a check-cashing company\nArranging for a wire transfer\nDefinition: A \"customer\" is a consumer who has a \"customer relationship\" with a financial institution. A \"customer relationship\" is a continuing relationship with a consumer.\nExamples of establishing a customer relationship:\n\nOpening a credit card account with a financial institution\nEntering into an automobile lease (on a non-operating basis for an initial lease term of at least 90 days) with an automobile dealer\nProviding personally identifiable financial information to a broker in order to obtain a mortgage loan\nObtaining a loan from a mortgage lender\nAgreeing to obtain tax preparation or credit counseling services\n\"Special Rule\" for Loans: The customer relationship travels with ownership of the servicing rights.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s8",
+      "section_index": 8,
+      "section_title": "Consumer/client privacy rights",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s5",
+      "page": null,
+      "raw_heading": "==== Consumer/client privacy rights ====\n",
+      "text": "Under the GLB, financial institutions must provide their clients a privacy notice that explains what information the company gathers about the client, where this information is shared, and how the company safeguards that information. This privacy notice must be given to the client prior to entering into an agreement to do business. There are exceptions to this when the client accepts a delayed receipt of the notice in order to complete a transaction on a timely basis. This has been somewhat mitigated due to online acknowledgement agreements requiring the client to read or scroll through the notice and check a box to accept terms.\nThe privacy notice must also explain to the customer the opportunity to 'opt out'. Opting out means that the client can say \"no\" to allowing their information to be shared with nonaffiliated third parties. The Fair Credit Reporting Act is responsible for the 'opt-out' opportunity, but the privacy notice must inform the customer of this right under the GLB. The client cannot opt out of:\n\nInformation shared with those providing priority service to the financial institution\nMarketing of products or services for the financial institution\nWhen the information is deemed legally required.\nWhen entering into a financial transaction, the institution providing said transaction must provide the customer a secure room with the ability to close in order to better protect the clients personal information.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s9",
+      "section_index": 9,
+      "section_title": "Receipt of GLBA notices by consumers",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s5",
+      "page": null,
+      "raw_heading": "==== Receipt of GLBA notices by consumers ====\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s10",
+      "section_index": 10,
+      "section_title": "Service of notice requirements",
+      "section_level": 5,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s9",
+      "page": null,
+      "raw_heading": "===== Service of notice requirements =====\n",
+      "text": "Notice requirements may vary. In most cases, service of a GLBA notice is not necessary unless the entity serving the notice intends to \"share\" customer information, which the FTC defines as, \"non-public personal information (NPI)\", of customers required to be protected under GLBA.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s11",
+      "section_index": 11,
+      "section_title": "Response to receipt of a GLBA notice",
+      "section_level": 5,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s9",
+      "page": null,
+      "raw_heading": "===== Response to receipt of a GLBA notice =====\n",
+      "text": "A consumer may react to service of a GLBA notice by:\n\nNot responding\nIndicating, on an acknowledgment form that notice was not provided (typically for in-person signed documents)\nResponding according to format suggested in the GLBA Notice\nResponding with a prepared letter (alone or in addition to the form)\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s12",
+      "section_index": 12,
+      "section_title": "Synergy between GLBA and GDPR",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s5",
+      "page": null,
+      "raw_heading": "==== Synergy between GLBA and GDPR ====\n",
+      "text": "The European Union's General Data Protection Regulation (GDPR) became enforceable on 25 May 2018. As applies to consumers, the GDPR includes provision on scope of data collection, but also includes right of access, right to erasure, right to restriction of processing and right to data portability. Due to the multinational nature of some transactions, including data and internet transactions, and the possible implementation of corresponding regulations in some US states, it is likely that business and other entities will comply with the GDPR as well as US GLBA requirements.\nIndividualized requests for privacy under the GLBA are likely to include provisions guaranteed by the European Union's GDPR.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s13",
+      "section_index": 13,
+      "section_title": "Safeguards Rule",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s4",
+      "page": null,
+      "raw_heading": "=== Safeguards Rule ===\n",
+      "text": "(Subtitle A: Disclosure of Nonpublic Personal Information, codified at 15 U.S.C. §§ 6801–6809)\nThe Safeguards Rule implements data security requirements from the GLBA and requires financial institutions to develop a written information security plan that describes how the company is prepared for, and plans to continue to protect its clients' nonpublic personal information. The Safeguards Rule applies to information of any consumer's past or present regarding the financial institution's products or services. The written plan must include:\n\nDenoting at least one employee to manage the safeguards\nConstructing a thorough risk analysis on each department handling the nonpublic information\nDevelop, monitor, and test a program to secure the information\nOverseeing service providers, by selecting ones able to maintain appropriate safeguards and requiring them by contract to do so\nAdapting the safeguards as needed with contemporary changes in how information is collected, stored, and used\nThe Safeguards Rule forces financial institutions to take a closer look at how they manage private data and to do a risk analysis on their current processes. The Federal Register features approaches for risk assessments such as evaluating the likelihood of magnitudes of harm that result from threats and errors and safeguards are commensurate with the risks they address. No process is perfect, so this has meant that every financial institution has had to make some effort to comply with the GLBA.\nIn December 2021, the Safeguards Rule was updated, amid some controversy, by the FTC to include specific criteria requiring financial institutions to introduce new security controls and to increase the accountability of boards of directors, with a six-month compliance extension, from January to June 2023, granted for some types of institutions in November 2022.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s14",
+      "section_index": 14,
+      "section_title": "Pretexting protection",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s4",
+      "page": null,
+      "raw_heading": "=== Pretexting protection ===\n",
+      "text": "(Subtitle B: Fraudulent Access to Financial Information, codified at 15 U.S.C. §§ 6821–6827)\nPretexting (sometimes referred to as \"social engineering\") occurs when someone tries to gain access to personal nonpublic information without proper authority to do so. This may entail requesting private information while impersonating the account holder, by telephone, by mail, by e-mail, or even by \"phishing\" (i.e., using a phony website or email to collect data). GLBA encourages the organizations covered by GLBA to implement safeguards against pretexting. For example, a well-written plan designed to meet GLB's Safeguards Rule (\"develop, monitor, and test a program to secure the information\") would likely include a section on training employees to recognize and deflect inquiries made under pretext. In fact, the evaluation of the effectiveness of such employee training probably should include a follow-up program of random spot checks, \"outside the classroom\", after completion of the [initial] employee training, in order to check on the resistance of a given (randomly chosen) student to various types of \"social engineering\"—perhaps even designed to focus attention on any new wrinkle that might have arisen after the [initial] effort to \"develop\" the curriculum for such employee training. Under United States law, pretexting by individuals is punishable as a common law crime of false pretenses.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s15",
+      "section_index": 15,
+      "section_title": "Effect on usury law",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Effect on usury law ==\n",
+      "text": "Section 731 of the GLB, codified as subsection (f) of 12 U.S.C. § 1831u, contains a unique provision aimed at Arkansas, whose usury limit was set at five percent above the Federal Reserve discount rate by the Arkansas Constitution and could not be changed by the Arkansas General Assembly. When the Office of the Comptroller of the Currency ruled that interstate banks established under the Riegle–Neal Interstate Banking and Branching Efficiency Act of 1994 could use their home state's usury law for all branches nationwide with minimal restrictions, Arkansas-based banks were placed at a severe competitive disadvantage to Arkansas branches of interstate banks; this led to out-of-state takeovers of several Arkansas banks, including the sale of First Commercial Bank (then Arkansas' largest bank) to Regions Financial Corporation in 1998.\nUnder Section 731, all banks headquartered in a state covered by that law may charge up to the highest usury limit of any state that is headquarters to an interstate bank which has branches in the covered state. Therefore, since Arkansas has branches of banks based in Alabama, Georgia, Mississippi, Missouri, North Carolina, Ohio, and Texas, any loan that is legal under the usury laws of any of those states may be made by an Arkansas-based bank under Section 731. The section does not apply to interstate banks with branches in the covered state, but headquartered elsewhere; however, Arkansas-based interstate banks like Arvest Bank may export their Section 731 limits to other states.\nDue to Section 731, it is generally regarded that Arkansas-based banks now have no usury limit for credit cards or for any loan of greater than $2,000 (since Alabama, Regions' home state, has no limits on those loans), with a limit of 18% (the minimum usury limit in Texas) or more on all other loans. However, once Wells Fargo fully completed its purchase of Century Bank (a Texas bank with Arkansas branches), Section 731 did away with all usury limits for Arkansas-based banks since Wells Fargo's main bank charter is based in South Dakota, which repealed its usury laws many years ago.\nThough designed for Arkansas, Section 731 may also apply to Alaska and California whose constitutions provide for the same basic usury limit, though unlike Arkansas their legislatures can (and generally do) set different limits. If Section 731 applies to those states, then all their usury limits are inapplicable to banks based in those states, since Wells Fargo has branches in both states.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s16",
+      "section_index": 16,
+      "section_title": "Reception",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Reception ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s17",
+      "section_index": 17,
+      "section_title": "Defenses",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s16",
+      "page": null,
+      "raw_heading": "=== Defenses ===\n",
+      "text": "According to a 2009 policy report from the Cato Institute authored by one of the institute's directors, Mark A. Calabria, critics of the legislation feared that, with the allowance for mergers between investment and commercial banks, GLBA allowed the newly-merged banks to take on riskier investments while at the same time removing any requirements to maintain enough equity, exposing the assets of its banking customers. Calabria claimed that, prior to the passage of GLBA in 1999, investment banks were already capable of holding and trading the very financial assets claimed to be the cause of the mortgage crisis, and were also already able to keep their books as they had. He concluded that greater access to investment capital as many investment banks went public on the market explains the shift in their holdings to trading portfolios. Calabria noted that after GLBA passed, most investment banks did not merge with depository commercial banks, and that in fact, the few banks that did merge weathered the crisis better than those that did not.\nIn February 2009, one of the act's co-authors, former Senator Phil Gramm, also defended his bill:\n\n[I]f GLB was the problem, the crisis would have been expected to have originated in Europe where they never had Glass–Steagall requirements to begin with. Also, the financial firms that failed in this crisis, like Lehman, were the least diversified and the ones that survived, like J.P. Morgan, were the most diversified. Moreover, GLB did not deregulate anything. It established the Federal Reserve as a superregulator, overseeing all Financial Services Holding Companies. All activities of financial institutions continued to be regulated on a functional basis by the regulators that had regulated those activities prior to GLB.\nBill Clinton, as well as economists Brad DeLong and Tyler Cowen have all argued that the Gramm–Leach–Bliley Act softened the impact of the crisis. Atlantic Monthly columnist Megan McArdle has argued that if the act was \"part of the problem, it would be the commercial banks, not the investment banks, that were in trouble\" and repeal would not have helped the situation. An article in the conservative publication National Review has made the same argument, calling allegations about the Act \"folk economics.\" A New York Times financial columnist and occasional critic of GLBA Andrew Ross Sorkin stated that he believes GLBA had little to do with the failed institutions.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s18",
+      "section_index": 18,
+      "section_title": "Criticisms",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s16",
+      "page": null,
+      "raw_heading": "=== Criticisms ===\n",
+      "text": "The act is often cited as a cause of the 2007 subprime mortgage financial crisis \"even by some of its onetime supporters.\" Former President Barack Obama has stated that GLBA led to deregulation that, among other things, allowed for the creation of giant financial supermarkets that could own investment banks, commercial banks and insurance firms, something banned since the Great Depression. Its passage, critics also say, cleared the way for companies that were too big and intertwined to fail.\nEconomist Joseph Stiglitz has also argued that the Act increased risk-taking leading up to the crisis, stating \"the culture of investment banks was conveyed to commercial banks and everyone got involved in the high-risk gambling mentality\". In an article in The Nation, Mark Sumner asserted that the Gramm–Leach–Bliley Act was responsible for the creation of entities that took on more risk due to their being considered \"too big to fail\".\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s19",
+      "section_index": 19,
+      "section_title": "Amendments",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Amendments ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s20",
+      "section_index": 20,
+      "section_title": "Proposed",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s19",
+      "page": null,
+      "raw_heading": "=== Proposed ===\n",
+      "text": "National Association of Registered Agents and Brokers Reform Act of 2013 (H.R. 1155; 113th Congress) (H.R. 1155) is a bill meant to reduce the regulatory costs of complying with multiple states' requirements for insurance companies, making it easier for the same company to operate in multiple states. The bill would amend the Gramm–Leach–Bliley Act to repeal the contingent conditions under which the National Association of Registered Agents and Brokers (NARAB) shall not be established. The bill would transform the National Association of Registered Agents and Brokers (NARAB) into a clearing house that set up its own standards that insurance companies would be required to meet in order to do business in other states. In this new system, however, the insurance company would only have to meet the requirements of their home state and the NARAB (only two entities), not their home state and every other state they wished to operate in (multiple entities). Proponents of the bill argued that it would help lower costs for insurance companies and make insurance cheaper for people to buy.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s21",
+      "section_index": 21,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s22",
+      "section_index": 22,
+      "section_title": "Notes",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Notes ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s23",
+      "section_index": 23,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s24",
+      "section_index": 24,
+      "section_title": "Sources",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Sources ==\n",
+      "text": "Allen, Larry (2009). The Encyclopedia of Money (2nd ed.). Santa Barbara, CA: ABC-CLIO. pp. 141–142. ISBN 978-1598842517.\nFinancial Privacy: The Gramm–Leach–Bliley Act, Federal Trade Commission, 1999\nGramm–Leach–Bliley Act,15 USC, Subchapter I, Sec. 6801–6809, Disclosure of Nonpublic Personal Information, FTC, 1999\nMike Chapple, Gramm–Leach–Bliley and You, November 18, 2003\nRobert H. Ledig, Gramm–Leach–Bliley Act Financial Privacy Provisions:The Federal Government Imposes Broad Requirements to Address Consumer Privacy Concerns Archived 2007-09-29 at the Wayback Machine\nThe Gramm–Leach–Bliley Act: The Financial Privacy Rule, Federal Trade Commission\nIn Brief: The Financial Privacy Requirements of the Gramm–Leach–Bliley Act Archived 2005-06-15 at the Wayback Machine, Federal Trade Commission\nThe Gramm–Leach–Bliley Act — \"History of the GLBA\", Electronic Privacy Information Center\nFinancial Institution Privacy Protection Act of 2003 — 108th CONGRESS, 1st Session, S. 1458, \"To amend the Gramm–Leach–Bliley Act to provide for enhanced protection of nonpublic personal information, including health information, and for other purposes.\" Archived 2016-06-12 at the Wayback Machine, In the Senate of the United States; July 25 (legislative day, JULY 21), 2003, Library of Congress\nTestimony of (Federal Reserve) Governor Laurence H. Meyer: Merchant banking, Federal Reserve Bank\nMartin McLaughlin, Clinton, Republicans agree to deregulation of US financial system, World Socialist Web Site, November 1, 1999, retrieved on October 9, 2008\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s25",
+      "section_index": 25,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "Gramm–Leach–Bliley Act (PDF/details) as amended in the GPO Statute Compilations collection\nGramm–Leach–Bliley Act as enacted in the US Statutes at Large\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s26",
+      "section_index": 26,
+      "section_title": "Compliance information",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s25",
+      "page": null,
+      "raw_heading": "=== Compliance information ===\n",
+      "text": "Gramm–Leach–Bliley Act, 15 USC, Subchapter I, Sec. 6801–6809 – Disclosure of Nonpublic Personal Information\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s27",
+      "section_index": 27,
+      "section_title": "Consumer/client rights information",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s25",
+      "page": null,
+      "raw_heading": "=== Consumer/client rights information ===\n",
+      "text": "Disclosure of Nonpublic Personal Information\nWhat Can You Do To Protect Your Privacy\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s28",
+      "section_index": 28,
+      "section_title": "History of the GLB",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s25",
+      "page": null,
+      "raw_heading": "=== History of the GLB ===\n",
+      "text": "History of the GLBA\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_164103_r1389621920_s29",
+      "section_index": 29,
+      "section_title": "Congressional voting records on Gramm–Leach–Bliley Act",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_164103_r1389621920_s25",
+      "page": null,
+      "raw_heading": "=== Congressional voting records on Gramm–Leach–Bliley Act ===\n",
+      "text": "Senate Vote #354 (Nov. 4, 1999) On the Conference Report (S.900 Conference Report)\nHouse Vote #570 (Nov. 4, 1999) On Agreeing to the Conference Report: S 900 (106th) Financial Services Modernization Act"
+    }
+  ],
+  "total_sections": 30,
+  "characters": 30306,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

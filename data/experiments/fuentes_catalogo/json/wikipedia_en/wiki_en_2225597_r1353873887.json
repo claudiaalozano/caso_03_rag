@@ -1,0 +1,70 @@
+{
+  "document_id": "wiki_en_2225597_r1353873887",
+  "document": "European Payments Union",
+  "title": "European Payments Union",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/37ba5489d629ddab4016.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/European_Payments_Union",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1353873887",
+  "revision_id": 1353873887,
+  "revision_timestamp": "2026-05-12T22:19:15Z",
+  "page_id": 2225597,
+  "downloaded_at_utc": "2026-12-17T15:35:05.136925+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "0327b42e434b3560068e5cbdf4837ce6d51a80918c63e35fe003d7975533a924",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "European Payments Union",
+    "url": "https://en.wikipedia.org/wiki/European_Payments_Union",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:09",
+    "archivo_local": "data/documentos/wikipedia_en/european-payments-union.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/European_Payments_Union"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_2225597_r1353873887_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The European Payments Union (EPU) was an organization in existence from July 1950 to December 1958, when it was replaced by the European Monetary Agreement.\nWith the end of World War II, economic depression struck Europe. Of all the non-neutral powers, only the GDP of the United Kingdom had not decreased because of the war, West Germany's GDP was at its 1908 level and France's at its 1891 level. Trade was based on  US dollar reserves (the only acceptable reserve currency), which Europe lacked.  Therefore, the transfer of money (immediately after each transaction) increased the opportunity cost of trading. Some trade was reduced to barter. The situation led the Organisation for European Economic Co-operation (OEEC) to create the EPU, all members signing the agreement on 1 July 1950. The EPU accounted for trades but did not transfer money until the end of the month.  It changed the landscape from bilateral trades of necessity (trading with partners because of outstanding debts) to multilateral trades. The EPU also forced liberalization by mandating that members eliminate discriminatory trade measures. The EPU was a general success with trade levels more than doubling during its existence. By its close in 1958, convertibility of currency was a possibility, no longer needing government permissions in European countries.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2225597_r1353873887_s1",
+      "section_index": 1,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "European Unit of Account\nBretton Woods system\nMarshall Plan\nAsian Clearing Union\nEuropean Payments Council\nEuropean System of Central Banks\nInternational Clearing Union\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2225597_r1353873887_s2",
+      "section_index": 2,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "Baldwin, Richard and Charles Wyplosz. The Economics of European Integration.  McGraw-Hill, London: 2004.  ISBN 0-07-710394-7\nEichengreen, Barry. Reconstructing Europe's Trade and Payments The European Payments Union. Manchester University Press, 1993.\nEPU/EMA.  European University Institute. [1]\nKaplan, Jacob J., and Gunther Schleiminger. 1989. European Payments Union: Financial Diplomacy in the 1950s. Oxford: Clarendon Press.\nAnne Pettifor, Massimo Amato, Luca Fantacci, 2019. How to transform the EU – and build solidarity between its members: proposal to learn from previous EPU to improve current Euro. Published online at Brave New Europe."
+    }
+  ],
+  "total_sections": 3,
+  "characters": 2191,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

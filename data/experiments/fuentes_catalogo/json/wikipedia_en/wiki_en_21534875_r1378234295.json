@@ -1,0 +1,390 @@
+{
+  "document_id": "wiki_en_21534875_r1378234295",
+  "document": "Fixed exchange rate",
+  "title": "Fixed exchange rate",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/66c3d01616f4e713767c.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Fixed_exchange_rate",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1378234295",
+  "revision_id": 1378234295,
+  "revision_timestamp": "2026-10-03T16:40:38Z",
+  "page_id": 21534875,
+  "downloaded_at_utc": "2026-12-17T15:36:02.916417+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "e4c0f682d3fe6015fc70ced20c4e1b67d251006a44236cd1b1237ef2550b76d8",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Fixed exchange rate",
+    "url": "https://en.wikipedia.org/wiki/Fixed_exchange_rate",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:30:27",
+    "archivo_local": "data/documentos/wikipedia_en/fixed-exchange-rate-system.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Fixed_exchange_rate"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "A fixed exchange rate, often called a pegged exchange rate or pegging, is a type of exchange rate regime in which a currency's value is fixed, or pegged, by a monetary authority against the value of another currency, a basket of other currencies, or another measure of value, such as gold or silver.\nThere are benefits and risks to using a fixed exchange rate system. A fixed exchange rate is typically used to stabilize the exchange rate of a currency by directly fixing its value in a predetermined ratio to a different, more stable, or more internationally prevalent currency (or currencies) to which the currency is pegged. In doing so, the exchange rate between the currency and its peg does not change based on market conditions, unlike in a floating (flexible) exchange regime. This makes trade and investments between the two currency areas easier and more predictable and is especially useful for small economies that borrow primarily in foreign currency and in which external trade forms a large part of their GDP.\nA fixed exchange rate system can also be used to control the behavior of a currency, such as by limiting rates of inflation. However, in doing so, the pegged currency is then controlled by its reference value. As such, when the reference value rises or falls, it then follows that the values of any currencies pegged to it will also rise and fall in relation to other currencies and commodities with which the pegged currency can be traded. In other words, a pegged currency is dependent on its reference value to dictate how its current worth is defined at any given time. In addition, according to the Mundell–Fleming model, with perfect capital mobility, a fixed exchange rate prevents a government from using domestic monetary policy to achieve macroeconomic stability.\nIn a fixed exchange rate system, a country's central bank typically uses an open market mechanism and is committed at all times to buy and sell its currency at a fixed price in order to maintain its pegged ratio and, hence, the stable value of its currency in relation to the reference to which it is pegged. To maintain a desired exchange rate, the central bank, during a time of private sector net demand for the foreign currency, sells foreign currency from its reserves and buys back the domestic money. This creates an artificial demand for the domestic money, which increases its exchange rate value. Conversely, in the case of an incipient appreciation of the domestic money, the central bank buys back the foreign money and thus adds domestic money into the market, thereby maintaining market equilibrium at the intended fixed value of the exchange rate.\nIn the 21st century, the currencies associated with large economies typically do not fix (peg) their exchange rates to other currencies. The last large economy to use a fixed exchange rate system was the People's Republic of China, which, in July 2005, adopted a slightly more flexible exchange rate system, called a managed exchange rate. The European Exchange Rate Mechanism was also used on a temporary basis to establish a final conversion rate against the euro from the local currencies of countries joining the Eurozone.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s1",
+      "section_index": 1,
+      "section_title": "History",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== History ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s2",
+      "section_index": 2,
+      "section_title": "Chronology",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s1",
+      "page": null,
+      "raw_heading": "=== Chronology ===\n",
+      "text": "Timeline of the fixed exchange rate system:\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s3",
+      "section_index": 3,
+      "section_title": "Gold standard",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s1",
+      "page": null,
+      "raw_heading": "=== Gold standard ===\n",
+      "text": "\nThe gold standard is a monetary system in which a country's currency or paper money has a value directly linked to gold. With the gold standard, countries agreed to convert paper money into a fixed amount of gold upon demand.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s4",
+      "section_index": 4,
+      "section_title": "Bretton Woods system",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s1",
+      "page": null,
+      "raw_heading": "=== Bretton Woods system ===\n",
+      "text": "\nThe Bretton Woods System is a set of unified rules and policies that provided the framework necessary to create fixed international currency exchange rates. Essentially, the agreement called for the newly created IMF to determine the fixed rate of exchange for currencies around the world\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s5",
+      "section_index": 5,
+      "section_title": "Current monetary regimes",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s1",
+      "page": null,
+      "raw_heading": "=== Current monetary regimes ===\n",
+      "text": "A current monetary system is a system by which a government provides money in a country's economy. Modern monetary systems usually consist of the national treasury, the mint, the central banks and commercial banks.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s6",
+      "section_index": 6,
+      "section_title": "Mechanisms",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Mechanisms ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s7",
+      "section_index": 7,
+      "section_title": "Open market trading",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s6",
+      "page": null,
+      "raw_heading": "=== Open market trading ===\n",
+      "text": "Typically, a government wanting to maintain a fixed exchange rate does so by either buying or selling its own currency on the open market. This is one reason governments maintain reserves of foreign currencies.\nIf the exchange rate drifts too far above the fixed benchmark rate (it is stronger than required), the government sells its own currency (which increases supply) and buys foreign currency. This causes the price of the currency to decrease in value (Read: Classical Demand-Supply diagrams). Also, if they buy the currency it is pegged to, then the price of that currency will increase, causing the relative value of the currencies to approach what is intended.\nIf the exchange rate drifts too far below the desired rate, the government buys its own currency in the market by selling its reserves. This places greater demand on the market and causes the local currency to become stronger, hopefully back to its intended value. The reserves they sell may be the currency it is pegged to, in which case the value of that currency will fall.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s8",
+      "section_index": 8,
+      "section_title": "Fiat",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s6",
+      "page": null,
+      "raw_heading": "=== Fiat ===\n",
+      "text": "Another, less used means of maintaining a fixed exchange rate is by simply making it illegal to trade currency at any other rate. This is difficult to enforce and often leads to a black market in foreign currency.  Nonetheless, some countries are highly successful at using this method due to government monopolies over all money conversion. This was the method employed by the Chinese government to maintain a currency peg or tightly banded float against the US dollar. China buys an average of one billion US dollars a day to maintain the currency peg. Throughout the 1990s, China was highly successful at maintaining a currency peg using a government monopoly over all currency conversion between the yuan and other currencies.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s9",
+      "section_index": 9,
+      "section_title": "Open market mechanism example",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Open market mechanism example ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s10",
+      "section_index": 10,
+      "section_title": "Excess demand for dollars",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s9",
+      "page": null,
+      "raw_heading": "=== Excess demand for dollars ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s11",
+      "section_index": 11,
+      "section_title": "Excess supply of dollars",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s9",
+      "page": null,
+      "raw_heading": "=== Excess supply of dollars ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s12",
+      "section_index": 12,
+      "section_title": "Types of fixed exchange rate systems",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Types of fixed exchange rate systems ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s13",
+      "section_index": 13,
+      "section_title": "The gold standard",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s12",
+      "page": null,
+      "raw_heading": "=== The gold standard ===\n",
+      "text": "\nThe gold standard is the pegging of money to a certain amount of gold.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s14",
+      "section_index": 14,
+      "section_title": "Price specie flow mechanism",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s12",
+      "page": null,
+      "raw_heading": "=== Price specie flow mechanism ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s15",
+      "section_index": 15,
+      "section_title": "Reserve currency standard",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s12",
+      "page": null,
+      "raw_heading": "=== Reserve currency standard ===\n",
+      "text": "Currency board arrangements are the most widespread means of fixed exchange rates. Currency boards are considered hard pegs as they allow central banks to cope with shocks to money demand without running out of reserves. CBAs have been operational in many nations including:\n\nHong Kong (since 1983);\nArgentina (1991 to 2001);\nEstonia (1992 to 2010);\nLithuania (1994 to 2014);\nBosnia and Herzegovina (since 1997);\nBulgaria (1997 to 2025);\nBermuda (since 1972);\nDenmark (since 1945);\nBrunei (since 1967)\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s16",
+      "section_index": 16,
+      "section_title": "Gold exchange standard",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s12",
+      "page": null,
+      "raw_heading": "=== Gold exchange standard ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "section_index": 17,
+      "section_title": "Hybrid exchange rate systems",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Hybrid exchange rate systems ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s18",
+      "section_index": 18,
+      "section_title": "Basket-of-currencies",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "page": null,
+      "raw_heading": "=== Basket-of-currencies ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s19",
+      "section_index": 19,
+      "section_title": "Crawling pegs",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "page": null,
+      "raw_heading": "=== Crawling pegs ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s20",
+      "section_index": 20,
+      "section_title": "Pegged within a band",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "page": null,
+      "raw_heading": "=== Pegged within a band ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s21",
+      "section_index": 21,
+      "section_title": "Currency boards",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "page": null,
+      "raw_heading": "=== Currency boards ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s22",
+      "section_index": 22,
+      "section_title": "Currency substitution",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "page": null,
+      "raw_heading": "=== Currency substitution ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s23",
+      "section_index": 23,
+      "section_title": "Monetary co-operation",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "page": null,
+      "raw_heading": "=== Monetary co-operation ===\n",
+      "text": "Monetary co-operation is the mechanism in which two or more monetary policies or exchange rates are linked, and can happen at regional or international level. The monetary co-operation does not necessarily need to be a voluntary arrangement between two countries, as it is also possible for a country to link its currency to another countries currency without the consent of the other country. Various forms of monetary co-operations exist, which range from fixed parity systems to monetary unions. Also, numerous institutions have been established to enforce monetary co-operation and to stabilise exchange rates, including the European Monetary Cooperation Fund (EMCF) in 1973 and the International Monetary Fund (IMF)\nMonetary co-operation is closely related to economic integration, and are often considered to be reinforcing processes. However, economic integration is an economic arrangement between different regions, marked by the reduction or elimination of trade barriers and the coordination of monetary and fiscal policies, whereas monetary co-operation is focussed on currency linkages. A monetary union is considered to be the crowning step of a process of monetary co-operation and economic integration. In the form of monetary co-operation where two or more countries engage in a mutually beneficial exchange, capital among the countries involved is free to move, in contrast to capital controls. Monetary co-operation is considered to promote balanced economic growth and monetary stability, but can also work counter-effectively if the member countries have (strongly) differing levels of economic development.  Especially European and Asian countries have a history of monetary and exchange rate co-operation, however the European monetary co-operation and economic integration eventually resulted in a European monetary union.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s24",
+      "section_index": 24,
+      "section_title": "Example: The Snake",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s23",
+      "page": null,
+      "raw_heading": "==== Example: The Snake ====\n",
+      "text": "In 1973, the currencies of the European Economic Community countries, Belgium, France, Germany, Italy, Luxemburg and the Netherlands, participated in an arrangement called the Snake. This arrangement is categorized as exchange rate co-operation. During the next 6 years, this agreement allowed the currencies of the participating countries to fluctuate within a band of plus or minus 2¼% around pre-announced central rates. Later, in 1979, the European Monetary System (EMS) was founded, with the participating countries in ‘the Snake’ being founding members. The EMS evolves over the next decade and even results into a truly fixed exchange rate at the start of the 1990s. Around this time, in 1990, the EU introduced the Economic and Monetary Union (EMU), as an umbrella term for the group of policies aimed at converging the economies of member states of the European Union over three phases . This led to the introduction of the Eurozone and Euro in 1999.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s25",
+      "section_index": 25,
+      "section_title": "Example: The baht-U.S. dollar co-operation",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s23",
+      "page": null,
+      "raw_heading": "==== Example: The baht-U.S. dollar co-operation ====\n",
+      "text": "In 1963, the Thai government established the Exchange Equalization Fund (EEF) with the purpose of playing a role in stabilizing exchange rate movements. It linked to the U.S. dollar by fixing the amount of gram of gold per baht as well as the baht per U.S. dollar. Over the course of the next 15 years, the Thai government decided to depreciate the baht in terms of gold three times, yet maintain the parity of the baht against the U.S. dollar. Due to the introduction of a new generalized floating exchange rate system by the International Monetary Fund (IMF) in 1978 that gave a smaller role to gold in the international monetary system, this fixed parity system as a monetary co-operation policy was terminated. The Thai government amended its monetary policies to be more in line with the new IMF policy.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s26",
+      "section_index": 26,
+      "section_title": "Fixed exchange rate system advantage",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Fixed exchange rate system advantage ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s27",
+      "section_index": 27,
+      "section_title": "Disadvantages",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Disadvantages ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s28",
+      "section_index": 28,
+      "section_title": "Lack of automatic rebalancing",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s27",
+      "page": null,
+      "raw_heading": "=== Lack of automatic rebalancing ===\n",
+      "text": "One main criticism of a fixed exchange rate is that flexible exchange rates serve to adjust the balance of trade. When a trade deficit occurs under a floating exchange rate, there will be increased demand for the foreign (rather than domestic) currency which will push up the price of the foreign currency in terms of the domestic currency. That in turn makes the price of foreign goods less attractive to the domestic market and thus pushes down the trade deficit. Under fixed exchange rates, this automatic rebalancing does not occur.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s29",
+      "section_index": 29,
+      "section_title": "Currency crisis",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s27",
+      "page": null,
+      "raw_heading": "=== Currency crisis ===\n",
+      "text": "Another major disadvantage of a fixed exchange-rate regime is the possibility of the central bank running out of foreign exchange reserves when trying to maintain the peg in the face of demand for foreign reserves exceeding their supply. This is called a currency crisis or balance of payments crisis, and when it happens the central bank must devalue the currency. When there is the prospect of this happening, private-sector agents will try to protect themselves by decreasing their holdings of the domestic currency and increasing their holdings of the foreign currency, which has the effect of increasing the likelihood that the forced devaluation will occur. A forced devaluation will change the exchange rate by more than the day-by-day exchange rate fluctuations under a flexible exchange rate system.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s30",
+      "section_index": 30,
+      "section_title": "Freedom to conduct monetary and fiscal policy",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_21534875_r1378234295_s27",
+      "page": null,
+      "raw_heading": "=== Freedom to conduct monetary and fiscal policy ===\n",
+      "text": "Moreover, a government, when having a fixed rather than dynamic exchange rate, cannot use monetary or fiscal policies with a free hand. For instance, by using reflationary tools to set the economy growing faster (by decreasing taxes and injecting more money in the market), the government risks running into a trade deficit. This might occur as the purchasing power of a common household increases along with inflation, thus making imports relatively cheaper.\nAdditionally, the stubbornness of a government in defending a fixed exchange rate when in a trade deficit will force it to use deflationary measures (increased taxation and reduced availability of money), which can lead to unemployment. Finally, other countries with a fixed exchange rate can also retaliate in response to a certain country using the currency of theirs in defending their exchange rate.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s31",
+      "section_index": 31,
+      "section_title": "Fixed exchange rate regime versus capital control",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Fixed exchange rate regime versus capital control ==\n",
+      "text": "The belief that the fixed exchange rate regime brings with it stability is only partly true, since speculative attacks tend to target currencies with fixed exchange rate regimes, and in fact, the stability of the economic system is maintained mainly through capital control. A fixed exchange rate regime should be viewed as a tool in capital control.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s32",
+      "section_index": 32,
+      "section_title": "FIX Line: Trade-off between symmetry of shocks and integration",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== FIX Line: Trade-off between symmetry of shocks and integration ==\n",
+      "text": "The trade-off between symmetry of shocks and market integration for countries contemplating a pegged currency is outlined in Feenstra and Taylor's 2015 publication \"International Macroeconomics\" through a model known as the FIX Line Diagram.\nThis symmetry-integration diagram features two regions, divided by a 45-degree line with slope of -1. This line can shift to the left or to the right depending on extra costs or benefits of floating. The line has slope= -1 is because the larger symmetry benefits are, the less pronounced integration benefits have to be and vice versa. The right region contains countries that have positive potential for pegging, while the left region contains countries that face significant risks and deterrents to pegging.\nThis diagram underscores the two main factors that drive a country to contemplate pegging a currency to another, shock symmetry and market integration. Shock symmetry can be characterized as two countries having similar demand shocks due to similar industry breakdowns and economies, while market integration is a factor of the volume of trading that occurs between member nations of the peg.\nIn extreme cases, it is possible for a country to only exhibit one of these characteristics and still have positive pegging potential. For example, a country that exhibits complete symmetry of shocks but has zero market integration could benefit from fixing a currency. The opposite is true, a country that has zero symmetry of shocks but has maximum trade integration (effectively one market between member countries). *This can be viewed on an international scale as well as a local scale. For example, neighborhoods within a city would experience enormous benefits from a common currency, while poorly integrated and dissimilar countries are likely to face large costs.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s33",
+      "section_index": 33,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s34",
+      "section_index": 34,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==",
+      "text": ""
+    }
+  ],
+  "total_sections": 35,
+  "characters": 15445,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

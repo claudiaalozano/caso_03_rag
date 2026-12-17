@@ -1,0 +1,90 @@
+{
+  "document_id": "wiki_en_3345627_r1376109848",
+  "document": "Hoover Moratorium",
+  "title": "Hoover Moratorium",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/5f0848f07641fa03f366.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Hoover_Moratorium",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1376109848",
+  "revision_id": 1376109848,
+  "revision_timestamp": "2026-09-22T03:27:16Z",
+  "page_id": 3345627,
+  "downloaded_at_utc": "2026-12-17T15:37:08.749309+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "dedd735520815ddefb82b97a94f99e6ac30b4a56f854d193670fd332c9183e78",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Hoover Moratorium",
+    "url": "https://en.wikipedia.org/wiki/Hoover_Moratorium",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:27:43",
+    "archivo_local": "data/documentos/wikipedia_en/hoover-moratorium.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Hoover_Moratorium"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_3345627_r1376109848_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The Hoover Moratorium was a one-year suspension of Germany's World War I reparations obligations and of the repayment of the war loans that the United States had extended to the Allies in 1917–18. The moratorium was the result of a proposal issued on 20 June 1931 by United States President Herbert Hoover which was intended to ease the effects of the Great Depression and the ongoing international financial crisis and provide time for recovery.  \nThe proposal was met with mixed reactions. Germany welcomed the relief, but other nations resisted, particularly France, which was heavily reliant on German reparations to service its own war debts, and many American citizens. After much telephone lobbying by Hoover, it had gained support from 15 nations by 6 July. It was approved by the United States Congress in December.  \nThe moratorium did little to slow the economic downturn in Europe. Germany was caught in a major banking crisis, Britain left the gold standard – the US would follow suit in 1933 as part of President Franklin Roosevelt's New Deal – and France intended to address the issues again once the one-year suspension had ended. \nA few of the former Allies continued to make payments to the United States after the moratorium expired, but only Finland was able and willing to meet all obligations. A committee formed under the terms of Young Plan – a previous reduction in Germany's reparations schedule – concluded that Germany would not be able to meet its obligations and recommended that they be permanently cancelled. At the Lausanne Conference of 1932, the United Kingdom and France relieved Germany of its reparation obligations, subject to their being able to reach an agreement with the United States concerning their own outstanding war debts. Although the United States Congress voted against the proposal to relieve France and the United Kingdom of their debt, they never restarted payments, since previously German reparations had been used for the purpose, and the economic conditions militated against Germany being able to do so in the future.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_3345627_r1376109848_s1",
+      "section_index": 1,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "Dawes Plan\nYoung Plan\nLausanne Conference of 1932\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_3345627_r1376109848_s2",
+      "section_index": 2,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_3345627_r1376109848_s3",
+      "section_index": 3,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "Text of 20 June 1931 moratorium statement\nStatement on the Moratorium on Intergovernmental Debts and Reparations of 06 July 1931\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_3345627_r1376109848_s4",
+      "section_index": 4,
+      "section_title": "Further reading",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Further reading ==\n",
+      "text": "Banholzer, Simon, and Tobias Straumann. \"Why the French Said ‘Non’: A New Perspective on the Hoover Moratorium of June 1931.\" Journal of Contemporary History 56.4 (2021): 1040-1060.\nMatera, Paulina. \"The Question of War Debts and Reparations in French-American Relations after WWI.\" Humanities and Social Sciences 21.23 (2) (2016): 133-143. online\nPemberton, Jo-Anne. \"The Hoover Plan, Reparations and the French Constructive Plan.\" in Pemberton, The Story of International Relations, Part Two (Palgrave Macmillan, Cham, 2019) pp. 185-277.\nReinhart, Carmen M., and Christoph Trebesch. \"Sovereign debt relief and its aftermath.\" Journal of the European Economic Association 14.1 (2016): 215-251. online"
+    }
+  ],
+  "total_sections": 5,
+  "characters": 3041,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

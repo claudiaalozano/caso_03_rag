@@ -1,0 +1,90 @@
+{
+  "document_id": "wiki_en_1412396_r1384458508",
+  "document": "Floating exchange rate",
+  "title": "Floating exchange rate",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/9198cd2d96a32b41a66f.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Floating_exchange_rate",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1384458508",
+  "revision_id": 1384458508,
+  "revision_timestamp": "2026-11-08T09:07:56Z",
+  "page_id": 1412396,
+  "downloaded_at_utc": "2026-12-17T15:36:04.070625+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "9eb3f64a047272f77c01b85dbc196c9ead104c4dfb96ff84276c6a0680cb9cbd",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Floating exchange rate",
+    "url": "https://en.wikipedia.org/wiki/Floating_exchange_rate",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:27",
+    "archivo_local": "data/documentos/wikipedia_en/floating-exchange-rate.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Floating_exchange_rate"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_1412396_r1384458508_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "In macroeconomics and economic policy, a floating exchange rate (also known as a fluctuating or flexible exchange rate) is a type of exchange rate regime in which a currency's value is allowed to fluctuate in response to international events affecting exchange rates. A currency that uses a floating exchange rate is known as a floating currency. In contrast, a fixed currency is one where its value is specified in terms of material goods, another currency, or a group of other currencies. The idea of a fixed currency is to reduce currency fluctuations.\nIn the modern world, most of the world's currencies are floating, and include the majority of the most widely traded currencies: the United States dollar, the euro, the Japanese yen, the pound sterling, or the Australian dollar. However, even with floating currencies, central banks sometimes participate in markets to attempt to influence the value of floating exchange rates. The Canadian dollar has not seen interference by the Canadian national bank with its price since September 1998. The US dollar also sees very little change of its foreign reserves.\nFrom 1946 to the early 1970s, the Bretton Woods system made fixed currencies the norm; however, during 1971, the US government decided to discontinue maintaining the dollar exchange at 1/35 of an ounce of gold and so its currency was no longer fixed. After the end of the Smithsonian Agreement in 1973, most of the world's currencies followed suit. However, some countries, such as most of the Arab states of the Persian Gulf region, fixed their currency to the value of another currency, which has been associated more recently with slower rates of growth. When a currency floats, quantities other than the exchange rate itself are used to administer monetary policy (see open-market operations).\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1412396_r1384458508_s1",
+      "section_index": 1,
+      "section_title": "Economic rationale",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Economic rationale ==\n",
+      "text": "Some economists believe that in most circumstances, floating exchange rates are preferable to fixed exchange rates. As floating exchange rates adjust automatically, they enable a country to dampen the effect of shocks and foreign business cycles and to preempt the possibility of having a balance of payments crisis. However, they also engender unpredictability as the result of their variability, which can render businesses' planning risky since the future exchange rates during their planning periods are uncertain.\nHowever, in certain situations, fixed exchange rates may be preferable for their greater stability and certainty. That may not necessarily be true, considering the results of countries that attempt to keep the prices of their currency \"strong\" or \"high\" relative to others, such as the UK, or the Southeast Asia countries before the 1997 Asian financial crisis.\nThe debate of choosing between fixed and floating exchange rate methods is formalized by the Mundell–Fleming model, which argues that an economy (or the government) cannot simultaneously maintain a fixed exchange rate, free capital movement, and an independent monetary policy. It must choose any two for control and leave the other to market forces.\nThe primary argument for a floating exchange rate is that it allows monetary policies to be useful for other purposes. Using fixed rates, monetary policy is committed to the single goal of maintaining the exchange rate at its announced level. However, the exchange rate is only one of the many macroeconomic variables that monetary policy can influence. A system of floating exchange rates leaves monetary policymakers free to pursue other goals, such as stabilizing employment or prices.\nDuring an extreme appreciation or depreciation of currency, a central bank will normally intervene to stabilize the currency.  Thus, the exchange rate methods of floating currencies may more technically be known as managed float. A national bank might, for instance, allow a currency price to float freely between an upper and lower bound, a price \"ceiling\" and \"floor\". Management by a national bank may take the form of buying or selling large lots in order to provide price support or resistance or, in the case of some national currencies, there may be legal penalties for trading outside these bounds.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1412396_r1384458508_s2",
+      "section_index": 2,
+      "section_title": "Aversion to floating",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Aversion to floating ==\n",
+      "text": "A free floating exchange rate increases foreign exchange volatility. Some economists believe that this could cause serious problems, especially in developing economies. Those economies have a financial sector with one or more of following conditions:\n\nhigh liability dollarization\nfinancial fragility\nstrong balance sheet effects\nWhen liabilities are denominated in foreign currencies while assets are in the local currency, unexpected depreciations of the exchange rate deteriorate bank and corporate balance sheets and threaten the stability of the domestic financial system.\nTherefore, developing countries seem to have greater aversion to floating, as they have much smaller variations of the nominal exchange rate but experience greater shocks from interest rate and reserve changes. This is the consequence of frequent free floating countries' reaction to exchange rate changes with monetary policy and/or intervention in the foreign exchange market.\nThe number of countries that show aversion to floating increased significantly during the 1990s.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1412396_r1384458508_s3",
+      "section_index": 3,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "Domestic liability dollarization\nList of countries with floating currencies\nCurrency appreciation and depreciation\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1412396_r1384458508_s4",
+      "section_index": 4,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==",
+      "text": ""
+    }
+  ],
+  "total_sections": 5,
+  "characters": 5401,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

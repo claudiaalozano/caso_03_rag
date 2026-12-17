@@ -1,0 +1,500 @@
+{
+  "document_id": "wiki_en_55815_r1389598925",
+  "document": "Social Security Act",
+  "title": "Social Security Act",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/b542d92c3ec61c3a1cfe.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Social_Security_Act",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1389598925",
+  "revision_id": 1389598925,
+  "revision_timestamp": "2026-12-04T17:27:50Z",
+  "page_id": 55815,
+  "downloaded_at_utc": "2026-12-17T15:43:09.594557+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "27be2e584afba00cfc1ce6253bed88ce0d146b07faa17a74b82f83e2f03508f9",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Social Security Act",
+    "url": "https://en.wikipedia.org/wiki/Social_Security_Act",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:27:52",
+    "archivo_local": "data/documentos/wikipedia_en/social-security-act.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Social_Security_Act"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The Social Security Act of 1935 is a law enacted by the 74th United States Congress and signed into law by U.S. president Franklin D. Roosevelt on August 14, 1935. The law created the Social Security program as well as insurance against unemployment. The law was part of Roosevelt's New Deal domestic program.\nBy 1930, the United States was one of the few industrialized countries without any national social security system. Amid the Great Depression, the physician Francis Townsend galvanized support behind a proposal to issue direct payments to older people. Responding to that movement, Roosevelt organized a committee led by Secretary of Labor Frances Perkins to develop a major social welfare program proposal. Roosevelt presented the plan in early 1935 and signed the Social Security Act into law on August 14, 1935. The Supreme Court upheld the act in two major cases decided in 1937.\nThe law established the Social Security program. The old-age program is offset by payroll taxes, and over the ensuing decades, it contributed to a dramatic decline in poverty among older people, and spending on Social Security became a significant part of the federal budget. The Social Security Act also established an unemployment insurance program administered by the states and the Aid to Dependent Children program, which provided aid to families headed by single mothers. The law was later amended by acts such as the Social Security Amendments of 1965, which established two major healthcare programs: Medicare and Medicaid.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s1",
+      "section_index": 1,
+      "section_title": "Background and history",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Background and history ==\n",
+      "text": "\nIndustrialization and the urbanization in the 20th century created many new social problems and transformed ideas of how society and the government should function together because of them.\nBy the 1930s, the United States was one of the few modern industrial countries in which people faced the Depression without any national system of social security, though a handful of states had poorly-funded old-age insurance programs. The federal government had provided pensions to veterans in the aftermath of the Civil War and other wars, and a number of states had established old-age pension systems, but otherwise, the United States had little experience with social insurance programs. During the early Twentieth Century, over a dozen bills providing for national old-age pensions were put forward in Congress but none of them were passed. Congress passed accident insurance bills in 1908, 1912 and 1916, together with an old-age pension bill in 1920, but the benefits provided under these bills only covered employees of the federal government. In 1916, House representative Meyer London submitted a resolution calling for the establishment of a committee to work out the details of a scheme for providing old age, health and unemployment insurance, but this resolution (which encountered opposition from organized labor and the insurance industry) failed to pass, with 106 House representatives abstaining, 138 voting against, and 189 voting in favor. A similar resolution submitted by London later in January 1918 also failed to win Congressional approval; with 199 House representatives voting in favor of a motion to strike out the enacting clause, while 133 voted against the motion and 95 abstained. Congress did, however, pass legislation during the First World War that established various wartime-related cash benefits for veterans and their dependents; covering risks such as death and disability. The then Treasury Secretary William Gibbs McAdoo, an advocate of both social security and this legislation, argued in a statement that what he called this “gigantic undertaking” by the government was “likely to lead us to a consideration of all the possibilities in social insurance as a means of protecting our workers.”\n\nFor most American workers, retirement during old age was not a realistic option. By 1931, only 12 states had enacted old age pension laws, although that year fourteen state governors advocated that their legislatures enact measures related to pensions. In the 1930s, the physician Francis Townsend galvanized support for his pension proposal, which called for the federal government to issue direct $200-a-month payments to the elderly.  Historian Isser Woloch writes that the development of the Social Security Act reflected the ambivalent attitudes of President Franklin D. Roosevelt, who envisioned a \"comprehensive umbrella of social security\" for every citizen \"from cradle to grave\", including unemployment insurance, national health insurance, and old-age pensions; however, this vision was tempered due to Roosevelt's \"instinctive deference to state governments\" and \"aversion to anything resembling a permanent 'dole'\", among other factors.  Roosevelt was attracted to the general thinking behind Townsend's plan because it would provide for those no longer capable of working, stimulate demand in the economy, and decrease the supply of labor. In 1934, the Dill-Connery bill for federal funding of state pensions programs, passed the House of Representatives and came near passage in the Senate that May. According to one study, ‘Roosevelt took ‘no open stand on the bill, but called supporters to the White House and persuaded them to delay passage until the administration prepared its own, \"more comprehensive version.”’\nA similar delay took place in relation to unemployment insurance. Congress had, as noted by one study, “been debating the issue since the Hoover administration, and by 1934, a majority of its members favored unemployment compensation in some form or other.” In February 1934, the Wagner-Lewis bill was introduced, which sought to establish a system of unemployment insurance. The Wagner-Lewis bill was favored by Roosevelt, although Republicans and more conservative Democrats strongly opposed it and (as noted by one study) “was not pushed by the administration with any real vigor. Nevertheless, many close observers believed that had Roosevelt taken a decided stand in favor of the bill it would have been passed by Congress. As with the Dill-Connery bill, the Wagner-Lewis bill failed to pass. According to friends of Roosevelt’s, “his only purpose was to have the problems studied more carefully and that he believed public sentiment was not yet sufficiently crystallized in favor of such a program.” Roosevelt 's predecessor Herbert Hoover had publicly expressed support for unemployment insurance, but not in the form of a government program.\nIn 1934, Roosevelt charged the Committee on Economic Security, chaired by Secretary of Labor Frances Perkins, with developing an old-age pension program, an unemployment insurance system, and a national health insurance program. The national health insurance proposal was later dropped in the face of lobbying by the American Medical Association. The committee developed an unemployment insurance program that would be largely administered by the states as well as an old-age plan; at Roosevelt's insistence, it would be funded by individual contributions from workers.\n\nIn January 1935, Roosevelt proposed the Social Security Act, which he presented as a more practical alternative to the Townsend Plan. After a series of congressional hearings, the Social Security Act became law in August 1935. During the congressional debate over Social Security, the program was expanded to provide payments to widows and dependents of Social Security recipients. Job categories that were not covered by the act included workers in agricultural labor, domestic service, government employees, and many teachers, nurses, hospital employees, librarians, and social workers. As a result, 65 percent of the African American workforce was excluded from the initial Social Security program (as well as 27 percent of white workers). Many of these workers were covered only later on, when Social Security was expanded in 1950 and then in 1954.The program was funded through a newly established payroll tax, which later became known as the Federal Insurance Contributions Act tax. Social Security taxes would be collected from employers by the states, with employers and employees contributing equally to the tax. Because the Social Security tax was regressive, and Social Security benefits were based on how much each individual had paid into the system, the program would not contribute to income redistribution in the way that some reformers, including Perkins, had hoped. In addition to creating the program, the Social Security Act also established a state-administered unemployment insurance system and the Aid to Dependent Children, which provided aid to families headed by single mothers. Roosevelt believed that social security should cover everyone, stating that “I see no reason why every child, from the day he is born, shouldn’t be a member of the social security system. When he begins to grow up, he should know he will have old-age benefits direct from the insurance system to which he will belong all his life. If he is out of work, he gets a benefit. If he is sick or crippled, he gets a benefit….I don’t see why not. Cradle to the grave-from the cradle to the grave they ought to be in a social insurance system.” Compared with the social security systems in Western Europe, the Social Security Act of 1935 was rather conservative. However, it was the first time that the federal government took responsibility for the economic security of the aged, the temporarily unemployed, dependent children, and the handicapped.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "section_index": 2,
+      "section_title": "Titles",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Titles ==\n",
+      "text": "\nThe Social Security Act has been amended significantly over time. The initial act had ten major titles, with Title XI outlining definitions and regulations. More titles were added as the Social Security Act was amended.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s3",
+      "section_index": 3,
+      "section_title": "Title I: Old age",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title I: Old age ===\n",
+      "text": "Title I is designed to give money to states to provide assistance to aged individuals.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s4",
+      "section_index": 4,
+      "section_title": "Title II: Treasury account",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title II: Treasury account ===\n",
+      "text": "Title II establishes the Treasury account used to pay for Social Security benefits and gives the Secretary of the Treasury the authority to invest excess reserves from the account.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s5",
+      "section_index": 5,
+      "section_title": "Title III: Unemployment",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title III: Unemployment ===\n",
+      "text": "Title III concerns unemployment insurance.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s6",
+      "section_index": 6,
+      "section_title": "Title IV: Child aid",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title IV: Child aid ===\n",
+      "text": "Title IV concerns Aid to Families with Dependent Children.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s7",
+      "section_index": 7,
+      "section_title": "Title V: Child welfare",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title V: Child welfare ===\n",
+      "text": "Title V concerns maternal and child welfare.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s8",
+      "section_index": 8,
+      "section_title": "Title VI: Public health",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title VI: Public health ===\n",
+      "text": "Title VI concerns public health services (investigation of disease and problems of sanitation). It grants the Surgeon General the power to distribute money to the States for that purpose with the approval of the Secretary of the Treasury.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s9",
+      "section_index": 9,
+      "section_title": "Title VII: Social Security Board",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title VII: Social Security Board ===\n",
+      "text": "Title VII establishes the Social Security Board and outlines that it is to be composed of three appointees chosen by the President and approved by the Senate and serving for six years.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s10",
+      "section_index": 10,
+      "section_title": "Title VIII: Taxes with respect to employment",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title VIII: Taxes with respect to employment ===\n",
+      "text": "Title VIII establishes a payroll tax used to fund Social Security. In the amendments of 1939, the tax was removed from the Social Security Act, placed in the Internal Revenue Code, and renamed the Federal Insurance Contributions Act. When Medicare was established in 1966, the FICA tax was increased to fund that program as well.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s11",
+      "section_index": 11,
+      "section_title": "Title IX: Tax on employers of eight or more",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title IX: Tax on employers of eight or more ===\n",
+      "text": "Title IX establishes an excise tax to be paid on the first day of every year by employers proportional to the total wages of their employees. It also establishes the first federal unemployment insurance program in the United States.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s12",
+      "section_index": 12,
+      "section_title": "Title X: Blindness",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title X: Blindness ===\n",
+      "text": "Title X concerns support for blind people.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s13",
+      "section_index": 13,
+      "section_title": "Title XI: General Provisions, Peer Review, Progressive Sampling, and Administrative Simplification",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XI: General Provisions, Peer Review, Progressive Sampling, and Administrative Simplification ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s14",
+      "section_index": 14,
+      "section_title": "Title XII: Advances to State Unemployment Funds",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XII: Advances to State Unemployment Funds ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s15",
+      "section_index": 15,
+      "section_title": "Title XIII: Reconversion Unemployment Benefits for Seamen",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XIII: Reconversion Unemployment Benefits for Seamen ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s16",
+      "section_index": 16,
+      "section_title": "Title XIV: Grants to States for Aid to the Permanently and Totally Disabled",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XIV: Grants to States for Aid to the Permanently and Totally Disabled ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s17",
+      "section_index": 17,
+      "section_title": "Title XV: Unemployment Compensation for Federal Employees",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XV: Unemployment Compensation for Federal Employees ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s18",
+      "section_index": 18,
+      "section_title": "Title XVI: Grants to States for Aid to the Aged, Blind, or Disabled",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XVI: Grants to States for Aid to the Aged, Blind, or Disabled ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s19",
+      "section_index": 19,
+      "section_title": "Title XVI: Supplemental Security Income for the Aged, Blind, and Disabled",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XVI: Supplemental Security Income for the Aged, Blind, and Disabled ===\n",
+      "text": "Title XVI establishes and concerns Supplemental Security Income (SSI).\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s20",
+      "section_index": 20,
+      "section_title": "Title XVII: Grants for Planning Comprehensive Action to Combat Mental Retardation",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XVII: Grants for Planning Comprehensive Action to Combat Mental Retardation ===\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s21",
+      "section_index": 21,
+      "section_title": "Title XVIII: Health Insurance for the Aged and Disabled",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XVIII: Health Insurance for the Aged and Disabled ===\n",
+      "text": "Title XVIII establishes and concerns Medicare.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s22",
+      "section_index": 22,
+      "section_title": "Title XIX: Grants to States for Medical Assistance Programs",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XIX: Grants to States for Medical Assistance Programs ===\n",
+      "text": "Title XIX establishes and concerns Medicaid.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s23",
+      "section_index": 23,
+      "section_title": "Title XX: Block Grants to States for Social Services",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XX: Block Grants to States for Social Services ===\n",
+      "text": "Title XX establishes the rules for state-specific shares of the federal cap according to a formula.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s24",
+      "section_index": 24,
+      "section_title": "Title XXI: State Children's Health Insurance Program",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s2",
+      "page": null,
+      "raw_heading": "=== Title XXI: State Children's Health Insurance Program ===\n",
+      "text": "Title XXI establishes and concerns CHIP.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "section_index": 25,
+      "section_title": "Amendments",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Amendments ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s26",
+      "section_index": 26,
+      "section_title": "Social Security Act Amendments of 1939",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Social Security Act Amendments of 1939 ===\n",
+      "text": "H.R.6635 Approved, August 10, 1939,\nPublic Law 76-379\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s27",
+      "section_index": 27,
+      "section_title": "Expansion of benefits",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s26",
+      "page": null,
+      "raw_heading": "==== Expansion of benefits ====\n",
+      "text": "The original Act provided for only one Federally-administered benefit: Old-Age Insurance, which was paid only to the insured worker. The 1938 Amendments transformed the very nature of the Social Security program. The Amendments created two new benefit categories under §202 of the Act:\n\nPayments to the spouse and children of a retired worker called dependents or family benefits, a provision of Old-Age Insurance.\nPayments to the family of an insured worker in the event of the premature death of the worker, called survivors benefits, the provision of the then-newly created Survivors Insurance program.\nRetirement-aged wives, children under 16 (under 18 if attending school), widowed mothers caring for eligible children, and aged widows were all made eligible for dependents and survivors benefits.\nUnder select circumstances, parents of deceased insured workers were also made eligible for Survivors Insurance. To be eligible parents must be at least age 65, not entitled to Old-Age Insurance, wholly dependent upon the insured worker for income, and mustn't have married since the death of the insured worker. Furthermore, the parent(s) are not eligible if the deceased insured worker leaves a widow or unmarried surviving child under the age of 18.\nThe 1938 Amendments also increased benefit amounts and accelerated the start of monthly benefit payments from 1940 to 1942.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s28",
+      "section_index": 28,
+      "section_title": "Alteration of financing mechanisms",
+      "section_level": 4,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s26",
+      "page": null,
+      "raw_heading": "==== Alteration of financing mechanisms ====\n",
+      "text": "The Old-Age Reserve Account previously established under §201 of the Act was replaced by the Federal Old-Age and Survivors Insurance Trust Fund, administered by a Board of Trustees. The Secretary of the Treasury, Secretary of Labor, and the Chairman of the Social Security Board were all ex-officio members. The composition of the Board of Trustees has been significantly altered since.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s29",
+      "section_index": 29,
+      "section_title": "War Mobilization and Reconversion Act of 1944",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== War Mobilization and Reconversion Act of 1944 ===\n",
+      "text": "S.2051 Approved, October 3, 1944\nPublic Law 78-458\nTitle XII\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s30",
+      "section_index": 30,
+      "section_title": "Social Security Act Amendments of 1946",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Social Security Act Amendments of 1946 ===\n",
+      "text": "H.R.7037 Approved, August 10, 1946\nPublic Law 79-719\nTitle XIII\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s31",
+      "section_index": 31,
+      "section_title": "Social Security Act Amendments of 1950",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Social Security Act Amendments of 1950 ===\n",
+      "text": "H.R.6000 Approved August 28, 1950\nPublic Law 81-734\nThese amendments raised benefits for the very first time and placed the program on the road to the virtually universal coverage it has today. Specifically it is the introduction of the cost-of-living adjustment (COLA).\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s32",
+      "section_index": 32,
+      "section_title": "H.R.6291",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== H.R.6291 ===\n",
+      "text": "Approved June 28, 1952\nPublic Law 82-420\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s33",
+      "section_index": 33,
+      "section_title": "Social Security Act Amendments of 1952",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Social Security Act Amendments of 1952 ===\n",
+      "text": "H.R.7800 Approved, July 18, 1952\nPublic Law 82-590\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s34",
+      "section_index": 34,
+      "section_title": "Social Security Act Amendments of 1954",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Social Security Act Amendments of 1954 ===\n",
+      "text": "H.R.9366 Approved September 1, 1954\nPublic Law 83-761\nThe Social Security Act Amendments of 1954 significantly expanded the Social Security system by extending coverage to approximately 10 million additional people, including self-employed farmers, most self-employed professionals, and state or local government employees on a voluntary basis via referendum. Major changes included a 13% general increase in monthly benefits and a rise in the maximum annual earnings base from $3,600 to $4,200, with a scheduled tax rate increase to 4.0% by 1975. To assist newly covered workers and those with irregular histories, the law introduced a \"dropout\" provision allowing for the exclusion of up to five years of low or no earnings from benefit calculations. Furthermore, the amendments established a \"disability freeze\" to protect the insured status and benefit levels of workers during periods of total disability (defining it as a medically determinable impairment lasting at least six months) while also liberalizing the retirement earnings test to a uniform annual basis of $1,200 and lowering the age for exempt earnings from 75 to 72.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s35",
+      "section_index": 35,
+      "section_title": "H.R.9709",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== H.R.9709 ===\n",
+      "text": "Approved September 1, 1954\nPublic Law 83-767\nTitle XV\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s36",
+      "section_index": 36,
+      "section_title": "Social Security Amendments of 1956",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Social Security Amendments of 1956 ===\n",
+      "text": "Approved August 1, 1954\nPublic Law 84-880\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s37",
+      "section_index": 37,
+      "section_title": "Maternal and Child Health and Mental Retardation Planning Amendments of 1963",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Maternal and Child Health and Mental Retardation Planning Amendments of 1963 ===\n",
+      "text": "H.R.7544 Approved, October 24, 1963\nPublic Law 88-156\nTitle XVII\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s38",
+      "section_index": 38,
+      "section_title": "Social Security Amendments of 1965",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Social Security Amendments of 1965 ===\n",
+      "text": "\nH.R.6675 Approved, July 30, 1965\nPublic Law 89-97\nTitle XVIII\nTitle XIX\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s39",
+      "section_index": 39,
+      "section_title": "U.S. Supreme Court cases",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== U.S. Supreme Court cases ===\n",
+      "text": "Two Supreme Court rulings affirmed the constitutionality of the Social Security Act.\n\nSteward Machine Company v. Davis, 301 U.S. 548 (1937) held in a 5–4 decision that given the exigencies of the Great Depression, \"[It] is too late today for the argument to be heard with tolerance that in a crisis so extreme the use of the moneys of the nation to relieve the unemployed and their dependents is a use for any purpose narrower than the promotion of the general welfare.\" The arguments opposed to the Social Security Act articulated by justices Butler, McReynolds, and Sutherland in their opinions were that the Social Security Act went beyond the powers that were granted to the federal government in the U.S. Constitution. They argued that by imposing a tax on employers that could be avoided only by contributing to a state unemployment-compensation fund, the federal government was essentially forcing each state to establish an unemployment-compensation fund that would meet its criteria and that the federal government had no power to enact such a program.\nHelvering v. Davis, 301 U.S. 619 (1937), decided on the same day as Steward, upheld the program: \"The proceeds of both [employee and employer] taxes are to be paid into the Treasury like internal-revenue taxes generally, and are not earmarked in any way.\" That is, the Social Security Tax was constitutional as a mere exercise of Congress's general taxation powers.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s40",
+      "section_index": 40,
+      "section_title": "Other cases",
+      "section_level": 3,
+      "parent_section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "page": null,
+      "raw_heading": "=== Other cases ===\n",
+      "text": "Flemming v. Nestor, 363 U.S. 603 (1960) upholding §1104, allowing Congress to itself amend and revise the schedule of benefits. Further, however, recipients of benefits had no contractual rights to them.\nGoldberg v. Kelly 397 U.S. 254 (1970) William Brennan Jr. held there must be an evidentiary hearing before a recipient can be deprived of government benefits under the due process clause of the Fourteenth Amendment.\nWeinberger v. Wiesenfeld (1975) held that a male widower should be entitled to his deceased wife's benefit just as a female widow was entitled to a deceased husband's, under the equal protection and due process clauses of the Fourteenth Amendment.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s41",
+      "section_index": 41,
+      "section_title": "Impacts",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Impacts ==\n",
+      "text": "In 1940, Social Security benefits paid totaled $35 million and rose to $961 million in 1950, $11.2 billion in 1960, $31.9 billion in 1970, $120.5 billion in 1980, and $247.8 billion in 1990 (all figures in nominal dollars, not adjusted for inflation). In 2004, $492 billion of benefits were paid to 47.5 million beneficiaries. In 2009, nearly 51 million Americans received $650 billion in Social Security benefits.\nDuring the 1950s, those over 65 continued to have the highest poverty rate of any age group in the U.S. with the largest percentage of the nation's wealth concentrated in the hands of Americans under 35. By 2010, that figure had dramatically reversed itself with the largest percentage of wealth being in the hands of Americans 55–75 and those under 45 being among the poorest. Poverty among the elderly, once a normal sight, had thus become rare by the 21st century.\nReflecting the continuing importance of the Social Security Act, biographer Kenneth S. Davis described the Social Security Act as \"the most important single piece of social legislation in the entirety of American history.\"\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s42",
+      "section_index": 42,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "U.S. labor law\nList of Social Security legislation (United States)\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s43",
+      "section_index": 43,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s44",
+      "section_index": 44,
+      "section_title": "Bibliography",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Bibliography ==\n",
+      "text": "Béland, Daniel. Social Security: History and politics from the New Deal to the privatization debate (University Press of Kansas, 2005) excerpt.\nBethell, Thomas N. \"Roosevelt Redux: Robert M. Ball and the Battle for Social Security\" American Scholar 74.2 (2005): 18–31 online, a popular account.\nDeWitt, Larry. \"The decision to exclude agricultural and domestic workers from the 1935 Social Security Act.\" Social Security Bulletin  70 (2010): 49+. Rejects speculation that racism was involved in decision to exclude them.\nIkenberry, G. John. and Theda Skocpol, \"Expanding social benefits: The role of social security.\" Political Science Quarterly 102.3 (1987): 389–416. online\nLubove, Roy. The struggle for social security, 1900–1935 (University of Pittsburgh Press, 1986). excerpt\nKennedy, David M. (1999). Freedom from Fear: The American People in Depression and War, 1929-1945. Oxford University Press. ISBN 978-0195038347.\nMcJimsey, George (2000). The Presidency of Franklin Delano Roosevelt. University Press of Kansas. ISBN 978-0-7006-1012-9.\nSchieber, Sylvester J., and John B. Shoven. The real deal: The history and future of Social Security (Yale University Press, 1999) excerpt.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_55815_r1389598925_s45",
+      "section_index": 45,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "As codified in 42 U.S.C. chapter 7 of the United States Code from LII\nAs codified in 42 U.S.C. chapter 7 of the United States Code from the U.S. House of Representatives\nSocial Security Act as amended (PDF/details) in the GPO Statute Compilations collection\nTitle I Grants to States for Old-Age Assistance for The Aged (PDF/details)\nTitle II Federal Old-Age, Survivors, and Disability Insurance Benefits (PDF/details)\nTitle III Grants to States for Unemployment Compensation Administration (PDF/details)\nTitle IV Grants to States for Aid and Services to Needy Families with Children and for Child-Welfare Services (PDF/details)\nTitle V Maternal and Child Health Services Block Grant (PDF/details)\nTitle VI Coronavirus Relief, Fiscal Recovery, and Critical Capital Projects Funds (PDF/details)\nTitle VII Administration (PDF/details)\nTitle VIII Special Benefits for Certain World War II Veterans (PDF/details)\nTitle IX Miscellaneous Provisions Relating to Employment Security (PDF/details)\nTitle XI General Provisions, Peer Review, and Administrative Simplification (PDF/details)\nTitle XII Advances to State Unemployment Funds (PDF/details)\nTitle XVI Supplemental Security Income for The Aged, Blind, and Disabled (PDF/details)\nTitle XVII Grants for Planning Comprehensive Action to Combat Mental Retardation (PDF/details)\nTitle XVIII Health Insurance for The Aged and Disabled (PDF/details)\nTitle XIX Grants to States for Medical Assistance Programs (PDF/details)\nTitle XX Block Grants and Programs for Social Services and Elder Justice (PDF/details)\nTitle XXI State Children's Health Insurance Program (PDF/details)\nSocial Security Act as enacted (details) in the US Statutes at Large"
+    }
+  ],
+  "total_sections": 46,
+  "characters": 23345,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

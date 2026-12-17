@@ -1,0 +1,110 @@
+{
+  "document_id": "wiki_en_2019680_r1366009976",
+  "document": "Corralito",
+  "title": "Corralito",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/47381bea7408d4c921bf.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Corralito",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1366009976",
+  "revision_id": 1366009976,
+  "revision_timestamp": "2026-07-25T19:14:51Z",
+  "page_id": 2019680,
+  "downloaded_at_utc": "2026-12-17T15:32:04.207218+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "52311588fe92832ba83a625de05f3b413d951ae0128db2c08907d3e4fe5cfab6",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Corralito",
+    "url": "https://en.wikipedia.org/wiki/Corralito",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:29:20",
+    "archivo_local": "data/documentos/wikipedia_en/corralito.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Corralito"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_2019680_r1366009976_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "Corralito (Spanish pronunciation: [koraˈlito]) is the informal name for the economic measures taken in Argentina at the end of 2001 by Minister of Economy Domingo Cavallo in order to stop a bank run which implicated a limit of cash withdrawals of 250 ARS per week (at that time US$1 = 1 ARS). Electronic transfers and credit and debit card payments were not disrupted.\nThe Spanish word corralito is the diminutive form of corral, which means \"corral, animal pen, enclosure\"; the diminutive is used in the sense of \"small enclosure\" and in Argentina also \"a child's playpen\". This expressive name alludes to the restrictions imposed by the measure. The term was coined by journalist Antonio Laje.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2019680_r1366009976_s1",
+      "section_index": 1,
+      "section_title": "Background and initial measures",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Background and initial measures ==\n",
+      "text": "\nIn 2001, Argentina was in the midst of an economic crisis: heavily indebted, with an economy in complete stagnation (an almost three-year-long recession), and the exchange rate fixed at one U. S. dollar per Argentine peso by law, which made exports uncompetitive and effectively deprived the state of having an independent monetary policy. Many Argentines, but most especially companies, fearing an economic crash and possibly a devaluation, were transforming pesos to dollars and withdrawing them from the banks in large amounts, usually transferring them to foreign accounts (capital flight).\nOn December 1, 2001, in order to stop this draining from destroying the banking system, the government froze all bank accounts, initially for 90 days. Only a small amount of cash was allowed for withdrawal on a weekly basis (initially 250 Argentine pesos, then 300), and only from accounts denominated in pesos. No withdrawals were allowed from accounts denominated in U.S. dollars, unless the owner agreed to convert the funds into pesos. Operations using credit cards, debit cards, cheques and other means of payment could be conducted normally, but the lack of cash availability caused numerous problems for both the general public and businesses.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2019680_r1366009976_s2",
+      "section_index": 2,
+      "section_title": "Immediate effects",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Immediate effects ==\n",
+      "text": "\nAt the time, the average Argentine did not employ the banking system for daily uses; many did not have personal bank accounts, and dealt only in cash. Debit cards were not popular and many businesses did not have the equipment to accept them. Thus the cash restrictions only exacerbated the recession and angered the public. President Fernando de la Rúa resigned on 20 December 2001 after violent riots, but the restrictions of the corralito were not lifted at the time.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2019680_r1366009976_s3",
+      "section_index": 3,
+      "section_title": "Role of banks",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Role of banks ==\n",
+      "text": "It is generally agreed that the banks had a share of the blame for the situation that led to the corralito. In mid-2001, it was probably clear to bank owners and high-ranking officials that Argentina's banking system was going to crash, and some in fact may have spurred this outcome by letting their highest deposit holders know this news. These, mostly large companies, quickly moved their deposits abroad. Meanwhile, they continued to recommend their middle-class customers to enter deposits.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2019680_r1366009976_s4",
+      "section_index": 4,
+      "section_title": "Transition to corralón",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Transition to corralón ==\n",
+      "text": "\nAfter Eduardo Duhalde assumed the presidency, US denominated debt and deposits were forcibly exchanged for Argentine pesos at 1.4 pesos per dollar for deposits and 1.0 for debt. The exchange rate spiked to 4 ARS/USD. The corralito was renamed corralón, as people could not longer withdraw $250 per week, not because of new limits, but because they no longer had any dollars. Protests increased, and banks were closed for months.\nIt is also believed that in the end the corralito ended up being good business for some international banks since they negotiated with the Argentine government to receive compensation bonds for the \"missing\" money, which in a large proportion had never actually left their banks, but simply moved from one branch to another.\nMost banks stayed in the country during the crisis, withstanding severe damage to their reputations, as well as (in certain cases) physical attacks. Others fled as soon as problems arose (for example, Scotiabank's Argentine branch, Scotiabank Quilmes).\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2019680_r1366009976_s5",
+      "section_index": 5,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "\nPlano Collor - a similar measure taken in Brazil\nCacerolazo\nCorralón\nFractional-reserve banking\nThird World debt\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_2019680_r1366009976_s6",
+      "section_index": 6,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\nEl Correo[link removed]\n\"Argentina's crisis revisited\"  BBC News"
+    }
+  ],
+  "total_sections": 7,
+  "characters": 4253,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

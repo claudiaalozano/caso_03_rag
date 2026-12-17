@@ -1,0 +1,100 @@
+{
+  "document_id": "wiki_en_510501_r1375094597",
+  "document": "Real gross domestic product",
+  "title": "Real gross domestic product",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/ff6b07b58feb67ec5705.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Real_gross_domestic_product",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1375094597",
+  "revision_id": 1375094597,
+  "revision_timestamp": "2026-09-15T21:09:24Z",
+  "page_id": 510501,
+  "downloaded_at_utc": "2026-12-17T15:42:04.685144+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "79af2ac8b61a6a57435c4a7d242763897477531a9694692be5705934cd487a81",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Real gross domestic product",
+    "url": "https://en.wikipedia.org/wiki/Real_gross_domestic_product",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:30:15",
+    "archivo_local": "data/documentos/wikipedia_en/real-gross-domestic-product.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Real_gross_domestic_product"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_510501_r1375094597_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "Real gross domestic product (real GDP) is a macroeconomic measure of the value of economic output adjusted for price changes (i.e. inflation or deflation). This adjustments transforms the money-value measure, nominal GDP, into an index for quantity of total output. Although GDP is total output, it is primarily useful because it closely approximates the total spending: the sum of consumer spending, investment made by industry, excess of exports over imports, and government spending.  Due to inflation, nominal GDP can increase even when physical output is fixed, and so does not actually reflect the true growth in an economy.  Real GDP is derived from current-dollar GDP by valuing output in a way that removes the effects of price change. In the United States, the Bureau of Economic Analysis reports chained-dollar measures that allow output in different periods to be compared. Quarterly U.S. GDP figures are generally seasonally adjusted and expressed at annual rates unless otherwise stated. Different organizations use different types of 'Real GDP' measures, for example, the UNCTAD uses 2015 Constant prices and exchange rates while the FRED uses 2009 constant prices and exchange rates, and recently the World Bank switched from 2005 to 2010 constant prices and exchange rates.\nReal GDP contrasts with real gross domestic income, which is adjusted for price changes with a different method.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_510501_r1375094597_s1",
+      "section_index": 1,
+      "section_title": "Economic sectors of nations using real GDP",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Economic sectors of nations using real GDP ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_510501_r1375094597_s2",
+      "section_index": 2,
+      "section_title": "Relationship with nominal GDP",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Relationship with nominal GDP ==\n",
+      "text": "Real GDP is an example of the distinction between real and nominal values in economics. Nominal gross domestic product is defined as the market value of all final goods produced in a geographical region, usually a country; this depends on the quantities of goods and services produced, and their respective prices.\nIf a set of real GDPs from various years are calculated, each using the quantities from its own year, but all using the prices from the same base year, the differences in those real GDPs will reflect only differences in volume.\nAn index called the GDP deflator can be obtained by dividing, for each year, the nominal GDP by the real GDP, so that the GDP deflator for the base year will be 100. It gives an indication of the overall level of price change (inflation or deflation) in the economy.\n\nGDP deflator for year t=NominalGDPtRealGDPt×100\nReal GDP growth on an annual basis is the nominal GDP growth rate adjusted for inflation. It is usually expressed as a percentage.\n\"GDP\" may refer to \"nominal\" or  \"current\" or \"historical\" GDP, to distinguish it from real GDP. Real GDP is sometimes called \"constant\" GDP because it is expressed in terms of constant prices. Depending on context, \"GDP\" may also refer to real GDP.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_510501_r1375094597_s3",
+      "section_index": 3,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "Real income\nList of countries by real GDP growth rate\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_510501_r1375094597_s4",
+      "section_index": 4,
+      "section_title": "Notes and references",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Notes and references ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_510501_r1375094597_s5",
+      "section_index": 5,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "\nGoogle - public data: GDP and Personal Income of the U.S. (annual): Quantity Index for Real GDP\nGoogle - public data: GDP and Personal Income of the U.S. (annual): Real Gross Domestic Product\nGoogle - public data: GDP and Personal Income of the U.S. (annual): Real Gross Domestic Product per capita"
+    }
+  ],
+  "total_sections": 6,
+  "characters": 3155,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

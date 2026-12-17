@@ -1,0 +1,311 @@
+{
+  "input_records": 28,
+  "generated": 28,
+  "errors": [],
+  "warnings": [
+    {
+      "document": "ECB Occasional Paper No 109 (2010)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            81
+          ]
+        }
+      ]
+    },
+    {
+      "document": "The mutating euro area crisis: is the balance between sceptics and advocates shifting? (ECB OP 144)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "document": "BIS 17th Annual Report (1946-1947)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            173
+          ]
+        }
+      ]
+    },
+    {
+      "document": "BIS 44th Annual Report (1973-1974)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            207
+          ]
+        }
+      ]
+    },
+    {
+      "document": "BIS 58th Annual Report (1987-1988)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            223
+          ]
+        }
+      ]
+    },
+    {
+      "document": "BIS Fourth Annual Report (1933-1934)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "document": "BIS Seventh Annual Report (1936-1937)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "document": "BIS Third Annual Report (1932-1933)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "document": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            3,
+            4,
+            159,
+            402
+          ]
+        }
+      ]
+    },
+    {
+      "document": "Banco de España, Informe Anual 2011, cap. 6: La evolución financiera en España",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            60,
+            84,
+            102,
+            156,
+            230,
+            232,
+            268,
+            272,
+            273,
+            274,
+            278
+          ]
+        }
+      ]
+    },
+    {
+      "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            38,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "document": "El problema de la deuda: gestación, desarrollo, crisis y perspectivas",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            2,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "document": "El proceso de ajuste en América Latina 1981-1986",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            2,
+            4,
+            76,
+            79,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "document": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            9,
+            53,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            2,
+            3,
+            4,
+            8,
+            38,
+            58,
+            80,
+            88,
+            90,
+            91
+          ]
+        }
+      ]
+    },
+    {
+      "document": "CNE: Resolución del conflicto de acceso a la red de transporte C.A.T.R. 2/2001 (Enron España Energía frente a Enagás)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            1,
+            2,
+            3,
+            58,
+            84,
+            112,
+            151,
+            185,
+            187,
+            188
+          ]
+        }
+      ]
+    },
+    {
+      "document": "World Economic Situation and Prospects 2010",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            1,
+            2,
+            97,
+            168
+          ]
+        }
+      ]
+    },
+    {
+      "document": "El gobierno corporativo de entidades emisoras de valores cotizados en mercados oficiales. Un resumen del informe anual del ejercicio 2004 (Estabilidad Financiera n.º 10)",
+      "warnings": [
+        {
+          "type": "paginas_con_poco_texto",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "json_files": [
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_50db7835b55ddb4ce61c753f.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d5fe0ab84f755e292f4a1707.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_6b52a1e6c1a6e9ced2557f97.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_6ce6089eeaa0fb1ddc11afeb.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_e03ec2f1474cdc83d8c8e3d0.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d53e8791f3bb7e33c9e49858.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_e11de7490ede5b4766bf88aa.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_30201ed3edb255443e13a9d4.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_5aeb6504a63d275e807d127e.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_5a6e8affd53db19b8168b6a5.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d9e29ffdc32c34dc433b294a.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_93fbd0954e4b72224fd01c7c.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_af5bdb3c1672f811f665a9a0.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_3b7e85efc9a80286e4044003.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_9108b8781218a2534ee46710.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d29b62c4721f11da5b5b5093.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_892d1ddded454ae064d2ba3b.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_bc188ecc2fb1c51edca254da.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_5abcf37365340c0ca77a0bb2.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_32b41f2bf008097abe326317.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_6c83d39f1e83c865f801a286.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_9a820589414343a7e1843cff.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_fe6cadd24e76c14e2c2ac580.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_164f3085caee5ac9d5b2cd78.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_53a20d1823e4bfca1a104374.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_8286598f064c230e0c163830.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_2f1231325f12b0f20da4c573.json",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d5f4ad529d7be8c2500be6ee.json"
+  ],
+  "duplicates": []
+}

@@ -1,0 +1,90 @@
+{
+  "document_id": "wiki_en_15204522_r1378936102",
+  "document": "Brazilian Miracle",
+  "title": "Brazilian Miracle",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/33fd23ddf19639726a2c.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Brazilian_Miracle",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1378936102",
+  "revision_id": 1378936102,
+  "revision_timestamp": "2026-10-07T00:29:58Z",
+  "page_id": 15204522,
+  "downloaded_at_utc": "2026-12-17T15:30:10.928644+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "c74e7edb7fea4f48af035cd1537be2ee0dde202ee4728c7beffbd018a1271339",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Brazilian Miracle",
+    "url": "https://en.wikipedia.org/wiki/Brazilian_Miracle",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:21",
+    "archivo_local": "data/documentos/wikipedia_en/brazilian-economic-miracle.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Brazilian_Miracle"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_15204522_r1378936102_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The Brazilian Miracle (Portuguese: milagre econômico brasileiro) was a period of exceptional economic growth in Brazil during the rule of the Brazilian military dictatorship, achieved via a heterodox and developmentalist model. During this time the average annual GDP growth was close to 10%. The greatest economic growth was reached during the tenure of President Emílio Garrastazu Médici from 1969 to 1973. \n\nJames Petras argues the short-lived economic miracle in Brazil was based on: a) violent illegitimate seizure of political power by the military;\nb) the institutionalization of violence through an extensive and intensive system of military-police controls throughout civil society;\nc) the systematic use of terror to contain popular discontent, to disarticulate mass organizations and to destroy guerrilla resistance;\n\nd) the elaboration of the National Security ideology to justify the State's \"permanent state of war\" against autonomous class or nationalist movements. Perception of the so-called \"Golden Age\" of Brazilian development was strengthened in 1970, when Brazil, for the third time, won the FIFA World Cup, in 1972, when Emerson Fittipaldi became Formula One world champion for the first time, and the official adoption of the slogan \"Brasil, ame-o ou deixe-o\" (\"Brazil, love it or leave it\") by the Brazilian military government.\nAccording to Elio Gaspari, in his book A Ditadura Escancarada: \"The Brazilian Miracle and the Years of Lead occurred simultaneously. Both were real, coexisting while denying each other. More than thirty years later, they continue to deny each other. Those who think one existed don't believe (or don't like to admit) that the other did.\"\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_15204522_r1378936102_s1",
+      "section_index": 1,
+      "section_title": "Background",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Background ==\n",
+      "text": "During the presidency of João Goulart, the economy was nearing a crisis, and the annual inflation rate reached 100%. After the 1964 coup d'état, the Brazilian military was more concerned with political control and left economic policy to a group of entrusted technocrats, led by Delfim Netto.\nBrazil became an urban society, with 67% of its people living in cities. That was caused by a population shift from the poorer countryside to the booming cities, with São Paulo growing faster than the others.\nBrazil relied on a heterodox, developmentalist model. Its expansion in this period relied on low wages, rapidly rising exports, and foreign capital inflows.\nThe growth during this period is associated with the government minister who oversaw the strategy, Antônio Delfim Netto. Delfim Netto originated the phrase \"cake theory\" in reference to this model: the cake had to grow before it could be distributed. \n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_15204522_r1378936102_s2",
+      "section_index": 2,
+      "section_title": "Successes",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Successes ==\n",
+      "text": "The government became directly involved in the economy, as it invested heavily in new highways, bridges, and railroads. Steel mills, petrochemical factories, hydroelectric power plants, and nuclear reactors were built by the large state-owned companies Eletrobras and Petrobras. To reduce the dependency on imported oil, ethanol industry was heavily promoted.\nBy 1980, 57% of Brazil's exports were industrial goods, compared with 20% in 1968.\nIn this period, the annual GDP growth rate jumped from 9.8% per year in 1968 to 14% in 1973 and inflation rose from 19.46% in 1968 to 34.55% in 1974.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_15204522_r1378936102_s3",
+      "section_index": 3,
+      "section_title": "Problems",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Problems ==\n",
+      "text": "To fuel its economic growth, Brazil needed more and more imported oil. The early years of the Brazilian Miracle had sustainable growth and borrowing. However, the 1973 oil crisis made the military government increasingly borrow from international lenders, and the debt became unmanageable. By the end of the decade, Brazil had the largest debt in the world: about US$92 billion.\nEconomic growth ended with the 1979 energy crisis, which led to years of recession and hyperinflation.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_15204522_r1378936102_s4",
+      "section_index": 4,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==",
+      "text": ""
+    }
+  ],
+  "total_sections": 5,
+  "characters": 3750,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

@@ -1,0 +1,110 @@
+{
+  "document_id": "wiki_en_1129902_r1375642177",
+  "document": "Brady Bonds",
+  "title": "Brady Bonds",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/93453d49cc23f7039c0d.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Brady_Bonds",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1375642177",
+  "revision_id": 1375642177,
+  "revision_timestamp": "2026-09-19T02:50:06Z",
+  "page_id": 1129902,
+  "downloaded_at_utc": "2026-12-17T15:30:09.778233+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "fa73ed1395d170eb6e3d3a8c29a7b0732c7f303e27fb9be320614eb96c89ddb1",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Brady Bonds",
+    "url": "https://en.wikipedia.org/wiki/Brady_Bonds",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:47",
+    "archivo_local": "data/documentos/wikipedia_en/brady-plan.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Brady_Bonds"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "Brady bonds are dollar-denominated bonds, issued mostly by Latin American countries in the late 1980s. The bonds were named after United States Secretary of the Treasury Nicholas F. Brady, who proposed a novel debt-reduction agreement for developing countries.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s1",
+      "section_index": 1,
+      "section_title": "History",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== History ==\n",
+      "text": "Brady bonds were created in March 1989 to convert bank loans, mostly in Latin America, into a variety or \"menu\" of new bonds after many countries defaulted on their debt in the 1980s. At the time, the market for emerging markets'  sovereign debt was small and illiquid, and the standardization of emerging-market debt facilitated risk-spreading and trading. In exchange for commercial bank loans, the countries issued new bonds for the principal sum and, in some cases, unpaid interest. Because they were tradable and came with some guarantees, they were sometimes more valuable to the creditors than the original bonds.\nThe key innovation behind the introduction of Brady Bonds was to allow the commercial banks to exchange their claims on developing countries into tradable instruments, allowing them to get the debt off their balance sheets. This reduced the concentration risk to those banks.\nIn the second round, creditors converted their existing claims into their choice among the \"menu\" of options agreed upon in the first round. The penalties for creditors failing to comply with the terms of the deal were never made explicit. Nevertheless, compliance was not an important problem under the Brady Plan. Banks wishing to cease their foreign lending activities tended to choose the exit option under the auspices of the deal.\nBy offering a \"menu\" of options, the Brady Plan permitted credit restructurings to be tailored to the heterogeneous preferences of creditors. The terms achieved under the deals indicate that debtors used the menu approach to reduce the cost of debt reduction. Furthermore, it reduced the holdout problem in which certain holders have an incentive not to participate in the restructuring in the hope of getting a better deal.\nThe principal amount was usually collateralized by specially issued US Treasury 30-year zero-coupon bonds purchased by the debtor country using a combination of International Monetary Fund, World Bank, and the country's own foreign currency reserves. Interest payments on Brady bonds, in some cases, are guaranteed by securities of at least double-A-rated credit quality held with the Federal Reserve Bank of New York.\nCountries that participated in the initial round of issuing Brady bonds were Argentina, Brazil, Bulgaria, Costa Rica, Dominican Republic, Ecuador, Mexico, Morocco, Nigeria, Philippines, Poland, Uruguay, and Venezuela.\nParticipating countries were to liberalize their economies in order to qualify for Brady Bonds.\nThe Brady Bonds were credited for resolving the Latin American debt crisis, but did not prevent future looming debt crises.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s2",
+      "section_index": 2,
+      "section_title": "Types",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Types ==\n",
+      "text": "There were two main types of Brady bonds:\n\nPar bonds were issued to the same value as the original loan, but the coupon on the bonds is below market rate; principal and interest payments are usually guaranteed.\nDiscount bonds were issued at a discount to the original value of the loan, but the coupon is at market rate; principal and interest payments are usually guaranteed.\nOther, less common, types include front-loaded interest-reduction bonds (FLIRB), new-money bonds, debt-conversion bonds (DCB), and past-due interest bonds (PDI). Brady Bond negotiations generally involved some form of \"haircut.\" In other words, the value of the bonds resulting from the restructurings was less than the face value of the claims before the restructurings.\nGuarantees attached to Brady bonds included collateral to guarantee the principal, rolling interest guarantees, and value recovery rights. Not all Brady bonds would necessarily have all those forms of guarantee, and the specifics would vary from issuance to issuance.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s3",
+      "section_index": 3,
+      "section_title": "Current status",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Current status ==\n",
+      "text": "Although the Brady bond process ended during the 1990s, many of the innovations introduced in these restructurings (call options embedded in the bonds, \"stepped\" coupons, pars and discounts) were retained in the later sovereign restructurings in, for example, Russia and Ecuador. The latter country, in 1999, became the first country to default on its Brady bonds. In 2003, Mexico became the first country to retire its Brady debt. The Philippines bought back all of its Brady bonds in May 2007, joining Colombia, Brazil, Venezuela, and Mexico as countries that have retired the bonds.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s4",
+      "section_index": 4,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "Debt\nDebt relief\nSovereign default\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s5",
+      "section_index": 5,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s6",
+      "section_index": 6,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "Treasury press release on Mexico retiring its Brady bonds\nIMF press release on Mexico retiring its Brady bonds\nBBC story on Ecuadorean default\nCollective Action Difficulties in Foreign Lending: Banks and Bonds (FRBSF)"
+    }
+  ],
+  "total_sections": 7,
+  "characters": 4844,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

@@ -67,7 +67,7 @@ def records(inputs=None):
         print(folder, count, flush=True)
 
 
-def build(name, inputs=None):
+def build(name, inputs=None, record_source=None):
     import chromadb
     from chromadb.config import Settings
 
@@ -76,7 +76,7 @@ def build(name, inputs=None):
     client = chromadb.PersistentClient(path=str(path), settings=Settings(anonymized_telemetry=False))
     target = client.create_collection(collection, embedding_function=None,
         metadata={'hnsw:space': 'cosine', 'model': e5.MODEL, 'revision': e5.REVISION})
-    stream = records(inputs)
+    stream = records(inputs) if record_source is None else record_source()
     count = 0
     while batch := list(islice(stream, e5.SHARD)):
         ids, texts, metadata, vectors = zip(*batch)

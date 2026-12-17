@@ -1,0 +1,5023 @@
+{
+  "documents": {
+    "pdf": 28,
+    "html": 15,
+    "wikipedia": 204
+  },
+  "unique_chunks": 9655,
+  "source_occurrences": 9658,
+  "shared_occurrences": 3,
+  "overlaps_checked": 1929,
+  "skipped": [
+    {
+      "document": "World Economic Situation and Prospects 2010",
+      "page": 1,
+      "section_id": "catalog_2f1231325f12b0f20da4c573_p1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2010",
+      "page": 97,
+      "section_id": "catalog_2f1231325f12b0f20da4c573_p97",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2010",
+      "page": 168,
+      "text": "Statistical annex",
+      "reason": "rotulo_o_numero_de_pagina"
+    },
+    {
+      "document": "El problema de la deuda: gestación, desarrollo, crisis y perspectivas",
+      "page": 2,
+      "section_id": "catalog_32b41f2bf008097abe326317_p2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "El problema de la deuda: gestación, desarrollo, crisis y perspectivas",
+      "page": 60,
+      "section_id": "catalog_32b41f2bf008097abe326317_p60",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "ECB Occasional Paper No 109 (2010)",
+      "page": 81,
+      "section_id": "catalog_50db7835b55ddb4ce61c753f_p81",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+      "page": 2,
+      "section_id": "catalog_5abcf37365340c0ca77a0bb2_p2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+      "page": 4,
+      "section_id": "catalog_5abcf37365340c0ca77a0bb2_p4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+      "page": 10,
+      "section_id": "catalog_5abcf37365340c0ca77a0bb2_p10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+      "page": 38,
+      "section_id": "catalog_5abcf37365340c0ca77a0bb2_p38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+      "page": 46,
+      "section_id": "catalog_5abcf37365340c0ca77a0bb2_p46",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "El proceso de ajuste en América Latina 1981-1986",
+      "page": 2,
+      "section_id": "catalog_6c83d39f1e83c865f801a286_p2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "El proceso de ajuste en América Latina 1981-1986",
+      "page": 4,
+      "section_id": "catalog_6c83d39f1e83c865f801a286_p4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "El proceso de ajuste en América Latina 1981-1986",
+      "page": 76,
+      "text": "       Gráfico 2 (conclusión)\n\nQUANTUM Y VALOR DE LAS EXPORTACIONES\n EN ALGUNOS PAISES LATINOAMERICANOS\n\n              (1980=100)",
+      "reason": "grafico_pendiente_de_revision"
+    },
+    {
+      "document": "El proceso de ajuste en América Latina 1981-1986",
+      "page": 79,
+      "section_id": "catalog_6c83d39f1e83c865f801a286_p79",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "El proceso de ajuste en América Latina 1981-1986",
+      "page": 80,
+      "section_id": "catalog_6c83d39f1e83c865f801a286_p80",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The mutating euro area crisis: is the balance between sceptics and advocates shifting? (ECB OP 144)",
+      "page": 44,
+      "section_id": "catalog_6ce6089eeaa0fb1ddc11afeb_p44",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "page": 2,
+      "section_id": "catalog_8286598f064c230e0c163830_p2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "page": 58,
+      "section_id": "catalog_8286598f064c230e0c163830_p58",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "page": 84,
+      "section_id": "catalog_8286598f064c230e0c163830_p84",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "page": 112,
+      "section_id": "catalog_8286598f064c230e0c163830_p112",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "page": 151,
+      "text": "Statistical annex",
+      "reason": "rotulo_o_numero_de_pagina"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "page": 185,
+      "section_id": "catalog_8286598f064c230e0c163830_p185",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "World Economic Situation and Prospects 2009",
+      "page": 187,
+      "section_id": "catalog_8286598f064c230e0c163830_p187",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2011, cap. 6: La evolución financiera en España",
+      "page": 22,
+      "section_id": "catalog_892d1ddded454ae064d2ba3b_p22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+      "page": 9,
+      "section_id": "catalog_9a820589414343a7e1843cff_p9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+      "page": 53,
+      "section_id": "catalog_9a820589414343a7e1843cff_p53",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+      "page": 156,
+      "text": "Anexo",
+      "reason": "rotulo_o_numero_de_pagina"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 2,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 4,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 8,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 60,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p60",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 84,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p84",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 102,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p102",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 156,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p156",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 230,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p230",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 232,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p232",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 268,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p268",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 272,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p272",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 274,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p274",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España, Informe Anual 2012",
+      "page": 278,
+      "section_id": "catalog_bc188ecc2fb1c51edca254da_p278",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+      "page": 159,
+      "text": "IE~~~~~~~~~~~",
+      "reason": "grafico_pendiente_de_revision"
+    },
+    {
+      "document": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+      "page": 402,
+      "section_id": "catalog_d29b62c4721f11da5b5b5093_p402",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "El gobierno corporativo de entidades emisoras de valores cotizados en mercados oficiales. Un resumen del informe anual del ejercicio 2004 (Estabilidad Financiera n.º 10)",
+      "page": 2,
+      "section_id": "catalog_d5f4ad529d7be8c2500be6ee_p2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "BIS 17th Annual Report (1946-1947)",
+      "page": 173,
+      "text": "ANNEXES",
+      "reason": "rotulo_o_numero_de_pagina"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 2,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 4,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 8,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 38,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 58,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p58",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 80,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p80",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 88,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p88",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 90,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p90",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+      "page": 91,
+      "section_id": "catalog_fe6cadd24e76c14e2c2ac580_p91",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s50",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s52",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Subprime mortgage crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_10062100_r1389628498_s54",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Executive Order 6102",
+      "page": null,
+      "section_id": "wiki_wiki_en_1020809_r1387397117_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Rentenmark",
+      "page": null,
+      "section_id": "wiki_wiki_en_1032087_r1391404091_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brady Bonds",
+      "page": null,
+      "section_id": "wiki_wiki_en_1129902_r1375642177_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Friedrich Hayek",
+      "page": null,
+      "section_id": "wiki_wiki_en_11646_r1388509197_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Friedrich Hayek",
+      "page": null,
+      "section_id": "wiki_wiki_en_11646_r1388509197_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Friedrich Hayek",
+      "page": null,
+      "section_id": "wiki_wiki_en_11646_r1388509197_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Friedrich Hayek",
+      "page": null,
+      "section_id": "wiki_wiki_en_11646_r1388509197_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Friedrich Hayek",
+      "page": null,
+      "section_id": "wiki_wiki_en_11646_r1388509197_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Friedrich Hayek",
+      "page": null,
+      "section_id": "wiki_wiki_en_11646_r1388509197_s39",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Enron scandal",
+      "page": null,
+      "section_id": "wiki_wiki_en_11954274_r1390110569_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Enron scandal",
+      "page": null,
+      "section_id": "wiki_wiki_en_11954274_r1390110569_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Enron scandal",
+      "page": null,
+      "section_id": "wiki_wiki_en_11954274_r1390110569_s32",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Louvre Accord",
+      "page": null,
+      "section_id": "wiki_wiki_en_1277018_r1325248410_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collateralized debt obligation",
+      "page": null,
+      "section_id": "wiki_wiki_en_1310579_r1389619362_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collateralized debt obligation",
+      "page": null,
+      "section_id": "wiki_wiki_en_1310579_r1389619362_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collateralized debt obligation",
+      "page": null,
+      "section_id": "wiki_wiki_en_1310579_r1389619362_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fiscal policy",
+      "page": null,
+      "section_id": "wiki_wiki_en_132645_r1388844803_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fiscal policy",
+      "page": null,
+      "section_id": "wiki_wiki_en_132645_r1388844803_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Treuhandanstalt",
+      "page": null,
+      "section_id": "wiki_wiki_en_1345683_r1386076453_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008 G20 Washington summit",
+      "page": null,
+      "section_id": "wiki_wiki_en_13487973_r1376710239_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008 G20 Washington summit",
+      "page": null,
+      "section_id": "wiki_wiki_en_13487973_r1376710239_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008 G20 Washington summit",
+      "page": null,
+      "section_id": "wiki_wiki_en_13487973_r1376710239_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008 G20 Washington summit",
+      "page": null,
+      "section_id": "wiki_wiki_en_13487973_r1376710239_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Hyperinflation",
+      "page": null,
+      "section_id": "wiki_wiki_en_13681_r1389505963_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Hyperinflation",
+      "page": null,
+      "section_id": "wiki_wiki_en_13681_r1389505963_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Hyperinflation",
+      "page": null,
+      "section_id": "wiki_wiki_en_13681_r1389505963_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Hyperinflation",
+      "page": null,
+      "section_id": "wiki_wiki_en_13681_r1389505963_s33",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Hyperinflation",
+      "page": null,
+      "section_id": "wiki_wiki_en_13681_r1389505963_s34",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Hyperinflation",
+      "page": null,
+      "section_id": "wiki_wiki_en_13681_r1389505963_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Wirtschaftswunder",
+      "page": null,
+      "section_id": "wiki_wiki_en_1368450_r1390597305_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Wirtschaftswunder",
+      "page": null,
+      "section_id": "wiki_wiki_en_1368450_r1390597305_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Floating exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_1412396_r1384458508_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Snake in the tunnel",
+      "page": null,
+      "section_id": "wiki_wiki_en_14231189_r1259134769_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Five-year plans of the Soviet Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_146410_r1389515507_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brazilian Miracle",
+      "page": null,
+      "section_id": "wiki_wiki_en_15204522_r1378936102_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Phillips curve",
+      "page": null,
+      "section_id": "wiki_wiki_en_153390_r1386576322_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Phillips curve",
+      "page": null,
+      "section_id": "wiki_wiki_en_153390_r1386576322_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Phillips curve",
+      "page": null,
+      "section_id": "wiki_wiki_en_153390_r1386576322_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gold Reserve Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_1551612_r1385993797_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Winter of Discontent",
+      "page": null,
+      "section_id": "wiki_wiki_en_157946_r1390227105_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Winter of Discontent",
+      "page": null,
+      "section_id": "wiki_wiki_en_157946_r1390227105_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Winter of Discontent",
+      "page": null,
+      "section_id": "wiki_wiki_en_157946_r1390227105_s31",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Winter of Discontent",
+      "page": null,
+      "section_id": "wiki_wiki_en_157946_r1390227105_s32",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of the European Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_1598533_r1391474575_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of the European Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_1598533_r1391474575_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of the European Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_1598533_r1391474575_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of the European Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_1598533_r1391474575_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of the European Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_1598533_r1391474575_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of the European Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_1598533_r1391474575_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of the European Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_1598533_r1391474575_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Four Asian Tigers",
+      "page": null,
+      "section_id": "wiki_wiki_en_160114_r1390966521_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Occupation of the Ruhr",
+      "page": null,
+      "section_id": "wiki_wiki_en_1607008_r1391533011_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Occupation of the Ruhr",
+      "page": null,
+      "section_id": "wiki_wiki_en_1607008_r1391533011_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Evergrande Group",
+      "page": null,
+      "section_id": "wiki_wiki_en_16207770_r1390845825_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Evergrande Group",
+      "page": null,
+      "section_id": "wiki_wiki_en_16207770_r1390845825_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Evergrande Group",
+      "page": null,
+      "section_id": "wiki_wiki_en_16207770_r1390845825_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Special economic zones of China",
+      "page": null,
+      "section_id": "wiki_wiki_en_1627292_r1388841019_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Interest rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_163115_r1383309535_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Interest rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_163115_r1383309535_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Interest rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_163115_r1383309535_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Interest rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_163115_r1383309535_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Nazi Germany",
+      "page": null,
+      "section_id": "wiki_wiki_en_16354915_r1390465350_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Nazi Germany",
+      "page": null,
+      "section_id": "wiki_wiki_en_16354915_r1390465350_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Nazi Germany",
+      "page": null,
+      "section_id": "wiki_wiki_en_16354915_r1390465350_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Nazi Germany",
+      "page": null,
+      "section_id": "wiki_wiki_en_16354915_r1390465350_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Nazi Germany",
+      "page": null,
+      "section_id": "wiki_wiki_en_16354915_r1390465350_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Nazi Germany",
+      "page": null,
+      "section_id": "wiki_wiki_en_16354915_r1390465350_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gramm–Leach–Bliley Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_164103_r1389621920_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gramm–Leach–Bliley Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_164103_r1389621920_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gramm–Leach–Bliley Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_164103_r1389621920_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gramm–Leach–Bliley Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_164103_r1389621920_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gramm–Leach–Bliley Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_164103_r1389621920_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gramm–Leach–Bliley Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_164103_r1389621920_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Federal Deposit Insurance Corporation",
+      "page": null,
+      "section_id": "wiki_wiki_en_164394_r1391785611_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Federal Deposit Insurance Corporation",
+      "page": null,
+      "section_id": "wiki_wiki_en_164394_r1391785611_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Federal Deposit Insurance Corporation",
+      "page": null,
+      "section_id": "wiki_wiki_en_164394_r1391785611_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Federal Deposit Insurance Corporation",
+      "page": null,
+      "section_id": "wiki_wiki_en_164394_r1391785611_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Glass–Steagall legislation",
+      "page": null,
+      "section_id": "wiki_wiki_en_164397_r1390886602_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Glass–Steagall legislation",
+      "page": null,
+      "section_id": "wiki_wiki_en_164397_r1390886602_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Glass–Steagall legislation",
+      "page": null,
+      "section_id": "wiki_wiki_en_164397_r1390886602_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shadow banking system",
+      "page": null,
+      "section_id": "wiki_wiki_en_16458225_r1391224638_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Currency crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_1693352_r1390056011_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Currency crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_1693352_r1390056011_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Supply-side economics",
+      "page": null,
+      "section_id": "wiki_wiki_en_174607_r1389495699_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Supply-side economics",
+      "page": null,
+      "section_id": "wiki_wiki_en_174607_r1389495699_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Supply-side economics",
+      "page": null,
+      "section_id": "wiki_wiki_en_174607_r1389495699_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Moral hazard",
+      "page": null,
+      "section_id": "wiki_wiki_en_175590_r1379946009_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Moral hazard",
+      "page": null,
+      "section_id": "wiki_wiki_en_175590_r1379946009_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Sovereign default",
+      "page": null,
+      "section_id": "wiki_wiki_en_17686310_r1386124124_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Black Wednesday",
+      "page": null,
+      "section_id": "wiki_wiki_en_180050_r1383922276_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Doha Development Round",
+      "page": null,
+      "section_id": "wiki_wiki_en_1845389_r1388272540_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Doha Development Round",
+      "page": null,
+      "section_id": "wiki_wiki_en_1845389_r1388272540_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Doha Development Round",
+      "page": null,
+      "section_id": "wiki_wiki_en_1845389_r1388272540_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Creditanstalt",
+      "page": null,
+      "section_id": "wiki_wiki_en_1865004_r1390459436_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Creditanstalt",
+      "page": null,
+      "section_id": "wiki_wiki_en_1865004_r1390459436_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Long-Term Capital Management",
+      "page": null,
+      "section_id": "wiki_wiki_en_18673_r1390386689_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Long-Term Capital Management",
+      "page": null,
+      "section_id": "wiki_wiki_en_18673_r1390386689_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Long-Term Capital Management",
+      "page": null,
+      "section_id": "wiki_wiki_en_18673_r1390386689_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro convergence criteria",
+      "page": null,
+      "section_id": "wiki_wiki_en_1884378_r1382860670_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro convergence criteria",
+      "page": null,
+      "section_id": "wiki_wiki_en_1884378_r1382860670_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Federal takeover of Fannie Mae and Freddie Mac",
+      "page": null,
+      "section_id": "wiki_wiki_en_19223988_r1391872363_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Federal takeover of Fannie Mae and Freddie Mac",
+      "page": null,
+      "section_id": "wiki_wiki_en_19223988_r1391872363_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s47",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s54",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s61",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s63",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s64",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s65",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s66",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s67",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s68",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s69",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s70",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s72",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s73",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Deal",
+      "page": null,
+      "section_id": "wiki_wiki_en_19283361_r1391885744_s74",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Licence Raj",
+      "page": null,
+      "section_id": "wiki_wiki_en_1938138_r1389354336_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Licence Raj",
+      "page": null,
+      "section_id": "wiki_wiki_en_1938138_r1389354336_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Licence Raj",
+      "page": null,
+      "section_id": "wiki_wiki_en_1938138_r1389354336_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Bankruptcy of Lehman Brothers",
+      "page": null,
+      "section_id": "wiki_wiki_en_19381958_r1389174441_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Bankruptcy of Lehman Brothers",
+      "page": null,
+      "section_id": "wiki_wiki_en_19381958_r1389174441_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Bankruptcy of Lehman Brothers",
+      "page": null,
+      "section_id": "wiki_wiki_en_19381958_r1389174441_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Emergency Economic Stabilization Act of 2008",
+      "page": null,
+      "section_id": "wiki_wiki_en_19423284_r1389492020_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Emergency Economic Stabilization Act of 2008",
+      "page": null,
+      "section_id": "wiki_wiki_en_19423284_r1389492020_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Emergency Economic Stabilization Act of 2008",
+      "page": null,
+      "section_id": "wiki_wiki_en_19423284_r1389492020_s43",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Miracle of Chile",
+      "page": null,
+      "section_id": "wiki_wiki_en_195881_r1382544849_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Troubled Asset Relief Program",
+      "page": null,
+      "section_id": "wiki_wiki_en_19595201_r1388758655_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 2000s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_1962025_r1374467137_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milton Friedman",
+      "page": null,
+      "section_id": "wiki_wiki_en_19640_r1390442498_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milton Friedman",
+      "page": null,
+      "section_id": "wiki_wiki_en_19640_r1390442498_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milton Friedman",
+      "page": null,
+      "section_id": "wiki_wiki_en_19640_r1390442498_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milton Friedman",
+      "page": null,
+      "section_id": "wiki_wiki_en_19640_r1390442498_s34",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milton Friedman",
+      "page": null,
+      "section_id": "wiki_wiki_en_19640_r1390442498_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milton Friedman",
+      "page": null,
+      "section_id": "wiki_wiki_en_19640_r1390442498_s39",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milton Friedman",
+      "page": null,
+      "section_id": "wiki_wiki_en_19640_r1390442498_s40",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008–2011 Icelandic financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_19685804_r1391537904_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008–2011 Icelandic financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_19685804_r1391537904_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008–2011 Icelandic financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_19685804_r1391537904_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008–2011 Icelandic financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_19685804_r1391537904_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008–2011 Icelandic financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_19685804_r1391537904_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Balcerowicz Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_2054481_r1385839322_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Balcerowicz Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_2054481_r1385839322_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Argentine debt restructuring",
+      "page": null,
+      "section_id": "wiki_wiki_en_2062102_r1388115505_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Argentine debt restructuring",
+      "page": null,
+      "section_id": "wiki_wiki_en_2062102_r1388115505_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Argentine debt restructuring",
+      "page": null,
+      "section_id": "wiki_wiki_en_2062102_r1388115505_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Argentine debt restructuring",
+      "page": null,
+      "section_id": "wiki_wiki_en_2062102_r1388115505_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Argentine debt restructuring",
+      "page": null,
+      "section_id": "wiki_wiki_en_2062102_r1388115505_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic liberalisation in India",
+      "page": null,
+      "section_id": "wiki_wiki_en_20965908_r1390619582_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic liberalisation in India",
+      "page": null,
+      "section_id": "wiki_wiki_en_20965908_r1390619582_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic liberalisation in India",
+      "page": null,
+      "section_id": "wiki_wiki_en_20965908_r1390619582_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American Recovery and Reinvestment Act of 2009",
+      "page": null,
+      "section_id": "wiki_wiki_en_21158533_r1390356675_s31",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Great Recession in Europe",
+      "page": null,
+      "section_id": "wiki_wiki_en_21422806_r1389892666_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Lost Decades",
+      "page": null,
+      "section_id": "wiki_wiki_en_21475328_r1387104414_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s33",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Fixed exchange rate",
+      "page": null,
+      "section_id": "wiki_wiki_en_21534875_r1378234295_s34",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "List of economic crises",
+      "page": null,
+      "section_id": "wiki_wiki_en_21553168_r1388829417_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "List of economic crises",
+      "page": null,
+      "section_id": "wiki_wiki_en_21553168_r1388829417_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Baker Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_2156030_r1314142779_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Post-2008 Irish economic downturn",
+      "page": null,
+      "section_id": "wiki_wiki_en_21641578_r1391416898_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Post-2008 Irish economic downturn",
+      "page": null,
+      "section_id": "wiki_wiki_en_21641578_r1391416898_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Post-2008 Irish economic downturn",
+      "page": null,
+      "section_id": "wiki_wiki_en_21641578_r1391416898_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Post-2008 Irish economic downturn",
+      "page": null,
+      "section_id": "wiki_wiki_en_21641578_r1391416898_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Post-2008 Irish economic downturn",
+      "page": null,
+      "section_id": "wiki_wiki_en_21641578_r1391416898_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Post-2008 Irish economic downturn",
+      "page": null,
+      "section_id": "wiki_wiki_en_21641578_r1391416898_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2008–2014 Spanish financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_21671420_r1391003603_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s41",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "North American Free Trade Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_22050_r1389132516_s42",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2001 Turkish economic crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_22401156_r1389923189_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Laffer curve",
+      "page": null,
+      "section_id": "wiki_wiki_en_23650449_r1382044594_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Laffer curve",
+      "page": null,
+      "section_id": "wiki_wiki_en_23650449_r1382044594_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Laffer curve",
+      "page": null,
+      "section_id": "wiki_wiki_en_23650449_r1382044594_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Laffer curve",
+      "page": null,
+      "section_id": "wiki_wiki_en_23650449_r1382044594_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Perestroika",
+      "page": null,
+      "section_id": "wiki_wiki_en_24143_r1391244490_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Perestroika",
+      "page": null,
+      "section_id": "wiki_wiki_en_24143_r1391244490_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Perestroika",
+      "page": null,
+      "section_id": "wiki_wiki_en_24143_r1391244490_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Italian economic miracle",
+      "page": null,
+      "section_id": "wiki_wiki_en_24650438_r1366354723_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Italian economic miracle",
+      "page": null,
+      "section_id": "wiki_wiki_en_24650438_r1366354723_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Dodd–Frank Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_25037165_r1389620200_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Dodd–Frank Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_25037165_r1389620200_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Dodd–Frank Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_25037165_r1389620200_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Dodd–Frank Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_25037165_r1389620200_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Dodd–Frank Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_25037165_r1389620200_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "London Gold Pool",
+      "page": null,
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "London Gold Pool",
+      "page": null,
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "London Gold Pool",
+      "page": null,
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_25382_r1386122636_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_25382_r1386122636_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_25382_r1386122636_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_25382_r1386122636_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s32",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s33",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s37",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s39",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s40",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s41",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s42",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s43",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s44",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s46",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s50",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s56",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s62",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economy of Russia",
+      "page": null,
+      "section_id": "wiki_wiki_en_25705_r1391399212_s63",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reaganomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_26529_r1391709152_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reaganomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_26529_r1391709152_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation targeting",
+      "page": null,
+      "section_id": "wiki_wiki_en_2683415_r1386485733_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation targeting",
+      "page": null,
+      "section_id": "wiki_wiki_en_2683415_r1386485733_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation targeting",
+      "page": null,
+      "section_id": "wiki_wiki_en_2683415_r1386485733_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation targeting",
+      "page": null,
+      "section_id": "wiki_wiki_en_2683415_r1386485733_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s55",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s59",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Greek government-debt crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_27146868_r1388468510_s60",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Japanese asset price bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_2729996_r1368230272_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Japanese asset price bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_2729996_r1368230272_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Japanese asset price bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_2729996_r1368230272_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Japanese asset price bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_2729996_r1368230272_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Japanese asset price bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_2729996_r1368230272_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Japanese asset price bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_2729996_r1368230272_s32",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Basel III",
+      "page": null,
+      "section_id": "wiki_wiki_en_27403620_r1389674805_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "European Financial Stability Facility",
+      "page": null,
+      "section_id": "wiki_wiki_en_27747151_r1386062762_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "European Financial Stability Facility",
+      "page": null,
+      "section_id": "wiki_wiki_en_27747151_r1386062762_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Trente Glorieuses",
+      "page": null,
+      "section_id": "wiki_wiki_en_2793379_r1381666922_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Big Bang (financial markets)",
+      "page": null,
+      "section_id": "wiki_wiki_en_2849414_r1380908987_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Big Bang (financial markets)",
+      "page": null,
+      "section_id": "wiki_wiki_en_2849414_r1380908987_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Morgenthau Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_285297_r1390522837_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Morgenthau Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_285297_r1390522837_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Morgenthau Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_285297_r1390522837_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Morgenthau Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_285297_r1390522837_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Morgenthau Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_285297_r1390522837_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Morgenthau Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_285297_r1390522837_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Morgenthau Plan",
+      "page": null,
+      "section_id": "wiki_wiki_en_285297_r1390522837_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Miracle on the Han River",
+      "page": null,
+      "section_id": "wiki_wiki_en_2865534_r1375886022_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Miracle on the Han River",
+      "page": null,
+      "section_id": "wiki_wiki_en_2865534_r1375886022_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Miracle on the Han River",
+      "page": null,
+      "section_id": "wiki_wiki_en_2865534_r1375886022_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Great Depression in the United Kingdom",
+      "page": null,
+      "section_id": "wiki_wiki_en_287291_r1391947796_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Great Depression in the United Kingdom",
+      "page": null,
+      "section_id": "wiki_wiki_en_287291_r1391947796_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Great Depression in the United Kingdom",
+      "page": null,
+      "section_id": "wiki_wiki_en_287291_r1391947796_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Mefo bill",
+      "page": null,
+      "section_id": "wiki_wiki_en_2882732_r1348161440_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Mefo bill",
+      "page": null,
+      "section_id": "wiki_wiki_en_2882732_r1348161440_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Triffin dilemma",
+      "page": null,
+      "section_id": "wiki_wiki_en_2911169_r1391454703_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Triffin dilemma",
+      "page": null,
+      "section_id": "wiki_wiki_en_2911169_r1391454703_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_29269618_r1389618976_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_29269618_r1389618976_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_29269618_r1389618976_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_29269618_r1389618976_s31",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_29269618_r1389618976_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_29269618_r1389618976_s44",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Securitization",
+      "page": null,
+      "section_id": "wiki_wiki_en_30876141_r1389675967_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Securitization",
+      "page": null,
+      "section_id": "wiki_wiki_en_30876141_r1389675967_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Securitization",
+      "page": null,
+      "section_id": "wiki_wiki_en_30876141_r1389675967_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Securitization",
+      "page": null,
+      "section_id": "wiki_wiki_en_30876141_r1389675967_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Heavily indebted poor countries",
+      "page": null,
+      "section_id": "wiki_wiki_en_313532_r1345380715_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1980s recession in the United States",
+      "page": null,
+      "section_id": "wiki_wiki_en_31459743_r1378125435_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1980s recession in the United States",
+      "page": null,
+      "section_id": "wiki_wiki_en_31459743_r1378125435_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Credit default swap",
+      "page": null,
+      "section_id": "wiki_wiki_en_316732_r1389526282_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Credit default swap",
+      "page": null,
+      "section_id": "wiki_wiki_en_316732_r1389526282_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Credit default swap",
+      "page": null,
+      "section_id": "wiki_wiki_en_316732_r1389526282_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Credit default swap",
+      "page": null,
+      "section_id": "wiki_wiki_en_316732_r1389526282_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The General Theory of Employment, Interest and Money",
+      "page": null,
+      "section_id": "wiki_wiki_en_319373_r1390596939_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The General Theory of Employment, Interest and Money",
+      "page": null,
+      "section_id": "wiki_wiki_en_319373_r1390596939_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The General Theory of Employment, Interest and Money",
+      "page": null,
+      "section_id": "wiki_wiki_en_319373_r1390596939_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The General Theory of Employment, Interest and Money",
+      "page": null,
+      "section_id": "wiki_wiki_en_319373_r1390596939_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The General Theory of Employment, Interest and Money",
+      "page": null,
+      "section_id": "wiki_wiki_en_319373_r1390596939_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "The General Theory of Employment, Interest and Money",
+      "page": null,
+      "section_id": "wiki_wiki_en_319373_r1390596939_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "BRICS",
+      "page": null,
+      "section_id": "wiki_wiki_en_32079419_r1392064252_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "BRICS",
+      "page": null,
+      "section_id": "wiki_wiki_en_32079419_r1392064252_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "BRICS",
+      "page": null,
+      "section_id": "wiki_wiki_en_32079419_r1392064252_s37",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "BRICS",
+      "page": null,
+      "section_id": "wiki_wiki_en_32079419_r1392064252_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "BRICS",
+      "page": null,
+      "section_id": "wiki_wiki_en_32079419_r1392064252_s39",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Hoover Moratorium",
+      "page": null,
+      "section_id": "wiki_wiki_en_3345627_r1376109848_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "European Exchange Rate Mechanism",
+      "page": null,
+      "section_id": "wiki_wiki_en_335543_r1375921393_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "OECD",
+      "page": null,
+      "section_id": "wiki_wiki_en_33853117_r1391776233_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "OECD",
+      "page": null,
+      "section_id": "wiki_wiki_en_33853117_r1391776233_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "OECD",
+      "page": null,
+      "section_id": "wiki_wiki_en_33853117_r1391776233_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "OECD",
+      "page": null,
+      "section_id": "wiki_wiki_en_33853117_r1391776233_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "OECD",
+      "page": null,
+      "section_id": "wiki_wiki_en_33853117_r1391776233_s37",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "OECD",
+      "page": null,
+      "section_id": "wiki_wiki_en_33853117_r1391776233_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Global imbalances",
+      "page": null,
+      "section_id": "wiki_wiki_en_34752055_r1388308985_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Shock therapy (economics)",
+      "page": null,
+      "section_id": "wiki_wiki_en_356718_r1389642342_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "China and the World Trade Organization",
+      "page": null,
+      "section_id": "wiki_wiki_en_36014953_r1386425959_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "China and the World Trade Organization",
+      "page": null,
+      "section_id": "wiki_wiki_en_36014953_r1386425959_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "China and the World Trade Organization",
+      "page": null,
+      "section_id": "wiki_wiki_en_36014953_r1386425959_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Roaring Twenties",
+      "page": null,
+      "section_id": "wiki_wiki_en_369155_r1391822295_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Roaring Twenties",
+      "page": null,
+      "section_id": "wiki_wiki_en_369155_r1391822295_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Roaring Twenties",
+      "page": null,
+      "section_id": "wiki_wiki_en_369155_r1391822295_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Roaring Twenties",
+      "page": null,
+      "section_id": "wiki_wiki_en_369155_r1391822295_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Roaring Twenties",
+      "page": null,
+      "section_id": "wiki_wiki_en_369155_r1391822295_s49",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Outright Monetary Transactions",
+      "page": null,
+      "section_id": "wiki_wiki_en_37004223_r1386120424_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2010–2014 Portuguese financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_37361170_r1381736257_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2010–2014 Portuguese financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_37361170_r1381736257_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2012–2013 Cypriot financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_37925318_r1391401765_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2012–2013 Cypriot financial crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_37925318_r1391401765_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s37",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s39",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s40",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s41",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s42",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s43",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "John Maynard Keynes",
+      "page": null,
+      "section_id": "wiki_wiki_en_37973_r1390969887_s44",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s31",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Abenomics",
+      "page": null,
+      "section_id": "wiki_wiki_en_38254885_r1387446024_s32",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_38289_r1391011670_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_38289_r1391011670_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_38289_r1391011670_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_38289_r1391011670_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Zero interest-rate policy",
+      "page": null,
+      "section_id": "wiki_wiki_en_384947_r1383201797_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Zero interest-rate policy",
+      "page": null,
+      "section_id": "wiki_wiki_en_384947_r1383201797_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Economic Policy",
+      "page": null,
+      "section_id": "wiki_wiki_en_40229586_r1390368485_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "New Economic Policy",
+      "page": null,
+      "section_id": "wiki_wiki_en_40229586_r1390368485_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Beggar thy neighbour",
+      "page": null,
+      "section_id": "wiki_wiki_en_4121015_r1321825353_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Beggar thy neighbour",
+      "page": null,
+      "section_id": "wiki_wiki_en_4121015_r1321825353_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s49",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s50",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s51",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_41688778_r1391535689_s52",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Monetarism",
+      "page": null,
+      "section_id": "wiki_wiki_en_42423_r1389277097_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Monetarism",
+      "page": null,
+      "section_id": "wiki_wiki_en_42423_r1389277097_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Monetarism",
+      "page": null,
+      "section_id": "wiki_wiki_en_42423_r1389277097_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "European banking union",
+      "page": null,
+      "section_id": "wiki_wiki_en_42892247_r1386113716_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic planning systems of communist states",
+      "page": null,
+      "section_id": "wiki_wiki_en_43069461_r1374338935_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic planning systems of communist states",
+      "page": null,
+      "section_id": "wiki_wiki_en_43069461_r1374338935_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic planning systems of communist states",
+      "page": null,
+      "section_id": "wiki_wiki_en_43069461_r1374338935_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic planning systems of communist states",
+      "page": null,
+      "section_id": "wiki_wiki_en_43069461_r1374338935_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Secular stagnation",
+      "page": null,
+      "section_id": "wiki_wiki_en_43545389_r1391169996_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Taiwan Miracle",
+      "page": null,
+      "section_id": "wiki_wiki_en_4370145_r1382619804_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s33",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Causes of the Great Depression",
+      "page": null,
+      "section_id": "wiki_wiki_en_455150_r1391411151_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Revolutions of 1989",
+      "page": null,
+      "section_id": "wiki_wiki_en_4584893_r1391221114_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Revolutions of 1989",
+      "page": null,
+      "section_id": "wiki_wiki_en_4584893_r1391221114_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Revolutions of 1989",
+      "page": null,
+      "section_id": "wiki_wiki_en_4584893_r1391221114_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Revolutions of 1989",
+      "page": null,
+      "section_id": "wiki_wiki_en_4584893_r1391221114_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Revolutions of 1989",
+      "page": null,
+      "section_id": "wiki_wiki_en_4584893_r1391221114_s41",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Revolutions of 1989",
+      "page": null,
+      "section_id": "wiki_wiki_en_4584893_r1391221114_s44",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Revolutions of 1989",
+      "page": null,
+      "section_id": "wiki_wiki_en_4584893_r1391221114_s47",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Recession of 1937–1938",
+      "page": null,
+      "section_id": "wiki_wiki_en_4623426_r1377488236_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2015–2016 Chinese stock market turbulence",
+      "page": null,
+      "section_id": "wiki_wiki_en_47189682_r1388289291_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2015–2016 Chinese stock market turbulence",
+      "page": null,
+      "section_id": "wiki_wiki_en_47189682_r1388289291_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Commodity Futures Modernization Act of 2000",
+      "page": null,
+      "section_id": "wiki_wiki_en_485573_r1391008918_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "1976 sterling crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_48847444_r1392049709_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Northern Rock",
+      "page": null,
+      "section_id": "wiki_wiki_en_499858_r1390421645_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Northern Rock",
+      "page": null,
+      "section_id": "wiki_wiki_en_499858_r1390421645_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Real gross domestic product",
+      "page": null,
+      "section_id": "wiki_wiki_en_510501_r1375094597_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Real gross domestic product",
+      "page": null,
+      "section_id": "wiki_wiki_en_510501_r1375094597_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Jamaica Accords",
+      "page": null,
+      "section_id": "wiki_wiki_en_51089652_r1292018897_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Uruguay Round",
+      "page": null,
+      "section_id": "wiki_wiki_en_513103_r1383677215_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1980s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_5174980_r1381164686_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1980s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_5174980_r1381164686_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1980s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_5174980_r1381164686_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American International Group",
+      "page": null,
+      "section_id": "wiki_wiki_en_521884_r1391641533_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American International Group",
+      "page": null,
+      "section_id": "wiki_wiki_en_521884_r1391641533_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American International Group",
+      "page": null,
+      "section_id": "wiki_wiki_en_521884_r1391641533_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American International Group",
+      "page": null,
+      "section_id": "wiki_wiki_en_521884_r1391641533_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "List of recessions in the United States",
+      "page": null,
+      "section_id": "wiki_wiki_en_523033_r1388445947_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "List of recessions in the United States",
+      "page": null,
+      "section_id": "wiki_wiki_en_523033_r1388445947_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Spanish property bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_5259909_r1386124290_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Spanish property bubble",
+      "page": null,
+      "section_id": "wiki_wiki_en_5259909_r1386124290_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic effects of Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_53773988_r1388470517_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic effects of Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_53773988_r1388470517_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic effects of Brexit",
+      "page": null,
+      "section_id": "wiki_wiki_en_53773988_r1388470517_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Federal Reserve Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55742_r1391909515_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Agricultural Adjustment Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55774_r1389422718_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Social Security Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_55815_r1389598925_s43",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Emergency Banking Act of 1933",
+      "page": null,
+      "section_id": "wiki_wiki_en_561448_r1321564560_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Loans for shares scheme",
+      "page": null,
+      "section_id": "wiki_wiki_en_56422395_r1384477943_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Loans for shares scheme",
+      "page": null,
+      "section_id": "wiki_wiki_en_56422395_r1384477943_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Central bank",
+      "page": null,
+      "section_id": "wiki_wiki_en_5666_r1390832048_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Central bank",
+      "page": null,
+      "section_id": "wiki_wiki_en_5666_r1390832048_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "United States–Mexico–Canada Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_58620732_r1388107668_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "United States–Mexico–Canada Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_58620732_r1388107668_s32",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "United States–Mexico–Canada Agreement",
+      "page": null,
+      "section_id": "wiki_wiki_en_58620732_r1388107668_s33",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Chicago Boys",
+      "page": null,
+      "section_id": "wiki_wiki_en_58679_r1387317897_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Chicago Boys",
+      "page": null,
+      "section_id": "wiki_wiki_en_58679_r1387317897_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Chicago Boys",
+      "page": null,
+      "section_id": "wiki_wiki_en_58679_r1387317897_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Chicago Boys",
+      "page": null,
+      "section_id": "wiki_wiki_en_58679_r1387317897_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s33",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Free trade",
+      "page": null,
+      "section_id": "wiki_wiki_en_59212_r1386877217_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "China shock",
+      "page": null,
+      "section_id": "wiki_wiki_en_61009761_r1390081267_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "German reunification",
+      "page": null,
+      "section_id": "wiki_wiki_en_61103_r1388813810_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "German reunification",
+      "page": null,
+      "section_id": "wiki_wiki_en_61103_r1388813810_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "German reunification",
+      "page": null,
+      "section_id": "wiki_wiki_en_61103_r1388813810_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "German reunification",
+      "page": null,
+      "section_id": "wiki_wiki_en_61103_r1388813810_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "German reunification",
+      "page": null,
+      "section_id": "wiki_wiki_en_61103_r1388813810_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Eurodollar",
+      "page": null,
+      "section_id": "wiki_wiki_en_628925_r1373020539_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Eurodollar",
+      "page": null,
+      "section_id": "wiki_wiki_en_628925_r1373020539_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "CARES Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_63439802_r1389170235_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "CARES Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_63439802_r1389170235_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "CARES Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_63439802_r1389170235_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "CARES Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_63439802_r1389170235_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "CARES Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_63439802_r1389170235_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "CARES Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_63439802_r1389170235_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "CARES Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_63439802_r1389170235_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Paycheck Protection Program",
+      "page": null,
+      "section_id": "wiki_wiki_en_63549597_r1384397284_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Paycheck Protection Program",
+      "page": null,
+      "section_id": "wiki_wiki_en_63549597_r1384397284_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Paycheck Protection Program",
+      "page": null,
+      "section_id": "wiki_wiki_en_63549597_r1384397284_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Paycheck Protection Program",
+      "page": null,
+      "section_id": "wiki_wiki_en_63549597_r1384397284_s39",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Paycheck Protection Program",
+      "page": null,
+      "section_id": "wiki_wiki_en_63549597_r1384397284_s40",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collectivization in the Soviet Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_635611_r1374104869_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collectivization in the Soviet Union",
+      "page": null,
+      "section_id": "wiki_wiki_en_635611_r1374104869_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s50",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s65",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s75",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic impact of the COVID-19 pandemic",
+      "page": null,
+      "section_id": "wiki_wiki_en_63926963_r1392008929_s78",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s34",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s42",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s46",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Next Generation EU",
+      "page": null,
+      "section_id": "wiki_wiki_en_64171051_r1386417912_s50",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Single European Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_652069_r1384939070_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American Rescue Plan Act of 2021",
+      "page": null,
+      "section_id": "wiki_wiki_en_66403809_r1387381914_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American Rescue Plan Act of 2021",
+      "page": null,
+      "section_id": "wiki_wiki_en_66403809_r1387381914_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American Rescue Plan Act of 2021",
+      "page": null,
+      "section_id": "wiki_wiki_en_66403809_r1387381914_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "American Rescue Plan Act of 2021",
+      "page": null,
+      "section_id": "wiki_wiki_en_66403809_r1387381914_s31",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Austerity",
+      "page": null,
+      "section_id": "wiki_wiki_en_684037_r1387518032_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Austerity",
+      "page": null,
+      "section_id": "wiki_wiki_en_684037_r1387518032_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Austerity",
+      "page": null,
+      "section_id": "wiki_wiki_en_684037_r1387518032_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2020s energy crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_68934947_r1392069944_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2020s energy crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_68934947_r1392069944_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2020s energy crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_68934947_r1392069944_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2020s energy crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_68934947_r1392069944_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2020s energy crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_68934947_r1392069944_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2020s energy crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_68934947_r1392069944_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2020s energy crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_68934947_r1392069944_s37",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic consequences of the Russo-Ukrainian war (2022–present)",
+      "page": null,
+      "section_id": "wiki_wiki_en_70188989_r1391266695_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economic consequences of the Russo-Ukrainian war (2022–present)",
+      "page": null,
+      "section_id": "wiki_wiki_en_70188989_r1391266695_s32",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "International sanctions during the Russian invasion of Ukraine",
+      "page": null,
+      "section_id": "wiki_wiki_en_70323386_r1391613973_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "International sanctions during the Russian invasion of Ukraine",
+      "page": null,
+      "section_id": "wiki_wiki_en_70323386_r1391613973_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "International sanctions during the Russian invasion of Ukraine",
+      "page": null,
+      "section_id": "wiki_wiki_en_70323386_r1391613973_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "International sanctions during the Russian invasion of Ukraine",
+      "page": null,
+      "section_id": "wiki_wiki_en_70323386_r1391613973_s34",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "International sanctions during the Russian invasion of Ukraine",
+      "page": null,
+      "section_id": "wiki_wiki_en_70323386_r1391613973_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2022–2023 Russia–European Union gas dispute",
+      "page": null,
+      "section_id": "wiki_wiki_en_70426547_r1388016115_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2022–2023 Russia–European Union gas dispute",
+      "page": null,
+      "section_id": "wiki_wiki_en_70426547_r1388016115_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2022–2023 Russia–European Union gas dispute",
+      "page": null,
+      "section_id": "wiki_wiki_en_70426547_r1388016115_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Bank run",
+      "page": null,
+      "section_id": "wiki_wiki_en_704498_r1390810654_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation Reduction Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_71400260_r1389724631_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation Reduction Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_71400260_r1389724631_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation Reduction Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_71400260_r1389724631_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation Reduction Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_71400260_r1389724631_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation Reduction Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_71400260_r1389724631_s43",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation Reduction Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_71400260_r1389724631_s52",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Inflation Reduction Act",
+      "page": null,
+      "section_id": "wiki_wiki_en_71400260_r1389724631_s53",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "September 2022 United Kingdom mini-budget",
+      "page": null,
+      "section_id": "wiki_wiki_en_71763989_r1388093249_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "September 2022 United Kingdom mini-budget",
+      "page": null,
+      "section_id": "wiki_wiki_en_71763989_r1388093249_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "September 2022 United Kingdom mini-budget",
+      "page": null,
+      "section_id": "wiki_wiki_en_71763989_r1388093249_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "September 2022 United Kingdom mini-budget",
+      "page": null,
+      "section_id": "wiki_wiki_en_71763989_r1388093249_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collapse of Silicon Valley Bank",
+      "page": null,
+      "section_id": "wiki_wiki_en_73257718_r1389598526_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collapse of Silicon Valley Bank",
+      "page": null,
+      "section_id": "wiki_wiki_en_73257718_r1389598526_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Collapse of Silicon Valley Bank",
+      "page": null,
+      "section_id": "wiki_wiki_en_73257718_r1389598526_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2023 United States banking crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_73275198_r1387444014_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2023 United States banking crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_73275198_r1387444014_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2023 United States banking crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_73275198_r1387444014_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2023 United States banking crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_73275198_r1387444014_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2023 United States banking crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_73275198_r1387444014_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2023 United States banking crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_73275198_r1387444014_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "2023 United States banking crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_73275198_r1387444014_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Acquisition of Credit Suisse by UBS",
+      "page": null,
+      "section_id": "wiki_wiki_en_73328122_r1385767315_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Acquisition of Credit Suisse by UBS",
+      "page": null,
+      "section_id": "wiki_wiki_en_73328122_r1385767315_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Harry Dexter White",
+      "page": null,
+      "section_id": "wiki_wiki_en_741914_r1385993980_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Harry Dexter White",
+      "page": null,
+      "section_id": "wiki_wiki_en_741914_r1385993980_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Harry Dexter White",
+      "page": null,
+      "section_id": "wiki_wiki_en_741914_r1385993980_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Harry Dexter White",
+      "page": null,
+      "section_id": "wiki_wiki_en_741914_r1385993980_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Dependency theory",
+      "page": null,
+      "section_id": "wiki_wiki_en_747259_r1387905206_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Raúl Prebisch",
+      "page": null,
+      "section_id": "wiki_wiki_en_769165_r1379800599_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Raúl Prebisch",
+      "page": null,
+      "section_id": "wiki_wiki_en_769165_r1379800599_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Mexican peso crisis",
+      "page": null,
+      "section_id": "wiki_wiki_en_769652_r1390219769_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Tariffs in the second Trump administration",
+      "page": null,
+      "section_id": "wiki_wiki_en_78448911_r1392053910_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Tariffs in the second Trump administration",
+      "page": null,
+      "section_id": "wiki_wiki_en_78448911_r1392053910_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Tariffs in the second Trump administration",
+      "page": null,
+      "section_id": "wiki_wiki_en_78448911_r1392053910_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Liberation Day tariffs",
+      "page": null,
+      "section_id": "wiki_wiki_en_79617151_r1388255880_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Liberation Day tariffs",
+      "page": null,
+      "section_id": "wiki_wiki_en_79617151_r1388255880_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Liberation Day tariffs",
+      "page": null,
+      "section_id": "wiki_wiki_en_79617151_r1388255880_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s37",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s38",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s39",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s40",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deng Xiaoping",
+      "page": null,
+      "section_id": "wiki_wiki_en_8205_r1391463679_s41",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Thatcherism",
+      "page": null,
+      "section_id": "wiki_wiki_en_85479_r1391081043_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Thatcherism",
+      "page": null,
+      "section_id": "wiki_wiki_en_85479_r1391081043_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Thatcherism",
+      "page": null,
+      "section_id": "wiki_wiki_en_85479_r1391081043_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Thatcherism",
+      "page": null,
+      "section_id": "wiki_wiki_en_85479_r1391081043_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Thatcherism",
+      "page": null,
+      "section_id": "wiki_wiki_en_85479_r1391081043_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Thatcherism",
+      "page": null,
+      "section_id": "wiki_wiki_en_85479_r1391081043_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Thatcherism",
+      "page": null,
+      "section_id": "wiki_wiki_en_85479_r1391081043_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1990s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_871535_r1390319043_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1990s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_871535_r1390319043_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1990s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_871535_r1390319043_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1990s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_871535_r1390319043_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1990s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_871535_r1390319043_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1990s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_871535_r1390319043_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Early 1990s recession",
+      "page": null,
+      "section_id": "wiki_wiki_en_871535_r1390319043_s25",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deutsche Mark",
+      "page": null,
+      "section_id": "wiki_wiki_en_88160_r1389622858_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Deutsche Mark",
+      "page": null,
+      "section_id": "wiki_wiki_en_88160_r1389622858_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Lender of last resort",
+      "page": null,
+      "section_id": "wiki_wiki_en_921278_r1388431829_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Lender of last resort",
+      "page": null,
+      "section_id": "wiki_wiki_en_921278_r1388431829_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Bear Stearns",
+      "page": null,
+      "section_id": "wiki_wiki_en_928719_r1390531259_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Bear Stearns",
+      "page": null,
+      "section_id": "wiki_wiki_en_928719_r1390531259_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s27",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s40",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s46",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s50",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Euro",
+      "page": null,
+      "section_id": "wiki_wiki_en_9472_r1391668409_s51",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "London Economic Conference",
+      "page": null,
+      "section_id": "wiki_wiki_en_9614662_r1389052610_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Too big to fail",
+      "page": null,
+      "section_id": "wiki_wiki_en_9896437_r1390833630_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Too big to fail",
+      "page": null,
+      "section_id": "wiki_wiki_en_9896437_r1390833630_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Too big to fail",
+      "page": null,
+      "section_id": "wiki_wiki_en_9896437_r1390833630_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Too big to fail",
+      "page": null,
+      "section_id": "wiki_wiki_en_9896437_r1390833630_s31",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Too big to fail",
+      "page": null,
+      "section_id": "wiki_wiki_en_9896437_r1390833630_s40",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Stability and Growth Pact",
+      "page": null,
+      "section_id": "wiki_wiki_en_997062_r1379336358_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Stability and Growth Pact",
+      "page": null,
+      "section_id": "wiki_wiki_en_997062_r1379336358_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "United Nations Economic Commission for Latin America and the Caribbean",
+      "page": null,
+      "section_id": "wiki_wiki_en_998073_r1379762091_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "United Nations Economic Commission for Latin America and the Caribbean",
+      "page": null,
+      "section_id": "wiki_wiki_en_998073_r1379762091_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "United Nations Economic Commission for Latin America and the Caribbean",
+      "page": null,
+      "section_id": "wiki_wiki_en_998073_r1379762091_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Historia económica de España",
+      "page": null,
+      "section_id": "wiki_wiki_es_1009397_r176783285_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Historia económica de España",
+      "page": null,
+      "section_id": "wiki_wiki_es_1009397_r176783285_s14",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Historia económica de España",
+      "page": null,
+      "section_id": "wiki_wiki_es_1009397_r176783285_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Historia económica de España",
+      "page": null,
+      "section_id": "wiki_wiki_es_1009397_r176783285_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Historia económica de España",
+      "page": null,
+      "section_id": "wiki_wiki_es_1009397_r176783285_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Corralito",
+      "page": null,
+      "section_id": "wiki_wiki_es_122906_r176238197_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del petróleo de 1973",
+      "page": null,
+      "section_id": "wiki_wiki_es_124925_r175405345_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del petróleo de 1973",
+      "page": null,
+      "section_id": "wiki_wiki_es_124925_r175405345_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Comisión Económica para América Latina y el Caribe",
+      "page": null,
+      "section_id": "wiki_wiki_es_12801_r175716943_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Comisión Económica para América Latina y el Caribe",
+      "page": null,
+      "section_id": "wiki_wiki_es_12801_r175716943_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Comisión Económica para América Latina y el Caribe",
+      "page": null,
+      "section_id": "wiki_wiki_es_12801_r175716943_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Comisión Económica para América Latina y el Caribe",
+      "page": null,
+      "section_id": "wiki_wiki_es_12801_r175716943_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Comisión Económica para América Latina y el Caribe",
+      "page": null,
+      "section_id": "wiki_wiki_es_12801_r175716943_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica en México de 1994",
+      "page": null,
+      "section_id": "wiki_wiki_es_140834_r175989038_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica en México de 1994",
+      "page": null,
+      "section_id": "wiki_wiki_es_140834_r175989038_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica en México de 1994",
+      "page": null,
+      "section_id": "wiki_wiki_es_140834_r175989038_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Burbuja inmobiliaria en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_168948_r174987791_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Burbuja inmobiliaria en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_168948_r174987791_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Burbuja inmobiliaria en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_168948_r174987791_s44",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Burbuja inmobiliaria en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_168948_r174987791_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reconversión industrial",
+      "page": null,
+      "section_id": "wiki_wiki_es_1735585_r175144293_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reconversión industrial",
+      "page": null,
+      "section_id": "wiki_wiki_es_1735585_r175144293_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis financiera de 2007-2008",
+      "page": null,
+      "section_id": "wiki_wiki_es_1783524_r175566666_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Adhesión de España a las Comunidades Europeas",
+      "page": null,
+      "section_id": "wiki_wiki_es_2080108_r175144339_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Adhesión de España a las Comunidades Europeas",
+      "page": null,
+      "section_id": "wiki_wiki_es_2080108_r175144339_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Adhesión de España a las Comunidades Europeas",
+      "page": null,
+      "section_id": "wiki_wiki_es_2080108_r175144339_s22",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Peseta",
+      "page": null,
+      "section_id": "wiki_wiki_es_2161_r176440322_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Peseta",
+      "page": null,
+      "section_id": "wiki_wiki_es_2161_r176440322_s10",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Peseta",
+      "page": null,
+      "section_id": "wiki_wiki_es_2161_r176440322_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Peseta",
+      "page": null,
+      "section_id": "wiki_wiki_es_2161_r176440322_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Peseta",
+      "page": null,
+      "section_id": "wiki_wiki_es_2161_r176440322_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Peseta",
+      "page": null,
+      "section_id": "wiki_wiki_es_2161_r176440322_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milagro económico español",
+      "page": null,
+      "section_id": "wiki_wiki_es_3075551_r175609969_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milagro económico español",
+      "page": null,
+      "section_id": "wiki_wiki_es_3075551_r175609969_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Milagro económico español",
+      "page": null,
+      "section_id": "wiki_wiki_es_3075551_r175609969_s13",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gran Depresión",
+      "page": null,
+      "section_id": "wiki_wiki_es_33437_r176024185_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gran Depresión",
+      "page": null,
+      "section_id": "wiki_wiki_es_33437_r176024185_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gran Depresión",
+      "page": null,
+      "section_id": "wiki_wiki_es_33437_r176024185_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gran Depresión",
+      "page": null,
+      "section_id": "wiki_wiki_es_33437_r176024185_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gran Depresión",
+      "page": null,
+      "section_id": "wiki_wiki_es_33437_r176024185_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Gran Depresión",
+      "page": null,
+      "section_id": "wiki_wiki_es_33437_r176024185_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s11",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s20",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s26",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s30",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis del euro",
+      "page": null,
+      "section_id": "wiki_wiki_es_3803847_r176692643_s41",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Década perdida de América Latina",
+      "page": null,
+      "section_id": "wiki_wiki_es_4109299_r175423484_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Década perdida de América Latina",
+      "page": null,
+      "section_id": "wiki_wiki_es_4109299_r175423484_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España",
+      "page": null,
+      "section_id": "wiki_wiki_es_42948_r176703337_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Banco de España",
+      "page": null,
+      "section_id": "wiki_wiki_es_42948_r176703337_s28",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economía de España durante el período de autarquía",
+      "page": null,
+      "section_id": "wiki_wiki_es_4339788_r176559316_s15",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economía de España durante el período de autarquía",
+      "page": null,
+      "section_id": "wiki_wiki_es_4339788_r176559316_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Economía de España durante el período de autarquía",
+      "page": null,
+      "section_id": "wiki_wiki_es_4339788_r176559316_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Prima de riesgo",
+      "page": null,
+      "section_id": "wiki_wiki_es_4755825_r175726570_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Prima de riesgo",
+      "page": null,
+      "section_id": "wiki_wiki_es_4755825_r175726570_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica española (2008-2014)",
+      "page": null,
+      "section_id": "wiki_wiki_es_4791163_r176692646_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica española (2008-2014)",
+      "page": null,
+      "section_id": "wiki_wiki_es_4791163_r176692646_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica española (2008-2014)",
+      "page": null,
+      "section_id": "wiki_wiki_es_4791163_r176692646_s36",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica española (2008-2014)",
+      "page": null,
+      "section_id": "wiki_wiki_es_4791163_r176692646_s44",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica española (2008-2014)",
+      "page": null,
+      "section_id": "wiki_wiki_es_4791163_r176692646_s45",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis económica española (2008-2014)",
+      "page": null,
+      "section_id": "wiki_wiki_es_4791163_r176692646_s46",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crisis de la deuda latinoamericana",
+      "page": null,
+      "section_id": "wiki_wiki_es_4797540_r175343762_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Industrialización por sustitución de importaciones",
+      "page": null,
+      "section_id": "wiki_wiki_es_480206_r175395791_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Industrialización por sustitución de importaciones",
+      "page": null,
+      "section_id": "wiki_wiki_es_480206_r175395791_s9",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Industrialización por sustitución de importaciones",
+      "page": null,
+      "section_id": "wiki_wiki_es_480206_r175395791_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s4",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s12",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s29",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s35",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s51",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Reforma laboral española de 2012",
+      "page": null,
+      "section_id": "wiki_wiki_es_5114795_r175350592_s52",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Plan de Estabilización de 1959",
+      "page": null,
+      "section_id": "wiki_wiki_es_532286_r167155351_s3",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Plan de Estabilización de 1959",
+      "page": null,
+      "section_id": "wiki_wiki_es_532286_r167155351_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Rescate bancario español",
+      "page": null,
+      "section_id": "wiki_wiki_es_5638534_r176745282_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Rescate bancario español",
+      "page": null,
+      "section_id": "wiki_wiki_es_5638534_r176745282_s2",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Rescate bancario español",
+      "page": null,
+      "section_id": "wiki_wiki_es_5638534_r176745282_s6",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Rescate bancario español",
+      "page": null,
+      "section_id": "wiki_wiki_es_5638534_r176745282_s7",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Rescate bancario español",
+      "page": null,
+      "section_id": "wiki_wiki_es_5638534_r176745282_s8",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pactos de la Moncloa",
+      "page": null,
+      "section_id": "wiki_wiki_es_680006_r175802626_s5",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Crac del 29",
+      "page": null,
+      "section_id": "wiki_wiki_es_91615_r176787229_s19",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s1",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s16",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s17",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s18",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s21",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s23",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s24",
+      "reason": "sin_texto"
+    },
+    {
+      "document": "Pandemia de COVID-19 en España",
+      "page": null,
+      "section_id": "wiki_wiki_es_9323134_r175775226_s25",
+      "reason": "sin_texto"
+    }
+  ],
+  "chunk_words": 550,
+  "overlap_words": 90,
+  "input_sha256": {
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_164f3085caee5ac9d5b2cd78.json": "87c41053915e9971d1b8c0d89772514ecce4b83fd6a97c58f4a900eea1f54bd7",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_2f1231325f12b0f20da4c573.json": "92e5d6cb2aee07dce732f28bced21709ce8ee1ddaeae81dae965e34616e99f6e",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_30201ed3edb255443e13a9d4.json": "f35be2f8932484aba555a65c2b914765dda308dea6ea6465a17bc0c8b8f13269",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_32b41f2bf008097abe326317.json": "287596a63db4a8b4ee4ab933cdd7151101a1daf307536069551428431bde1c0c",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_3b7e85efc9a80286e4044003.json": "53402213f14daadccd05f95a94b167eb2ba4fedaec0ec6e02db3a033943cb4be",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_50db7835b55ddb4ce61c753f.json": "b3e5a74d3e9d7808ee74bb107d3b49e785367f8268bbed216c5e2f4c6686d9bb",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_53a20d1823e4bfca1a104374.json": "2769244da563a2df0f24087baa0b0178437a7cc4a826138116717e6980654b4f",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_5a6e8affd53db19b8168b6a5.json": "ab7fde83c69f0a247b8846417ee0452f9d162a3f76426a4b934fb6ef00d2af02",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_5abcf37365340c0ca77a0bb2.json": "7f8281ec56f6e687901c6e2d68af8d417c4783444fc27de47f3ba97bf360a550",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_5aeb6504a63d275e807d127e.json": "d079804b3930c8d1ed4021e3ed0e5d1a02dfd7345612b979e939d9075dd205c6",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_6b52a1e6c1a6e9ced2557f97.json": "5498e72d44f53ce80b530e7f38438da8fd7bd5388875400316b46cd16d33f79f",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_6c83d39f1e83c865f801a286.json": "6ed35c31ff86edf023ba8bf280669ff5bbe6517b28bdb26803fc0e91d99b90b5",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_6ce6089eeaa0fb1ddc11afeb.json": "7b583f56af0113541eb51ed7c808b2fd463a7cbf0629387f904572c9356f1b5f",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_8286598f064c230e0c163830.json": "0d1c83605651b88a5ccb57ee18f979dfb2c7acce17b1c7a91db56dc5907ca812",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_892d1ddded454ae064d2ba3b.json": "fe08409fff9dfbf8f506c18ce81f58385ec9b382647dcf899f042ec30cdddc9b",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_9108b8781218a2534ee46710.json": "f23fc875750aa4d88a36bd039db2bf84023d2c8440995e1342ed016b28e4872f",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_93fbd0954e4b72224fd01c7c.json": "a74f46b9477e334f385deea42a6072ebda1c1e4330663b20bfd36e3c99ce18e7",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_9a820589414343a7e1843cff.json": "f1d42c5c4919365aa7bf3cf345cf1c34f2c6e9b3ba8a780f280aebcd7d215c2c",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_af5bdb3c1672f811f665a9a0.json": "c348425acd497967e8ad7e20ad107a29ce364e66db7fb0bc49858e47296b7100",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_bc188ecc2fb1c51edca254da.json": "ff057703d2cee48a3ff11f383f52fa8717de7b318dbd966a08a9ce88e121a43b",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d29b62c4721f11da5b5b5093.json": "9697b4f587e1de80cc27f3258e604c09987d59ba2aee6021b24c9852cca9cd85",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d53e8791f3bb7e33c9e49858.json": "902763f627e446d2b63501b8c1f5168435b2efaf27f7872cf15953c8f9f01a89",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d5f4ad529d7be8c2500be6ee.json": "fc8df5af36974da88a00fb3d2391c20403423ab0c8600e44fb514e649b0c2061",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d5fe0ab84f755e292f4a1707.json": "8db2b7cf2fd385833468d8b461cd6b07bf42b09d55f411ef04ea97e608f42beb",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_d9e29ffdc32c34dc433b294a.json": "87c108e906ea7b8540f0c50293921e34d0025e59aa495668d86f16b61cb993b6",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_e03ec2f1474cdc83d8c8e3d0.json": "0e796fee92cfc2bd7fcf4d5983e6a2509e9f1432226a9cbb6d4d5eb4ecdcfd97",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_e11de7490ede5b4766bf88aa.json": "86fe3342a42d61f8a47df5710c10a2c76dafb490840357e76e36c7678efc537c",
+    "data/experiments/fuentes_catalogo/json/pdf/catalog_fe6cadd24e76c14e2c2ac580.json": "41ac3493c4c5476010d7292244687548d523f8cc8ec355b5380f04ab542e4c80",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_0be962ab70a6157fd80d400a.json": "89302346600f872185f48b6582445485aadedd0a98fc35849331d5dfb85beac1",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_2d144c6c55bd53b6b20f20d7.json": "8ad38727561bf18ba8f19d64a0097efc3b93b0f6541e7c80518628ee62f07b9c",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_35268af78ba7d36a07960481.json": "661c842e7e6fb75b4a41f7705b53b534d450ef1856a88933793dda92b326dad1",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_5a756e435e33bbe0cccabfa3.json": "c72b19942bdf7529a84d85bdc3f5c75e4b57406c027b422b0a5a033568071c69",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_61308a3595757267c82049a5.json": "c1f105aa5ca408cd02832480b645edd52ba8b247060086d154d55009821427e4",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_66c72d61504af25f3a89ef31.json": "de0da5e15fb5010162897caa8a5517c7f6c4d38e6359ec80ab3e286268ab4e25",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_934e0abad2a86b68362beafd.json": "9528567914f6ebf99ec33002f5014d4cb39b52bf3141fbfcd9d13c9bb0cc3df1",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_9dad4051c5341828e597760b.json": "eef3c3fb172e2e9489410b3931dab1dfd068cae344a735022a8a11229fda92f2",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_a7882462a3d73f119d6be169.json": "4f77d7a9114d78163628db74bade17c67639c7e237ad0b4378c07608e5854fd8",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_bc35422777f51abe7c9c2879.json": "109cf3ee12ab452e53d65a2af4b3601b1775201542e485334fa50e08337bbbd7",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_be9bd38e26d8691e42f3cb37.json": "f3bcb8934c93e5944aff3b20c714dac0484c3bb01a5dcee37f8349680db00e20",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_cff7a1ad3946fd10afcb3a88.json": "f3b8b407de1aa48ec79fe4c0fcb50aa42005c097f3999c6b5ac55f73031dc628",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_f3cdebce42bb1ce88cf73978.json": "dc118743ac4be496d09888969ac4ca1e10470b77638879e13041d3b80d57c8e9",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_f42952311cb531f097492169.json": "fb989314f526f256cf894271a3fb7138786681cf1d655fc571204b351870e17f",
+    "data/experiments/fuentes_catalogo/json/web_federalreservehistory/catalog_fee3122aff385dcc56616296.json": "b1aa6f7a833e3dec9f270dacdf3c549dba90f6b7fdfc7f4eccb17a2da0bfeb1b",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_10062100_r1389628498.json": "03aa6d5cac2a60a35644df636ce96b429248bd75cc23c9b47db026c7f65123fc",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1020809_r1387397117.json": "15ef3305b4d81bbc098c3acd9ba91a1c96af047ac61b53bb876459be20caa38c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1032087_r1391404091.json": "eba5e673f21bdcac89f2d9928c34ac0d376a179b06b848e7651645d2bc68da0c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1129902_r1375642177.json": "99c018ad97b35ddf6953fd8de47e9827a86d6782afd9237dc4b828cbc9c38431",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_11646_r1388509197.json": "550b996ddb9e92073a8638f5f6bda325f07bd6df6260f0f2b4287444ed6a9031",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_11954274_r1390110569.json": "72ba22a283f64853390f7bbd1fae8603afe0bc3cff41e51cab6332af775093a8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1277018_r1325248410.json": "896fb16ad126f99b7ac8eb5de9cb1ee711fb00a36034c0fcad574cfc3e96d59b",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1310579_r1389619362.json": "c8cd48a8312fef361079e900474d75831da04203adbb49f5d9be17cc8b00679a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_132645_r1388844803.json": "4b2459b0672079e5084f97406e325ccd7dbd07ff8e71dab87e81e288d430e46d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1345683_r1386076453.json": "5e6f35af5aa44852db77cd698fa1119bf1957bbd2eb52c538834ababd7cf6065",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_13487973_r1376710239.json": "25659117eceb2e48890fe03478166d0efb86375be25744e8b9c10c66d843717c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_13681_r1389505963.json": "18750f17c56a4b839aa1fb654752219d63f354fb47dc2a69ae985156606f232f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1368450_r1390597305.json": "973d248b5a73b351b9c5d6498f0d12201dc955670fb00c8e0cdab516ca9e902a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1412396_r1384458508.json": "e047999e262b376b8eeb603891941e972e3388b14caea86db2d506970278693c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_14231189_r1259134769.json": "2cdc74f110f649887e9e308c896ba13de5c20c3eef69bb35d006dbb2c586fe88",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_146410_r1389515507.json": "aab98b6f3fe27e6a966686dd4df71e5cd86a5892447d4fa7a6f6d55f1563aa30",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_15204522_r1378936102.json": "c05586eddf55134dcf0764015095b9e13da773b99f58a867c47963763d97e934",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_153390_r1386576322.json": "389dfb0ef949b255897cbc783ab724f081da7109db91ee7691c7ad107a16ebd7",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1551612_r1385993797.json": "0b2bd33bace67ac6f21d6b87dd1e31e8533bba1c3ff7debf1f4c6c2cee442eaf",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_157946_r1390227105.json": "b1035eae471a0591df6c9e070fbc2f7c81f6a025d0cad89d0784d587aef52afc",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1598533_r1391474575.json": "1c66cffba0a13b0d5377101e8bea538dd12ccc02af2f3c81ec420ebfc334a3a3",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_160114_r1390966521.json": "723d137668aa912a0d626382d34a830d9920355e89eb7c0a1f448ae9cf5dcb27",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1607008_r1391533011.json": "6df061ff8284cb12d2a3eabf0feefea2f9b6789f0f848737be2a9a5d40461fe4",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_16207770_r1390845825.json": "e42476e0f4902e195ee7d61e29ad31f341bee20c17ae661a2d156bd90c8b20b8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1627292_r1388841019.json": "b74f08b50d35443d445b28bdfba76efeb4c98e690ef90920f6680a16a3ae7640",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_163115_r1383309535.json": "c5897c467a7cf1771001b3f1f9f10483cd8202e21265a0b806dde35ba8587a43",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_16354915_r1390465350.json": "8d357f11f35d7cad10118e4b973782049a4d56125c86dcda851f2b3eec0973b0",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_164103_r1389621920.json": "1cffd8aa5c6bef5054641860c94ca6e29eb74346e8d5f8576165f39fc7ed2399",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_164394_r1391785611.json": "ae2e81317ba40c9b63fcbc71bb90c148bad1a1b06892453bf18bc8159ce22d2e",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_164397_r1390886602.json": "9e4a59e404a3fe0225d122408ebc05513c0c57c60b8b2066551c1f85171fd567",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_16458225_r1391224638.json": "9be7e1d1711471aaecac170768a4d37a45612fcb9759e7a123248abdea80b55c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1693352_r1390056011.json": "0c8bf9dc0698a2a384719ee50035c4e3e841d8ac6290fc5afb348ab4270b616c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_174607_r1389495699.json": "834bc60ab31beb03b11ff5be5e7e54dc6f8c8297a8f0ad3272a2cc4bd380c279",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_175590_r1379946009.json": "88e540f448cfd285cd6b967378b954cd9599735e4f3d99e3088cd394ec898136",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_17686310_r1386124124.json": "c2b67b10dc32900fb667f50aef62831fbd8fc69fca527cbebf0d3b8e06f2c79f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_180050_r1383922276.json": "8667d63e3dcc9363916b9fba2ce01ed59ba1be00af22b47a14ee56f5d5c1582e",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1845389_r1388272540.json": "d7b26e8cc4ffb9ec1441aedaf3d964f0f716c81a5a4de5cade54ea245bb4cf69",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1865004_r1390459436.json": "3540f4232d6e52e62c8e1c38a02449024b02c6f2e4caf7fdfefba91baa0a3e63",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_18673_r1390386689.json": "88e63d128f4dae6508582a57cbda06e84de2fa5e28cfd25f3110505f45d5caa8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1884378_r1382860670.json": "bcf2e1885983cc6450ffcdea61b0b3d407a72c7436e65804f6c6c7c3f1552cb0",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_19223988_r1391872363.json": "9bb443efc7fb84028d7958a359b7aa71e026ab794db747586497f46b7c578c81",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_19283361_r1391885744.json": "d660f8cf2d78a53edb4f470ceb2d50c13bade80fdf32e4b8c1ed5eb162aac291",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1938138_r1389354336.json": "62788fc2d4595f079d6f48d2a0104a23a4b312bc9055efa7442c296c9265b868",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_19381958_r1389174441.json": "727840497e1c93ca25a9fd720ce866bb890b225e5781e6b185ecc400c7ad2c2c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_19423284_r1389492020.json": "1576b04c366538eecc2b681d8efacb44d0e22ba3f7c51bcd3c9aade42896f15e",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_195881_r1382544849.json": "f6caa5397c11d2228e4e49ff25a25f43a0d3758983be35381b1077cc8ff16044",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_19595201_r1388758655.json": "b82447546f1d58100457edbdecb999294c0654cd666bd7538a3fc937ed473233",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_1962025_r1374467137.json": "dd461f9e73ca5123dc4c4952aad2217de3ff4aee2f0a26d4d484274824faa24a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_19640_r1390442498.json": "306ae6d0d4abb3728b309bbb999cbf3e141cb901f69d67b3fb54fb4b4d9d9a6c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_19685804_r1391537904.json": "6ff4c93651cf3490c0bbd37e09d88e4d39b631dacb0fb12eac3f804d2b1acd1c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2019680_r1366009976.json": "3ba803c25b5789db846c493e0818836254b15794a944540ae43c642c90ef5531",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2054481_r1385839322.json": "1a78939ae5986b7c35eb916043643b5f4b8aad1427fd7f0b4859bb5bba580078",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2062102_r1388115505.json": "d602a17074a63a7b619bad330e3df8c97302046ecaaf79a84d5840cccc1f9e51",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_20965908_r1390619582.json": "531efc5d0bfb788650493c82c68b32f38a0ae47f070727f54a9c3e427a4dc214",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_21158533_r1390356675.json": "32eaf1ef447f7e5a4505e9271dc339112342237fbe5df9b1e1eec117a213d1f8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_21422806_r1389892666.json": "af812e04cd14fbff39e6906f2b26de6e396722531d1308524b822e270ec9917d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_21475328_r1387104414.json": "6cdb79c4ff64f609efb4eb516b205a674c5ccab49f361fc4cbe5e617414bf860",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_21534875_r1378234295.json": "61e9ce09f134a7172a8594f36d7340ac21fe196f6d0b9ac83495b69ce666a384",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_21553168_r1388829417.json": "cd7801b7aa5da88545cf69a72616f993ae6d5562e26b20f58ba0eba835d260cf",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2156030_r1314142779.json": "7be4f33137a2edc7ccb5b13dfc4b3cf1c7513e4a8167e7ae72aede4402dd5a1a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_21641578_r1391416898.json": "06b652a6dc12211a666be44df5647bf74166da2310c3987d57aa2b81efe4df8c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_21671420_r1391003603.json": "4fd966ffa6be32b3a97857bfe7468e668cc540ab5dad374afc15c373ab62ae8b",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_22050_r1389132516.json": "ce1c499025468b01efb6f2a32ea423199f781d03d69dbd6af5ea50b0db410b2e",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2225597_r1353873887.json": "3fb4dd17a1c00d1f76666d78ab5ed0fe5ed77ef8b216db9a008d520d9b763e6f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_22401156_r1389923189.json": "d4f12c4ddab98d8a370adadc0a8f42fb062aa206df459693d948769511a1f1a9",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_23650449_r1382044594.json": "822a2e445c7802ceac75ae5ca26c257e3b18c191c31acc8634741453cccd38d7",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_24143_r1391244490.json": "5f02958562bbc5bc0e9e32f0e4f51ba0580dee9ef260b369072fba9f843bc813",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_24650438_r1366354723.json": "43fa2333b59c56915bd6264844531e33b00438a1c442c3fb48f8fcd784380173",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_24998753_r1383246527.json": "e3743dab8b1bb8842757e350455f9ace461d70dd506cfa235d7b7697ed4584de",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_25037165_r1389620200.json": "5cf2e202211a4a984c5a71d702bdcc524683609f02cdf933a3785f5adac72371",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_25158979_r1379244919.json": "eedb1af4affcf5844c7b47338f6a5bef9fa5e48be5d855dd74e64f4bf5821937",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_25382_r1386122636.json": "6da00a9c12bcffd50bf1651866eac7b8d8cd2fa01fa934362e08095a877ccc5b",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_25705_r1391399212.json": "045eb0fe70f7663846e1a352a4a37cccf972497c6856b8bab0a7fb75688d2f72",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_26529_r1391709152.json": "60b7a63782712a1dce8aedb4e0eea33aa8ebb2a007572d8b221c3eff3687ceef",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2683415_r1386485733.json": "2ca52cb936d18acdfb6aed6d0285cc1b0c63187982dc45657318c593a400f680",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_27146868_r1388468510.json": "3f6708072b1ab00cd5d74119063e3f2457cbc097dac866d98690d5ff3c3baaa4",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2729996_r1368230272.json": "766e3b54a69800e1c222fa06a8dcaf1e52bb912e95f2f0aaefd63ea4662e251e",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_27403620_r1389674805.json": "9967ca49290f66b5b573eb964af44726f649722efce00ba66c467f7d6cbe8575",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_27747151_r1386062762.json": "e5a2e958b678bb74280beb645c61e3df8903051492b3fd58f69ee3d17e62acdb",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2793379_r1381666922.json": "6afcf2d1e92fa37ee8a18ac379573499e9362e038740e7ff52a279ba60180c8d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2849414_r1380908987.json": "d986ae3a63eff0f43417bec0ebfe84d0b4e742aa540fe354b2c8e20db5919fc0",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_285297_r1390522837.json": "a1e29f5458d9ff3bea70dccae9f6e8245090f102e53b794b5a1b5ef7958be807",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2865534_r1375886022.json": "1a8ba30f6de1975c0a3fc472cb7e5f98f549179a3ad766d96b6fa81f2c1875b5",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_287291_r1391947796.json": "64b8ac0afdbbc9dc02dcd2deeb53c065c2963f43019672645348f40912e4d008",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2882732_r1348161440.json": "e0dfda32701d334b48e78bbad2ff9e71198330620ca8bbcc0aa051aa7ede8cb5",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_2911169_r1391454703.json": "f11c6c77d06e7f039699806e09e51cc6393e7baa0969069518527e6101e77c21",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_29269618_r1389618976.json": "2dba69bf564634d50cb09076391289cba5b2f52bf88c3bbdc9c8deec50431058",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_30876141_r1389675967.json": "b412e7f894cb8714c2bf6b7538d13e9c9ba5cee2dc45b26b71fcbab4afcd2f69",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_313532_r1345380715.json": "663928f0daa50be8197d4f015fa11358811128303d4b4fbe4ac640b495471cbd",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_31459743_r1378125435.json": "66782a4372a0db5700653d954bb1549799242014d25ae3b715086ceb90c22bd8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_316732_r1389526282.json": "9c77271c1393f057ca5860c286bf8a88c33932da26f66f9e14cbeb10fdd032d8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_319373_r1390596939.json": "c018b1c2fb6d5ebb5959101f4acf3077c13ac3c85c365ef896796093207235c5",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_32079419_r1392064252.json": "71f7797f8fb03336a4358bd994a957f7f2d82ba0c966a4543443f226b4abd97f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_3345627_r1376109848.json": "534f325a319d6365a0d6d586b8ad01c33f5f65ed044d56b5441e517e82adc68f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_335543_r1375921393.json": "ec6225b8ce2753dd7d255d06ae1bfcf0d6be728836dbd570836d346f2b88a694",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_33853117_r1391776233.json": "baa551dd7dbd20625d26b03d0609718194dcf1bf85de79dccc9ff1aede447198",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_34752055_r1388308985.json": "41300037608c6c9d66bfe5ffcd09cff8380ee07b457380745ee5ec39b5c14603",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_356718_r1389642342.json": "1b0c30dac8bcdfa3f126a4dc0a10474c8a78680c3e5e9e0cd335de7f14dc05c7",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_36014953_r1386425959.json": "517e3be436fd44503fedb3d71295cb449ae5731dc15688df18bf063c811171db",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_369155_r1391822295.json": "3fce85e2cc732877708a733306e56a4c311d38dc9e23949ebc2ed4e75ecfd86f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_37004223_r1386120424.json": "8dfa4d8628a1967089cf8940d14a90abb2b3219265221ff318d55104e309b762",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_37361170_r1381736257.json": "e8dea282b295e3f57a22cbe47e5535eb6e3b7ad6867e543f575cac16542ffb21",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_37925318_r1391401765.json": "27cb824db62f6e53f7fadfc2cb6083e8bb2aaae24f0d4e30363d104e2fc056aa",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_37973_r1390969887.json": "cf640e7ff55a81ebbb90470ea2b824b26af80ee4bdbc05f5f8853fe07dfade09",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_38254885_r1387446024.json": "50511ceeabe6b3c37ecbcba5eba2db7177378179c4cf36b895f02b4cab84d285",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_38289_r1391011670.json": "b801648f1fa6d6f7fd94e9b9da5a18208799657eaa2886175c8b72faac1a3f16",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_384947_r1383201797.json": "ed8a8079eb4f1a96001c88f9c8cd43bb02409513b0bbc73f72bf6ea9458f4298",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_40229586_r1390368485.json": "0f9c15a09848fb20650fb73302aee70de1a39b977a8e5e6ebaf9893b1adde336",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_4121015_r1321825353.json": "07f53adb94eb9c0ccc156dc459b41c1d7a84a8035b2cb5a9b00480bd26f9086c",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_41688778_r1391535689.json": "361a1f36472b90c33a62e4efee8d72016f7bd202771e641f5ce1105956adf07a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_42423_r1389277097.json": "d108a65a07e786c4351c3ae9ac7396ebd88baf0e73fba6d8536383a2381e6610",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_42892247_r1386113716.json": "0d305dc742e4d413d2bf8f982790e58fb6015e6e3b5d9466a9c26d5a25e95d3b",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_43069461_r1374338935.json": "6eb11f7b993537c699ecda395d4c918a334d5f9d52232811de089d24d4a19798",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_43545389_r1391169996.json": "8d2da5be6d4a222c19ac1513b47c96ded3a5d414acdb22495261f0ffb17aa571",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_4370145_r1382619804.json": "ee9f91e76cde56cb2e049df7ce71134aaf8bbb941b085a78f41d593487e820c9",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_455150_r1391411151.json": "b3dc5d399aa74dab94317280334c5eb5be66b47ab650e938343395fae1307a76",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_4584893_r1391221114.json": "4cd6422dd3f4ad2aee7319acb86e9811bef2cc0d8829158009d1ccf8059f0043",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_4623426_r1377488236.json": "bb485d801679f7b9a2bc2154182b507957c2556552b0eae9c3dcba0c07d8d8af",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_47189682_r1388289291.json": "7bc84eb1ba93c817d6e0a79c269719c450db4c7b4f35425d47a022854d6fa094",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_485573_r1391008918.json": "232be56ee63af0da5224a1bdb6a9d8769b9d018b8a6a4224f3a54d693c3ff2c8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_48847444_r1392049709.json": "231d919d748298ef285771e3438a665cb6bfb087fdbaffee4a5c1efdf8b89f56",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_499858_r1390421645.json": "2612eb7c82fe6eace4d911946843a4b22446a23d701e6466f4005a182eb079a1",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_510501_r1375094597.json": "6c235dc9b0f085c391b4dab3c3d60c177a19adfa254b86b18e82f22f0e6d4d36",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_51089652_r1292018897.json": "a8e8091389597bb694dbe3e278ac57182ea20b19df652aafafbdf63ac52ae5bc",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_513103_r1383677215.json": "5277b38f4a6b5a1781bbca1d05d27c0279fa0766c86f63b5980cf6681298e018",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_5174980_r1381164686.json": "b75b4b9decbeab71cd7c8a92e9ea7b324729e970e451cdb0100f3f51b381369d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_521884_r1391641533.json": "e7e8165bfa9d41811ab7cd9bf157ca2276ec9091a215c8facb16190470303133",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_523033_r1388445947.json": "c4e6c83ea21a54847430d75b3f87b886c237c559db43082e2ea3db4b9784f96a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_5259909_r1386124290.json": "2476d0319bdf4e5704048948f4abcf16b2f77f79320773f4114ebe220dc85d3e",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_53773988_r1388470517.json": "8616400a274ff3b0adf2bbf5c5ae8eaf0a6f29e31f502c76db6dd2fc1efd8383",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_55742_r1391909515.json": "ee98e445ab6253ced22bb2e7ccf359f2ace3bb95a6731fdb7e0a2ff418742bac",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_55774_r1389422718.json": "c3b828d98bee88a8f33fbc329df7071121a41a0d889e83e3585f49f4c54c9520",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_55815_r1389598925.json": "71e6d4b0c38ae9cb18063099d914466a65fec8ad341d6aa906239f70103c5c1b",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_561448_r1321564560.json": "98c303bca840b14bb6266b934e99c29e1e5667d5a54964f8e91444a2df5bc7bb",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_56422395_r1384477943.json": "c00a3634a0bacf1f6d07ab9de41e10243aae60b4e6b2fff72400dd31385f7563",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_5666_r1390832048.json": "d387d0ce95675648a25a1f599fd0b51579572c368bc350cb50a0e1368743fdac",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_58620732_r1388107668.json": "1ac919edf251689c3cf75db5a3b86184dbc3aee1d0ae5846b88741f3bca90dd2",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_58679_r1387317897.json": "91bd30d9b897228b8f64838be7b4414a8c45a876014db8fca5e50b5dce6cbb34",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_59212_r1386877217.json": "eb9cc192d49bf206345fc6a8f91fa54747316346f731980f55dd2c9f74050613",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_61009761_r1390081267.json": "be3b3d96aed9c5f80408ebbdaa7f93c69a6f6c229b63c4c21643bc8e6b0dc148",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_61103_r1388813810.json": "d12bca20d3556d04906f0ce6ae6b646aee5798849fffd80cc734c5325114c7e0",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_628925_r1373020539.json": "b2ee5e02f17b1bab62bafa23557b21a1c8556ba456434d054e13ddae92a92df3",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_63439802_r1389170235.json": "a61eb20185ee84594ba3dd695fdc689a7439239d7c1cb1600a0970947e619ae4",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_63549597_r1384397284.json": "1ad14eb3ab842ccb00d87c5151271ed253fa54ccce12a37eb1936af6b999fd6d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_635611_r1374104869.json": "119cfb021d61266b5508d5ea54fe04621eca0593329ae7702e1c0a4ce6e3c76d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_63926963_r1392008929.json": "07dc4ffd7600c3dacebbb042ff5406de5fc660e9d20d7c65a25ccd82dfe7dfda",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_64171051_r1386417912.json": "c227e941ce1a4386e4587d8b077ca5df91706361b4dd379353098ad5e7942b06",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_652069_r1384939070.json": "3d286c7833ffa320b9f2ccc716261a3272968177b7f5aa7a1c8eea2109a29665",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_66403809_r1387381914.json": "1f5e05199cdc60e47e9c4e1c964e526ac7491f733eb15387b6c0a0ea5a251942",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_684037_r1387518032.json": "c1984e5f3f58047ce1340be58064dffb3316b5c00b7ec324badbfa2ff8ef30a9",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_68934947_r1392069944.json": "6896587fcbf7b4550cabcd3365643b3a11c07afb1627d9f0d5ffdadec8abddd3",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_70188989_r1391266695.json": "33a9eb3fbf60e0bbc633c0d65a14034f4b9292d5574c5728166cb8b96c1a297a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_70323386_r1391613973.json": "213446cc30aded9db0b371fea1d4f12ff10475b310069a6ad8e8197c267a58c8",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_70426547_r1388016115.json": "3e0eab8cbefb9fbbd49e6fae13af7b89c0c2465bfcad1ca672ee13972664c2a1",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_704498_r1390810654.json": "4be9e9db12f0d7f140e5bbb5a7feee86c331417e9a076a1a8bad855bb16435fd",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_71400260_r1389724631.json": "339d158d529de9fadc663e271c5f655d646fc5f88eea4d59d62da734cdd078b2",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_71763989_r1388093249.json": "fd603a8089fdbaeababc177509221d81865aa98a1d2454159b0977405ca88fa5",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_73257718_r1389598526.json": "08f1c68a2a7f4d21b0dff22c79ec3420443bfafbb6d38d27f85cdd595c00d565",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_73275198_r1387444014.json": "f0e19b5a4a0778b9ffab183f96226b05d25a870d81656d9f3fc318c6dc5d1e35",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_73328122_r1385767315.json": "181952e49d534b4bf725f6190a179a8d42ef91463555cc3c504f0abcc3fb849a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_741914_r1385993980.json": "8eaac75ae7c0127d46c1b9aa7ed3a9addb9bd8f7047fe4bf7968c2a8ef930d04",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_747259_r1387905206.json": "098349e129fa614a78d88c46fbe15ea296beb712b43e13c9b4b14b02f2deb3ca",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_769165_r1379800599.json": "825f016dbb28867cafaf3a7981c6537f68f5cb7850db9a80dfd1a276a98621ee",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_769652_r1390219769.json": "b87e9d2257a1d4199ea22556381faf9231670e1ecc17a58aed68196fc689b508",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_78448911_r1392053910.json": "06d4941f9fba7fa550904442d5eb20b9d0203869de82d4e88762292524291a2b",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_79617151_r1388255880.json": "c7a480d22c691dc57ce8a05145b3f4c8c1bf7e663979883c9ffdb5196f17397a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_8205_r1391463679.json": "d8a92de99af63a20af52ca716ee50e6d6759d318c9c34a5b4e591517fe49f4a1",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_85479_r1391081043.json": "dab2df16300d06b0b76f659a01fd2537c908543deea6b1eae1798df90b2be899",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_871535_r1390319043.json": "e97921b75c2c4b03f55d4832ec9db01afb3de9a70dff0c224f688ec59b246c93",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_88160_r1389622858.json": "529b5bf8e5374eb2b7e6c2d6818c42933c16afcc7e4e6697560616c3bbc217ff",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_921278_r1388431829.json": "a63f54e62ee156dd682b3115ea8c954bf895270689ce6a78452f8ae0a1db8ef4",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_928719_r1390531259.json": "4f11aceaf26d008bbe43abd6e3eed536852822a7f302fca2feecfa3a0b639740",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_9472_r1391668409.json": "384d23947503e2dfd10618b440001f84f903cf52b9c39cd2254812e304d7cbfc",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_9614662_r1389052610.json": "d0fc47486043a66e0f444c51280043e5effd922698f2771057b56d91b1105adb",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_9896437_r1390833630.json": "ce9efc90c3339ac1a22da53e85de18196f513ea95f5c654ba075e07379780e74",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_997062_r1379336358.json": "8c4c2097e6515bc0ac93b8c1dcf90856b01b6eee2e56bc5f12dd14fe99564f94",
+    "data/experiments/fuentes_catalogo/json/wikipedia_en/wiki_en_998073_r1379762091.json": "5a93a8f571032d29d8897b49eb46d37e5fc3e6ac292af84552010d2be04a94e6",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_1009397_r176783285.json": "20e2460b1c5da220a013843b0301ee6852043f53780ff9823631f119a8debfea",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_122906_r176238197.json": "9f7461ccbf732ffc1b903ad3150bcb96b84ee2f0f3a5b4f38decf83ac6640680",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_124925_r175405345.json": "bd9a297f8e48a786fe5d10a253860d8d1e980b0e81ac7fb14c8f0c4145dc647d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_12801_r175716943.json": "706970cc30251a33231dee445e079be61e4f92fde6caee203e121b543593e12f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_140834_r175989038.json": "dd6227c378340ccda8fae9d9608331d2e519d60a7365be494008013f17401743",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_168948_r174987791.json": "1c0e18dca1a6c020152901c4c6462ce7669a4ffaa1ed5095bfa172eb04f4d98f",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_1735585_r175144293.json": "aa3a6d5d1bf28c801f8183ac0341da5f972be278270c7f4e384f865a17b71b52",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_1783524_r175566666.json": "2af82cea93687459217ca4e88df922340ccdc166f16257c11437192107288cac",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_2080108_r175144339.json": "c2cd94ea65ea23287c39fff3078e5c2e6d035a0348a866098614f58a4a1dc114",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_2161_r176440322.json": "580fdc7c4eda90473dbf5d5d31f5cf34b875d3ed2af886d99466b854a8d39e3a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_3075551_r175609969.json": "14e1ececcb599c76e6a7a12c9b14af2932a57aa40d8ef60fb2f6a87c320dfef9",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_33437_r176024185.json": "865f7d85898d065d073ca794f0e620bc2c7cbf4e7e3d10b7c0e537325d1de2dc",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_3803847_r176692643.json": "7d3e66865c0dde23c647eed8699af47e6cac89d91ece32f3c30859a9467ffcd3",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_4109299_r175423484.json": "4a5a95b6385a7702b21c0c4017bf2d096fa8b1ae5aa51bca7e903935d44eb445",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_42948_r176703337.json": "4c2cc3002d8691a3d938d47c715b793fe7df1a6a2933d21e7a87522c12ebf658",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_4339788_r176559316.json": "0f26b01b163fb3de3d02978c23948d12372af9ade1f615bea4e7d54a710addd0",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_4755825_r175726570.json": "6d2508999a1bbe0d5c08220cfddb991b9ae2346d2b8b345578616599d4132be4",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_4791163_r176692646.json": "5a94d9221fdb0a7deb250446b3094d5d85fe0383f286644b47fe427d1d216b03",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_4797540_r175343762.json": "bbe4dc443dc05d7b2b117c79bd5eee028224bb65bd2520a6dcd57ef21b48b543",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_480206_r175395791.json": "00991721b5aff583b8d42827974c3128d9c67c6960fc1e1d98abb0793415b45a",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_5114795_r175350592.json": "32e98972b70ad42bf75453a8e835fd300a0fe3f60c29bce59478f182079fd7db",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_532286_r167155351.json": "dc9c49c8147020290c5a063e768f2d252ccfe6311b01ca1ac5a73ae6313f0a57",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_5638534_r176745282.json": "78acd12bbcd898079317bda7aceb133647d33e5a2068e2d31ea257b46f085629",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_5939067_r147007211.json": "da83f0b7b5a6a980f092852fef9b88f2391e9f9d2192d2ca0479b5471af3aa4d",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_680006_r175802626.json": "996ddb2949cef2f5c24a4ab0396123146b0f46c03e3be0731fff2b20e97934c0",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_91615_r176787229.json": "741fe99a95a4d87fe95d9898ab4dbf770ff1706bf4af133d5e0186605a6f9d53",
+    "data/experiments/fuentes_catalogo/json/wikipedia_es/wiki_es_9323134_r175775226.json": "788e6c53c6a066f453e72d63d87ff32b511646c74404640559cfb9e079035ad1"
+  },
+  "output_sha256": "21a2a0fbc06cb900db7671aae9eca65731f752953baf1c4cb58d485e491b9b0b"
+}

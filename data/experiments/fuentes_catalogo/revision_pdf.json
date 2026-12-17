@@ -1,0 +1,618 @@
+[
+  {
+    "document": "ECB Occasional Paper No 109 (2010)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/d95b898ffc79c2d25e7f.pdf",
+    "page": 81,
+    "words": 0,
+    "ink_fraction": 0.8499532577327968,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_50db7835b55ddb4ce61c753f_p81.png",
+    "manual_review": "contraportada"
+  },
+  {
+    "document": "The mutating euro area crisis: is the balance between sceptics and advocates shifting? (ECB OP 144)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/fcf9978cce2aa9d9fb4f.pdf",
+    "page": 44,
+    "words": 0,
+    "ink_fraction": 0.8496159004999391,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_6ce6089eeaa0fb1ddc11afeb_p44.png"
+  },
+  {
+    "document": "BIS 17th Annual Report (1946-1947)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/a10214e5d9177a04cc59.pdf",
+    "page": 173,
+    "words": 1,
+    "ink_fraction": 0.00294050473906589,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_e03ec2f1474cdc83d8c8e3d0_p173.png"
+  },
+  {
+    "document": "BIS 44th Annual Report (1973-1974)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/67afde5021adcd5a2166.pdf",
+    "page": 207,
+    "words": 11,
+    "ink_fraction": 0.005991015507591327,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_30201ed3edb255443e13a9d4_p207.png"
+  },
+  {
+    "document": "BIS 58th Annual Report (1987-1988)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/2a30df8a438982e1825d.pdf",
+    "page": 223,
+    "words": 13,
+    "ink_fraction": 0.0038779459030594482,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_d9e29ffdc32c34dc433b294a_p223.png"
+  },
+  {
+    "document": "BIS Fourth Annual Report (1933-1934)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/a0e56207a7a14f2f19ee.pdf",
+    "page": 55,
+    "words": 7,
+    "ink_fraction": 0.002327357210745648,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_af5bdb3c1672f811f665a9a0_p55.png"
+  },
+  {
+    "document": "BIS Seventh Annual Report (1936-1937)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/9bf125b752d1ad27c362.pdf",
+    "page": 110,
+    "words": 7,
+    "ink_fraction": 0.0032341473759767694,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_3b7e85efc9a80286e4044003_p110.png"
+  },
+  {
+    "document": "BIS Third Annual Report (1932-1933)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/1955eb5d8399b3d1dbf7.pdf",
+    "page": 43,
+    "words": 7,
+    "ink_fraction": 0.0023491410952870355,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_9108b8781218a2534ee46710_p43.png"
+  },
+  {
+    "document": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5de49196b293e38f4f6c.pdf",
+    "page": 3,
+    "words": 4,
+    "ink_fraction": 0.018022215750717642,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_d29b62c4721f11da5b5b5093_p3.png"
+  },
+  {
+    "document": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5de49196b293e38f4f6c.pdf",
+    "page": 4,
+    "words": 12,
+    "ink_fraction": 0.021167366975912136,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_d29b62c4721f11da5b5b5093_p4.png"
+  },
+  {
+    "document": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5de49196b293e38f4f6c.pdf",
+    "page": 159,
+    "words": 1,
+    "ink_fraction": 0.11374963597786746,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_d29b62c4721f11da5b5b5093_p159.png",
+    "manual_review": "grafico_no_recuperado_como_texto"
+  },
+  {
+    "document": "The East Asian Miracle: Economic Growth and Public Policy (World Bank Policy Research Report)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5de49196b293e38f4f6c.pdf",
+    "page": 402,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2011, cap. 6: La evolución financiera en España",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/6ee30564db20e50ed0cd.pdf",
+    "page": 22,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 1,
+    "words": 3,
+    "ink_fraction": 0.995447709628907,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_bc188ecc2fb1c51edca254da_p1.png"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 2,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 3,
+    "words": 3,
+    "ink_fraction": 0.001520139820347112,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_bc188ecc2fb1c51edca254da_p3.png"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 4,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 8,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 60,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 84,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 102,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 156,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 230,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 232,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 268,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 272,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 273,
+    "words": 10,
+    "ink_fraction": 0.002272080640572288,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_bc188ecc2fb1c51edca254da_p273.png"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 274,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe Anual 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/5599b88c70f9e56c667f.pdf",
+    "page": 278,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 1,
+    "words": 5,
+    "ink_fraction": 0.9997114173068326,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_5abcf37365340c0ca77a0bb2_p1.png"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 2,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 3,
+    "words": 6,
+    "ink_fraction": 0.0015648498150632037,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_5abcf37365340c0ca77a0bb2_p3.png"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 4,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 5,
+    "words": 6,
+    "ink_fraction": 0.0024102751696947525,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_5abcf37365340c0ca77a0bb2_p5.png"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 10,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 38,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "Banco de España, Informe de Estabilidad Financiera, noviembre 2012",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/60f81ce018bde59b69ab.pdf",
+    "page": 46,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "El problema de la deuda: gestación, desarrollo, crisis y perspectivas",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/4456098f97a262d7e837.pdf",
+    "page": 2,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "El problema de la deuda: gestación, desarrollo, crisis y perspectivas",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/4456098f97a262d7e837.pdf",
+    "page": 60,
+    "words": 0,
+    "ink_fraction": 8.805142203046579e-06,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "El proceso de ajuste en América Latina 1981-1986",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/c87c326197be43c9c311.pdf",
+    "page": 2,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "El proceso de ajuste en América Latina 1981-1986",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/c87c326197be43c9c311.pdf",
+    "page": 4,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "El proceso de ajuste en América Latina 1981-1986",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/c87c326197be43c9c311.pdf",
+    "page": 76,
+    "words": 14,
+    "ink_fraction": 0.05894631376805544,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_6c83d39f1e83c865f801a286_p76.png",
+    "manual_review": "grafico_no_recuperado_como_texto"
+  },
+  {
+    "document": "El proceso de ajuste en América Latina 1981-1986",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/c87c326197be43c9c311.pdf",
+    "page": 79,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "El proceso de ajuste en América Latina 1981-1986",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/c87c326197be43c9c311.pdf",
+    "page": 80,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/fc233d69a6457efa7380.pdf",
+    "page": 9,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/fc233d69a6457efa7380.pdf",
+    "page": 53,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La crisis latinoamericana de la deuda desde la perspectiva histórica",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/fc233d69a6457efa7380.pdf",
+    "page": 156,
+    "words": 1,
+    "ink_fraction": 0.0008295840121971271,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_9a820589414343a7e1843cff_p156.png"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 2,
+    "words": 0,
+    "ink_fraction": 2.94000294000294e-05,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 3,
+    "words": 12,
+    "ink_fraction": 0.008950208950208951,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_fe6cadd24e76c14e2c2ac580_p3.png"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 4,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 8,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 38,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 58,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 80,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 88,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 90,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "La evolución del problema de la deuda externa en América Latina y el Caribe (Estudios e Informes de la CEPAL 72)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/ca6a96059ad219d1201e.pdf",
+    "page": 91,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "CNE: Resolución del conflicto de acceso a la red de transporte C.A.T.R. 2/2001 (Enron España Energía frente a Enagás)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/e4bc5d7de0fc350e2e4e.pdf",
+    "page": 46,
+    "words": 3,
+    "ink_fraction": 0.0011218144128764785,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_53a20d1823e4bfca1a104374_p46.png"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 1,
+    "words": 9,
+    "ink_fraction": 0.9680174912289622,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_8286598f064c230e0c163830_p1.png"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 2,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 3,
+    "words": 12,
+    "ink_fraction": 0.016375816375816376,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_8286598f064c230e0c163830_p3.png"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 58,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 84,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 112,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 151,
+    "words": 2,
+    "ink_fraction": 0.0024024024024024023,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_8286598f064c230e0c163830_p151.png"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 185,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 187,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2009",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/98172bb9500a0b85ac57.pdf",
+    "page": 188,
+    "words": 12,
+    "ink_fraction": 0.011848211848211849,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_8286598f064c230e0c163830_p188.png"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2010",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/19be17a6301564c29295.pdf",
+    "page": 1,
+    "words": 0,
+    "ink_fraction": 0.9624939624939625,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_2f1231325f12b0f20da4c573_p1.png",
+    "manual_review": "portada_sin_texto_extraible"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2010",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/19be17a6301564c29295.pdf",
+    "page": 2,
+    "words": 12,
+    "ink_fraction": 0.016245616245616247,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_2f1231325f12b0f20da4c573_p2.png"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2010",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/19be17a6301564c29295.pdf",
+    "page": 97,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  },
+  {
+    "document": "World Economic Situation and Prospects 2010",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/19be17a6301564c29295.pdf",
+    "page": 168,
+    "words": 2,
+    "ink_fraction": 0.007904407904407905,
+    "status": "poco_texto_revisar",
+    "preview": "data\\experiments\\fuentes_catalogo\\revision_pdf\\catalog_2f1231325f12b0f20da4c573_p168.png"
+  },
+  {
+    "document": "El gobierno corporativo de entidades emisoras de valores cotizados en mercados oficiales. Un resumen del informe anual del ejercicio 2004 (Estabilidad Financiera n.º 10)",
+    "pdf": "data/experiments/fuentes_catalogo/raw/pdf/cd87ac22a2c7599dcb41.pdf",
+    "page": 2,
+    "words": 0,
+    "ink_fraction": 0.0,
+    "status": "vacia_visual"
+  }
+]

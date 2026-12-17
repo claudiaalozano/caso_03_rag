@@ -1,0 +1,140 @@
+{
+  "document_id": "wiki_en_25158979_r1379244919",
+  "document": "London Gold Pool",
+  "title": "London Gold Pool",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/924c83de607edca12c95.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/London_Gold_Pool",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1379244919",
+  "revision_id": 1379244919,
+  "revision_timestamp": "2026-10-08T20:41:57Z",
+  "page_id": 25158979,
+  "downloaded_at_utc": "2026-12-17T15:39:06.322714+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "afadd43342db30cc78477cdbcf52d5aa2373ea17dccda071df96e970251a1380",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "London Gold Pool",
+    "url": "https://en.wikipedia.org/wiki/London_Gold_Pool",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:17",
+    "archivo_local": "data/documentos/wikipedia_en/london-gold-pool.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/London_Gold_Pool"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The London Gold Pool was the pooling of gold reserves by a group of eight central banks in the United States and seven European countries that agreed on 1 November 1961 to cooperate in maintaining the Bretton Woods System of fixed-rate convertible currencies and defending a gold price of US$35 per troy ounce by interventions in the London gold market.\nThe central banks coordinated concerted methods of gold sales to balance spikes in the market price of gold as determined by the London morning gold fixing while buying gold on price weaknesses. The United States provided 50% of the required gold supply for sale. The price controls were successful for six years until the system became unworkable. The pegged price of gold was too low, and after runs on gold, the British pound, and the US dollar occurred, France decided to withdraw from the pool. The London Gold Pool collapsed in March 1968.\nThe London Gold Pool controls were followed with an effort to suppress the gold price with a two-tier system of official exchange and open market transactions, but this gold window collapsed in 1971 with the Nixon Shock, and resulted in the onset of the gold bull market which saw the price of gold appreciate rapidly to US$850 in 1980.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s1",
+      "section_index": 1,
+      "section_title": "Gold price regulation",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Gold price regulation ==\n",
+      "text": "In July 1944, before the conclusion of World War II, delegates from the 44 allied nations gathered in Bretton Woods, New Hampshire, United States, to reestablish and regulate the international financial systems. The meeting resulted in the founding of the International Monetary Fund (IMF) and the International Bank for Reconstruction and Development (IBRD), and was followed by other post-war reconstruction efforts, such as establishing the General Agreement on Tariffs and Trade (GATT). The IMF was charged with the maintenance of a system of international currency exchange rates which became known as the Bretton Woods system.\nForeign exchange market rates were fixed, but adjustments were allowed when necessary. Currencies were required to be convertible. For this purpose, all currencies had to be backed by either physical gold reserves, or a currency convertible into gold. The United States dollar was recognized as the world's reserve currency, as the anchor currency of the system. The price of one troy ounce of gold was pegged to US$35.\nThis agreement did not affect the independent global or regional markets in which gold was traded as a precious metal commodity. There was still an open gold market. For the Bretton Woods system to remain effective, the fix of the dollar to gold would have to be adjustable, or the free market price of gold would have to be maintained near the $35 official foreign exchange price. The larger the gap, known as the gold window, between free market gold price and the foreign exchange rate, the more tempting it was for nations to deal with internal economic crises by buying gold at the Bretton Woods price and selling it in the gold markets.\nThe Bretton Woods system was challenged by several crises. As the economic post-war upswing proceeded, international trade and foreign exchange reserves rose, while the gold supply increased only marginally. In the recessions of the 1950s, the US had to convert vast amounts of gold, and the Bretton Woods system suffered increasing breakdowns due to US payment imbalances.\nAfter oil import quotas and restrictions on trade outflows were insufficient, by 1960, targeted efforts began to maintain the Bretton Woods system and to enforce the US$35 per ounce gold valuation. Late in 1960, amidst US presidential election debates, panic buying of gold led to a surge in price to over US$40 per oz, resulting in agreements between the US Federal Reserve and the Bank of England to stabilize the price by allocating for sale substantial gold supplies held by the Bank of England. The United States sought means of ending the drain on its gold reserves.\nIn November 1961, eight nations agreed on a system of regulating the price of gold and defending the $35/oz price through measures of targeted selling and buying of gold on the world markets. For this purpose each nation provided a contribution of the precious metal into the London Gold Pool, led by the United States pledging to match all other contributions on a one-to-one basis, and thus contributing 50% of the pool.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s2",
+      "section_index": 2,
+      "section_title": "Member contributions",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Member contributions ==\n",
+      "text": "The members of the London Gold Pool and their initial gold contributions in tonnes (and USD equivalents) to the gold pool were:\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s3",
+      "section_index": 3,
+      "section_title": "Collapse",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Collapse ==\n",
+      "text": "By 1965 the pool was increasingly unable to balance the outflow of gold reserves with buybacks. Excessive inflation of the US money supply, in part to fund the Vietnam War, led to the US no longer being able to redeem foreign-held dollars into gold, as the world's gold reserves had not grown in relation, and the payment deficit had grown to US$3 billion. Thus, the London Gold Pool came under increased pressures of failure, causing France to announce in June 1967 a withdrawal from the agreements and moving large amounts of gold from New York to Paris.\nThe 1967 devaluation of the British currency, followed by another run on gold and an attack on the pound sterling, was one of the final triggers for the collapse of the pooling arrangements. By spring 1968, \"the international financial system was moving toward a crisis more dangerous than any since 1931.\"\nDespite policy support and market efforts by the United States, the 1967 attack on the British pound and a run on gold forced the British government to devalue the pound on 18 November 1967, by 14.3%. Further protective measures in the US tried to avert a continued run on gold and attacks on the US dollar. On 14 March 1968, a Thursday evening, the United States requested of the British government that the London gold markets be closed the following day to combat the heavy demand for gold. The ad-hoc declaration of the same Friday (March 15) as a bank holiday in England by the Queen upon petition of the House of Commons, and a conference scheduled for the weekend in Washington, were deemed to address the needs of the international monetary situation in order to reach a decision with regards to future gold policy. The events of the weekend led the Congress of the United States to repeal the requirement for a gold reserve to back  the US currency as of Monday, March 18, 1968. The London gold market stayed closed for two weeks, while markets in other countries continued trading with increasing gold prices. These events brought the London Gold Pool to an end.\nAs a reaction to the temporary closure of the London gold market in March 1968 and the resulting instability of the gold markets and the international financial system in general, Swiss banks acted immediately to minimize the effects on the Swiss banking system and its currency by establishing a gold trading organization, the Zürich Gold Pool, which helped in establishing Zürich as a major trading location for gold.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s4",
+      "section_index": 4,
+      "section_title": "Gold window",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Gold window ==\n",
+      "text": "\nThe collapse of the gold pool forced an official policy of maintaining a two-tiered market system of stipulating an official exchange standard of US$35, while also allowing open market transactions for the metal. Although the gold pool members refused to trade gold with private persons, and the United States pledged to suspend gold sales to governments that traded in the private markets, this created an open opportunity for some market participants to exploit the gold window by converting currency reserves into gold and selling the metal in the gold markets at higher rates.\nAmidst accelerating inflation in the United States, this unsustainable situation collapsed in May 1971, when West Germany was the first to withdraw support for the dollar and officially abandon the Bretton Woods accords, fueling a quick decline in the value of the dollar. Under pressure from currency speculation, Switzerland declared secession in August with $50 million in gold purchases, and France followed suit at the rate of $191 million. This brought the US gold reserves to their lowest level since 1938.\nThe United States, under President Richard Nixon, reacted strongly to end an inflationary spiral, and unilaterally, without consultation with international leaders, abolished the direct convertibility of the United States dollar into gold in a series of measures known as the Nixon Shock.\nThe events of 1971 ignited the onset of a gold growing market culminating in a price peak of US$850 in January 1980.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s5",
+      "section_index": 5,
+      "section_title": "See also",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== See also ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s6",
+      "section_index": 6,
+      "section_title": "Notes",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Notes ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s7",
+      "section_index": 7,
+      "section_title": "Further reading",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Further reading ==\n",
+      "text": "Bordo, M., Monnet, E., & Naef, A. (2019). The Gold Pool (1961–1968) and the Fall of the Bretton Woods System: Lessons for Central Bank Cooperation. The Journal of Economic History, 79(4), 1027–1059.\nThe Gold Battles Within the Cold War (PDF) by Francis J. Gavin (2002)\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s8",
+      "section_index": 8,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==\n",
+      "text": "\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_25158979_r1379244919_s9",
+      "section_index": 9,
+      "section_title": "External links",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== External links ==\n",
+      "text": "Federal Reserve System - Monetary Policy\nWhat is The Gold Standard? University of Iowa Center for International Finance and Development\nInternational Financial Stability (PDF) by Michael Dooley, PhD, David Folkerts-Landau and Peter Garber, Deutsche Bank (October 2005)\nHL Deb 21 November 1967 vol 286 cc904-1036, Devaluation of the Sterling, House of Commons Lords Sitting"
+    }
+  ],
+  "total_sections": 10,
+  "characters": 9224,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

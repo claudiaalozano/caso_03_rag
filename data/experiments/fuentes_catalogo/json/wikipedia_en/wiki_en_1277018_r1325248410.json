@@ -1,0 +1,90 @@
+{
+  "document_id": "wiki_en_1277018_r1325248410",
+  "document": "Louvre Accord",
+  "title": "Louvre Accord",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/8ba54da1d6f3542b62d1.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Louvre_Accord",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1325248410",
+  "revision_id": 1325248410,
+  "revision_timestamp": "2025-12-02T00:30:01Z",
+  "page_id": 1277018,
+  "downloaded_at_utc": "2026-12-17T15:39:09.922133+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "13420c78876c646d7bdeef1259ebe7e999b01425b098674367d46dcbb0a92403",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Louvre Accord",
+    "url": "https://en.wikipedia.org/wiki/Louvre_Accord",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:49",
+    "archivo_local": "data/documentos/wikipedia_en/louvre-accord.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Louvre_Accord"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_1277018_r1325248410_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The Louvre Accord (formally, the Statement of the G6 Finance Ministers and Central Bank Governors) was an agreement, signed on February 22, 1987, in Paris, that aimed to stabilize international currency markets and halt the continued decline of the US dollar after 1985 following the Plaza Accord. It was considered, from a relational international contract viewpoint, as a rational compromise solution between two ideal-type extremes of international monetary regimes: the perfectly flexible and the perfectly fixed exchange rates.\nThe agreement was signed by Canada, France, West Germany, Japan, the United Kingdom, and the United States. The Italian government was invited to sign the agreement but declined.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1277018_r1325248410_s1",
+      "section_index": 1,
+      "section_title": "Background",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Background ==\n",
+      "text": "A precursor to the Louvre Accord was the Plaza Accord, which was agreed upon during the G7 Minister of Finance meeting held in New York in 1985 and aimed to depreciate the US dollar relative to the Japanese yen and German Deutsche Mark. The United States had a trade deficit while Japan and a few European countries were experiencing a trade surplus along with negative GDP growth. The then U.S. Treasury Secretary James Baker attempted to address the imbalance by encouraging its trade partners to stimulate their economies so they can purchase more from it. He maintained that if these partners did not grow, he would allow the dollar's continued depreciation.\nAfter the Plaza Accord, the dollar depreciated, reaching an exchange rate of ¥150 per US$1 in 1987. By this time, the nominal dollar exchange rate against other currencies had fallen more than 25%. The ministers of the G7 nations gathered at the French finance ministry, then located inside the Louvre Palace in Paris, to minimize this decline and stabilize it around the prevailing levels. The Louvre Accord may have helped prevent a recession because it stopped the US dollar from decreasing further in relation to other currencies.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1277018_r1325248410_s2",
+      "section_index": 2,
+      "section_title": "Provisions",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Provisions ==\n",
+      "text": "France agreed to reduce its budget deficits by 1% of GDP and cut taxes by the same amount for corporations and individuals. Japan would reduce its trade surplus and cut interest rates. The United Kingdom would reduce public expenditures and reduce taxes. Germany, the real object of this agreement because of its leading economic position in Europe, would reduce public spending, cut taxes for individuals and corporations, and keep interest rates low. The United States would reduce its fiscal 1988 deficit to 2.3% of GDP from an estimated 3.9% in 1987, reduce government spending by 1% in 1988 and keep interest rates low.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1277018_r1325248410_s3",
+      "section_index": 3,
+      "section_title": "Impact",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Impact ==\n",
+      "text": "\nThe US dollar continued to weaken in 1987 against the Deutsche Mark and other major currencies, reaching a low of 1.57 marks per dollar and 121 yen per dollar in early 1988. The dollar then strengthened over the next 18 months, reaching over 2.04 marks per dollar and 160 yen per dollar, in tandem with the Federal Reserve raising interest rates aggressively, from 6.50% to 9.75%.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_1277018_r1325248410_s4",
+      "section_index": 4,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==",
+      "text": ""
+    }
+  ],
+  "total_sections": 5,
+  "characters": 2988,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

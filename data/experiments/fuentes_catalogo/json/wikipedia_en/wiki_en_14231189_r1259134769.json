@@ -1,0 +1,70 @@
+{
+  "document_id": "wiki_en_14231189_r1259134769",
+  "document": "Snake in the tunnel",
+  "title": "Snake in the tunnel",
+  "source": "Wikipedia (en)",
+  "document_path": "data/experiments/fuentes_catalogo/raw/wikipedia_en/9e54eec7c9bf68496150.txt",
+  "language": "en",
+  "url": "https://en.wikipedia.org/wiki/Snake_in_the_tunnel",
+  "resolved_url": null,
+  "permanent_url": "https://en.wikipedia.org/w/index.php?oldid=1259134769",
+  "revision_id": 1259134769,
+  "revision_timestamp": "2024-11-23T15:30:38Z",
+  "page_id": 14231189,
+  "downloaded_at_utc": "2026-12-17T15:43:07.785423+00:00",
+  "publication_date_reported": null,
+  "license": "CC BY-SA, véanse las condiciones en Wikipedia",
+  "content_sha256": "315308ee332aed9452fbd7818ac1bd6f7ef2765a413935bc37e4f1dd56365ed0",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Snake in the tunnel",
+    "url": "https://en.wikipedia.org/wiki/Snake_in_the_tunnel",
+    "editor": "Wikipedia (en)",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:28:26",
+    "archivo_local": "data/documentos/wikipedia_en/snake-in-the-tunnel.txt",
+    "grupo": "wikipedia_en",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://en.wikipedia.org/wiki/Snake_in_the_tunnel"
+  },
+  "document_type": "wikipedia",
+  "sections": [
+    {
+      "section_id": "wiki_wiki_en_14231189_r1259134769_s0",
+      "section_index": 0,
+      "section_title": null,
+      "section_level": 0,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "",
+      "text": "The snake in the tunnel was a system of European monetary cooperation in the 1970s which aimed at limiting fluctuations between different European currencies. It was the first attempt at European monetary cooperation. It attempted to create a single currency band for the European Economic Community (EEC), essentially pegging all the EEC currencies to one another.\nThe metaphorical name is explained in a European Parliament briefing:\n\nOn 24 April 1972, EEC central-bank governors concluded the 'Basel Agreement', creating a mechanism called the ‘Snake in the tunnel’. Under this mechanism, Member States' currencies could fluctuate (like a snake) within narrow limits against the dollar (the tunnel) and central banks could buy and sell European currencies, provided that they remained within the fluctuation margin of 2.25%.\nThe Werner Report has a graph that resembles a snake in a tunnel on p.43, but does not use that expression.\nThe \"tunnel\" collapsed in 1973 when the US dollar floated freely. The \"snake\" proved unsustainable, with several currencies leaving and in some cases rejoining; the French franc left in 1974, rejoined, and left again in 1976 despite appreciating against the US dollar.  By 1977, it had become a Deutsche Mark zone with just the Belgian and Luxembourg franc, the Dutch guilder and the Danish krone tracking it. The Werner plan was abandoned. The European Monetary System followed the \"snake\" as a system for monetary coordination in the EEC.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_14231189_r1259134769_s1",
+      "section_index": 1,
+      "section_title": "Background and implementation",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== Background and implementation ==\n",
+      "text": "Pierre Werner presented a report on economic and monetary union to the EEC on 8 October 1970. The first of three recommended steps involved the coordination of economic policies and a reduction in fluctuations between European currencies.\nWith the failure of the Bretton Woods system with the Nixon shock in 1971, the Smithsonian Agreement set bands of ±2.25% for currencies to move relative to their central rate against the US dollar.  This provided a tunnel within which European currencies could trade.  However, it implied much larger bands in which they could move against each other: for example if currency A started at the bottom of its band it could appreciate by 2.25% against the dollar, while if currency B started at the top of its band it could depreciate by 2.25% against the dollar.\nIf both happened simultaneously, then currency A would appreciate by 4.5% (of their central rate) against currency B. This was seen as excessive, and the Basel agreement in 1972 between the six existing EEC members and three about to join established a snake in the tunnel with bilateral margins between their currencies limited to 1.125%, implying a maximum change between any two currencies of 2.25%, and with all the currencies tending to move together against the dollar. This agreement also led to the formal end of the Sterling Area.\nAccording to Barry Eichengreen, the snake was troubled by economic shocks (such as the 1973 oil crisis and commodity market disruptions), which had asymmetric implications for different European countries, leading to greater unemployment in some countries than others. As a consequence, some European countries were pressured to respond in expansionary ways. Officials in different European countries also had different views as to the correct response to economic difficulties, with some preferring to maintain price stability while others preferred expansionary monetary initiatives. These differences, coupled with a lack of political integration in Europe, made it difficult for national governments to cede power to a common European monetary policy.\n\n\n"
+    },
+    {
+      "section_id": "wiki_wiki_en_14231189_r1259134769_s2",
+      "section_index": 2,
+      "section_title": "References",
+      "section_level": 2,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "== References ==",
+      "text": ""
+    }
+  ],
+  "total_sections": 3,
+  "characters": 3629,
+  "heading_format": "wiki",
+  "extraction_warnings": []
+}

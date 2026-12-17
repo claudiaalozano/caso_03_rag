@@ -1,0 +1,91 @@
+{
+  "document_id": "catalog_61308a3595757267c82049a5",
+  "document": "Roosevelt's Gold Program",
+  "title": "Roosevelt's Gold Program",
+  "source": "federalreservehistory.org",
+  "document_path": "data/experiments/fuentes_catalogo/raw/web_federalreservehistory/a6defc78a301579b70bc.html",
+  "language": "en",
+  "url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+  "resolved_url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+  "permanent_url": null,
+  "revision_id": null,
+  "revision_timestamp": null,
+  "page_id": null,
+  "downloaded_at_utc": "2026-12-17T15:53:07.509585+00:00",
+  "publication_date_reported": null,
+  "license": null,
+  "content_sha256": "61308a3595757267c82049a53b28452a04b60d0c98bb54ba8d71a0e777d2aa7a",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Roosevelt's Gold Program",
+    "url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+    "editor": "federalreservehistory.org",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:31:26",
+    "archivo_local": "data/documentos/web_federalreservehistory/essays-roosevelts-gold-program.txt",
+    "grupo": "web_federalreservehistory",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://www.federalreservehistory.org/essays/roosevelts-gold-program"
+  },
+  "document_type": "html",
+  "sections": [
+    {
+      "section_id": "catalog_61308a3595757267c82049a5_s0",
+      "section_index": 0,
+      "section_title": "Roosevelt's Gold Program",
+      "section_level": 1,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "Roosevelt's Gold Program\n\n",
+      "text": "1933\n\nThe Roosevelt administration's policies in 1933-34 regarding gold and dollars were both controversial and consequential.\n\nRoy A. Young of the Boston Fed tells the Senate banking committee on January 19, 1933 that President Roosevelts gold plan would be helpful in reaching currency stabilization. (Photo: Associated Press)\n\nby Gary Richardson, Alejandro Komai, and Michael Gou\n\nThe Roosevelt administration's policies regarding gold and dollars were controversial and consequential.\n\nThe United States had been on a de facto gold standard since the 1830s and de jure gold standard since 1900. In 1913 the gold standard was built into the framework of the Federal Reserve. The law required the Federal Reserve to hold gold equal to 40 percent of the value of the currency it issued (technically termed the Federal Reserve Note but colloquially called the dollar) and to convert those dollars into gold at a fixed price of $20.67 per ounce of pure gold.\n\nThe Federal Reserve typically held more than enough gold to back the currency it had issued. Bankers called the excess \"free gold.\" The Federal Reserve needed a stock of free gold sufficient to satisfy redemption requests that might occur in the near future. The Federal Reserve could increase the stock of free gold by increasing interest rates, which encouraged Americans to deposit in banks and encouraged foreigners to invest in the United States, shifting gold from the pockets of the public (both here and abroad) to the vaults of Federal Reserve district and member banks. Conversely, when the Federal Reserve lowered interest rates, gold would flow from its coffers into the hands of the public both at home and overseas.\n\nDuring the financial crisis of 1933 that culminated in the banking holiday in March 1933, large quantities of gold flowed out from the Federal Reserve. Some of this outflow went to individuals and firms in the United States. This domestic drain occurred because individuals and firms preferred holding metallic gold to bank deposits or paper currency. Some of the gold flowed to foreign nations. This external drain occurred because foreign investors feared a devaluation of the dollar. Together, the internal and external drains consumed the Federal Reserve's free gold. In March 1933, when the Federal Reserve Bank of New York could no longer honor its commitment to convert currency to gold, President Franklin Roosevelt declared a national banking holiday.\n\nChart 1: Price level, 1925 to 1940. Data plotted as a curve. Units are price level series scaled so that the average value for 1926 equals 100. The series peaks in September 1929 before falling to a low in March 1933. The series then rises toward its 1926 level but does not reach its level until 1944. There are three vertical lines: The first indicates the Emergency Banking Act passed on March 8, 1933; the second indicates the Gold Reserve Act of January 4, 1934; the third indicates the beginning of the 1937 recession. Minor tick marks indicate January of each year. (Data from FRED, https://fred.stlouisfed.org; graph created by: Sam Marshall, Federal Reserve Bank of Richmond)\n\nThe Roosevelt administration's policies regarding gold responded to this crisis. The policies unfolded through three phases.\n\nDuring the first phase, in the spring and summer of 1933, the Roosevelt administration suspended the gold standard.\n\nIn March 1933, the Emergency Banking Act gave the president the power to control international and domestic gold movements. It also gave the secretary of the treasury the power to compel surrender of gold coins and certificates. The administration waited before employing these powers, in hope that the situation would correct itself, but gold outflows continued.\n\nOn April 20, President Roosevelt issued a proclamation that formally suspended the gold standard. The proclamation prohibited exports of gold and prohibited the Treasury and financial institutions from converting currency and deposits into gold coins and ingots. The actions halted gold outflows.\n\nIn May 1933, the administration once again weakened links to gold. The Thomas amendment to the Agricultural Relief Act gave to the president the power to reduce the gold content of the dollar by as much as 50 percent. The president also received the power to back the dollar with silver, rather than gold, or with both silver and gold, at silver prices determined by the administration.\n\nOn June 5, a congressional resolution abrogated gold clauses in all contracts, both government and private. Gold clauses guaranteed that contracts would be repaid in gold or in gold's monetary equivalent, at the value set in 1900. A series of cases in the United States Supreme Court upheld the constitutionality of these actions.1\n\nTogether, these measures weakened the dollar's link to gold. The dollar nominally retained its value, but the Department of the Treasury would not exchange dollars for gold and forbade the Federal Reserve from doing so. The administration could, at any time, change the dollar's value or begin backing the dollar with silver. In the future, the government might (or might not) allow the conversion of paper dollars into gold (or silver or both) at some price that the government would announce at some point in the future. To ordinary men and women, in other words, the dollar's value in terms of gold (and other goods) was uncertain.\n\nThe second phase of the Roosevelt administration's gold policy began in October 1933 with the inauguration of the gold purchase plan.\n\nThis phase involved the deliberate devaluation of the dollar. The government did this by authorizing the Reconstruction Finance Corporation to buy gold at increasing prices. These purchases raised gold's value in terms of dollars, conversely lowering the dollar's value in terms of gold and in terms of foreign currencies, whose value in gold remained pegged at old prices.\n\nThe goal of these programs was to raise American prices of commodities like wheat and cotton, returning them to the level of 1926, before the beginning of the contraction. This reflation would counteract the deflation that had dragged the economy into the abyss. The reflation would relieve debtors, resuscitate banks, and revive businesses. The reflation would lower prices of American goods abroad, encouraging exports, and raise prices of foreign goods in the US, discouraging imports.\n\nThe third phase began in January 1934, with the Gold Reserve Act and a return to stability. The new stability solidified the emergency measures enacted in 1933, resurrected the gold standard, and re-established financial links between America and the rest of the world.\n\nAt the time, the Roosevelt administration's gold policies were controversial. Critics asserted that they were \"completely immoral\" and \"a flagrant violation of the solemn promises made in the Gold Standard Act of 1900\" and promises made to purchasers of Liberty and Victory Loans during World War I (Angell 1934, 492). Critics claimed these policies set the stage for an inflation of supply of credit and currency, which would trigger a speculative boom bigger than ever before and eventually end in a disastrous depression (Bullock 1934, 44). Critics claimed that these policies delayed economic recovery by frightening and confusing consumers and businessmen.\n\nEconomic historians have come to a different conclusion. Scholars believe Roosevelt's reflation accelerated America's recovery from the Great Depression. These scholars include Milton Friedman and Anna Schwartz (1963), who vigorously criticized Federal Reserve policies during the 1960s and 1970s, and Allan Meltzer (2003), a famous historian and prominent critic of Federal Reserve policies following the financial crisis of 2008. These scholars also include academics who work or have worked as policymakers in recent years such as Ben Bernanke (2013) and Christina Romer (1992). On this issue, seminal statistical analysis appears in an essay by Ehsan Choudhri and Levis Kochin (1980). Perhaps the most persuasive research belongs to Barry Eichengreen and Jeffrey Sachs (1985). Their essay demonstrated that economic recovery in the United States and in most of the world's leading industrial nations began at the time they suspended the gold standard and reflated their economies.\n\nHow did Roosevelt's gold policies affect the Federal Reserve? In this period, the president, Congress, and the Treasury directly controlled monetary policy. The Federal Reserve sat \"in the back seat\" and implemented policies dictated by the federal government, to quote the conclusion of Robert Hetzel, a senior economist at the Federal Reserve Bank of Richmond.\n\nLester Chandler, a noted academic economist and former deputy chairman of the board of directors of the Federal Reserve Bank of Philadelphia, describes the Federal Reserve System's internal debates on this issue. A few of the leaders of the Federal Reserve supported the administration's gold policies. Many of the leaders opposed these plans. Officers and directors of the Federal Reserve Bank of New York, which was designated agent for implementing the gold purchase program, \"debated whether they could ethically implement a policy which they considered to be wholly unsound. However, they agreed to do so on the understanding that they were acting solely as a fiscal agent for the Treasury, and that the latter took full responsibility for decisions and actions\" (Chandler 1971, 289).\n\nThe opinions of the leaders of the Federal Reserve System have changed dramatically on this issue, as Ben Bernanke makes clear in his recent speeches and writings on this topic (2013).\n\n"
+    },
+    {
+      "section_id": "catalog_61308a3595757267c82049a5_s1",
+      "section_index": 1,
+      "section_title": "Endnotes",
+      "section_level": 5,
+      "parent_section_id": "catalog_61308a3595757267c82049a5_s0",
+      "page": null,
+      "raw_heading": "Endnotes\n\n",
+      "text": "1 The Supreme Court cases included United States v. Bankers Trust Co, 294 U.S. 240 (1935); Nortz v. United States, 294 U.S. 317 (1935); and Perry v. United States, 294 U.S. 330 (1935).\n\n"
+    },
+    {
+      "section_id": "catalog_61308a3595757267c82049a5_s2",
+      "section_index": 2,
+      "section_title": "Bibliography",
+      "section_level": 5,
+      "parent_section_id": "catalog_61308a3595757267c82049a5_s0",
+      "page": null,
+      "raw_heading": "Bibliography\n\n",
+      "text": "Angell, James W. \"Gold, Banks, and the New Deal.\" Political Science Quarterly 49, no. 4 (December 1934): 481-505.\n\nBernanke, Ben. The Federal Reserve and the Financial Crisis. Princeton: Princeton University Press, 2013.\n\nBordo, Michael D. \"The Classical Gold Standard—Some Lessons for Today.\" Federal Reserve Bank of St. Louis Review 63, no. 5 (May 1981): 2-17.\n\nBullock, C. J. \"Devaluation.\" The Review of Economics and Statistics 16, no. 2 (February 15, 1934): 41-44.\n\nChandler, Lester V. American Monetary Policy, 1928-1941. New York: Harper and Row Publishers, 1971.\n\nChoudhri, Ehsan U and Levis A. Kochin. \"The Exchange Rate and the International Transmission of Business Cycle Disturbances: Some Evidence from the Great Depression,\" Journal of Money, Credit and Banking 12, no. 4, part 1 (November 1980): 565-74.\n\nEichengreen, Barry and Jeffrey Sachs. \"Exchange Rates and Economic Recovery in the 1930s.\" The Journal of Economic History, 45, no. 4 (December 1985): 925-46.\n\nFisher, Irving. \"Reflation and Stabilization.\" Annals of the American Academy of Political and Social Science 171 (January 1934).\n\nFriedman, Milton and Anna Schwartz. A Monetary History of the United States, 1867-1960. Princeton: Princeton University Press, 1963.\n\nHetzel, Robert. The Monetary Policy of the Federal Reserve: A History. Cambridge: Cambridge University Press, 2008.\n\nMeltzer, Allan. A History of the Federal Reserve: Volume 1, 1913 to 1951. Chicago: University of Chicago Press, 2003.\n\nRomer, Christina D. \"What Ended the Great Depression?\" The Journal of Economic History, 52, no. 4 (December 1992): 757-84.\n\nWritten as of November 22, 2013. See disclaimer and update policy.\n\n"
+    },
+    {
+      "section_id": "catalog_61308a3595757267c82049a5_s3",
+      "section_index": 3,
+      "section_title": "Related Essays",
+      "section_level": 2,
+      "parent_section_id": "catalog_61308a3595757267c82049a5_s0",
+      "page": null,
+      "raw_heading": "Related Essays\n\n",
+      "text": "The Great Depression\n\nEmergency Banking Act of 1933\n\nGold Reserve Act of 1934\n\nBank Holiday of 1933\n\n"
+    },
+    {
+      "section_id": "catalog_61308a3595757267c82049a5_s4",
+      "section_index": 4,
+      "section_title": "Related Links",
+      "section_level": 2,
+      "parent_section_id": "catalog_61308a3595757267c82049a5_s0",
+      "page": null,
+      "raw_heading": "Related Links\n\n",
+      "text": "FRASER: Executive Order Forbidding the Hoarding of Gold\n\nDownload PDF\n\nX\n\nfacebook\n\nemail\n\n"
+    }
+  ],
+  "total_sections": 5,
+  "text_sha256": "64d1d582aea13fe6d82f38336860f98c1fa1b95e5930ae751abb44574be03f54",
+  "characters": 11795,
+  "extraction_note": "Texto visible de main. Espacios normalizados. Se conserva el HTML original.",
+  "extraction_warnings": []
+}

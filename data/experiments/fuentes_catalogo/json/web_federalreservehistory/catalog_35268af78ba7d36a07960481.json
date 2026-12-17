@@ -1,0 +1,101 @@
+{
+  "document_id": "catalog_35268af78ba7d36a07960481",
+  "document": "Banking Act of 1933 (Glass-Steagall)",
+  "title": "Banking Act of 1933 (Glass-Steagall)",
+  "source": "federalreservehistory.org",
+  "document_path": "data/experiments/fuentes_catalogo/raw/web_federalreservehistory/0bbc00ae2c16be30cb82.html",
+  "language": "en",
+  "url": "https://www.federalreservehistory.org/essays/glass-steagall-act",
+  "resolved_url": "https://www.federalreservehistory.org/essays/glass-steagall-act",
+  "permanent_url": null,
+  "revision_id": null,
+  "revision_timestamp": null,
+  "page_id": null,
+  "downloaded_at_utc": "2026-12-17T15:53:01.684604+00:00",
+  "publication_date_reported": null,
+  "license": null,
+  "content_sha256": "35268af78ba7d36a079604816674a633888fa3ef96a67d72ebb729fd218540cb",
+  "page": null,
+  "original_catalog_record": {
+    "titulo": "Banking Act of 1933 (Glass-Steagall)",
+    "url": "https://www.federalreservehistory.org/essays/glass-steagall-act",
+    "editor": "federalreservehistory.org",
+    "idioma": "en",
+    "formato": "txt",
+    "fecha_descarga": "2026-12-08T18:31:27",
+    "archivo_local": "data/documentos/web_federalreservehistory/essays-glass-steagall-act.txt",
+    "grupo": "web_federalreservehistory",
+    "tipo": "documentos",
+    "estado": "pendiente",
+    "archivo_en_proyecto": null,
+    "clave": "https://www.federalreservehistory.org/essays/glass-steagall-act"
+  },
+  "document_type": "html",
+  "sections": [
+    {
+      "section_id": "catalog_35268af78ba7d36a07960481_s0",
+      "section_index": 0,
+      "section_title": "Banking Act of 1933 (Glass-Steagall)",
+      "section_level": 1,
+      "parent_section_id": null,
+      "page": null,
+      "raw_heading": "Banking Act of 1933 (Glass-Steagall)\n\n",
+      "text": "June 16, 1933\n\nThe Glass-Steagall Act effectively separated commercial banking from investment banking and created the Federal Deposit Insurance Corporation, among other things. It was one of the most widely debated legislative initiatives before being signed into law by President Franklin D. Roosevelt in June 1933.\n\nPresident Roosevelt signs the Glass-Steagall Act alongside the bill's co-sponsors, Senator Carter Glass and Representative Henry Steagall, and others. (Photo: Bettmann/Bettmann/Getty Images)\n\nby Julia Maues\n\nThe emergency legislation that was passed within days of President Franklin Roosevelt taking office in March 1933 was just the start of the process to restore confidence in the banking system. Congress saw the need for substantial reform of the banking system, which eventually came in the Banking Act of 1933, or the Glass-Steagall Act. The bill was designed \"to provide for the safer and more effective use of the assets of banks, to regulate interbank control, to prevent the undue diversion of funds into speculative operations, and for other purposes.\" The measure was sponsored by Sen. Carter Glass (D-VA) and Rep. Henry Steagall (D-AL). Glass, a former Treasury secretary, was the primary force behind the act. Steagall, then chairman of the House Banking and Currency Committee, agreed to support the act with Glass after an amendment was added to permit bank deposit insurance.1 On June 16, 1933, President Roosevelt signed the bill into law. Glass originally introduced his banking reform bill in January 1932. It received extensive critiques and comments from bankers, economists, and the Federal Reserve Board. It passed the Senate in February 1932, but the House adjourned before coming to a decision. It was one of the most widely discussed and debated legislative initiatives in 1932.\n\nSome background: In the wake of the 1929 stock market crash and the subsequent Great Depression, Congress was concerned that commercial banking operations and the payments system were incurring losses from volatile equity markets. An important motivation for the act was the desire to restrict the use of bank credit for speculation and to direct bank credit into what Glass and others thought to be more productive uses, such as industry, commerce, and agriculture.\n\nIn response to these concerns, the main provisions of the Banking Act of 1933 effectively separated commercial banking from investment banking. Senator Glass was the driving force behind this provision. Basically, commercial banks, which took in deposits and made loans, were no longer allowed to underwrite or deal in securities, while investment banks, which underwrote and dealt in securities, were no longer allowed to have close connections to commercial banks, such as overlapping directorships or common ownership. Following the passage of the act, institutions were given a year to decide whether they would specialize in commercial or investment banking. Only 10 percent of commercial banks' total income could stem from securities; however, an exception allowed commercial banks to underwrite government-issued bonds. The separation of commercial and investment banking was not controversial in 1933. There was a broad belief that separation would lead to a healthier financial system. It became more controversial over the years and in 1999 the Gramm-Leach-Bliley Act repealed the provisions of the Banking Act of 1933 that restricted affiliations between banks and securities firms.\n\nThe act also gave tighter regulation of national banks to the Federal Reserve System, requiring holding companies and other affiliates of state member banks to make three reports annually to their Federal Reserve Bank and to the Federal Reserve Board. Furthermore, bank holding companies that owned a majority of shares of any Federal Reserve member bank had to register with the Fed and obtain its permit to vote their shares in the selection of directors of any such member-bank subsidiary.\n\nAnother important provision of the act created the Federal Deposit Insurance Corporation (FDIC), which insures bank deposits with a pool of money collected from banks. This provision was the most controversial at the time and drew veto threats from President Roosevelt. It was included at the insistence of Steagall, who had the interests of small rural banks in mind. Small rural banks and their representatives were the main proponents of deposit insurance. Opposition came from large banks that believed they would end up subsidizing small banks. Past attempts by states to instate deposit insurance had been unsuccessful because of moral hazard and also because local banks were not diversified. After the bank holiday, the public showed vast support for insurance, partly in the hope of recovering some of the losses and partly because many blamed Wall Street and big bankers for the Depression. Although Glass had opposed deposit insurance for years, he changed his mind and urged Roosevelt to accept it. A temporary fund became effective in January 1934, insuring deposits up to $2,500. The fund became permanent in July 1934 and the limit was raised to $5,000. This limit was raised numerous times over the years until reaching the current $250,000. All Federal Reserve member banks on or before July 1, 1934, were required to become stockholders of the FDIC by such date. No state bank was eligible for membership in the Federal Reserve System until it became a stockholder of the FDIC, and thereby became an insured institution, with required membership by national banks and voluntary membership by state banks. Deposit insurance is still viewed as a great success, although the problem of moral hazard and adverse selection came up again during banking failures of the 1980s. In response, Congress passed legislation that strengthened capital requirements and required banks with less capital to close.\n\nThe act had a large impact on the Federal Reserve. Notable provisions included the creation of the Federal Open Market Committee (FOMC) under Section 8. However, the 1933 FOMC did not include voting rights for the Federal Reserve Board, which was revised by the Banking Act of 1935 and amended again in 1942 to closely resemble the modern FOMC.\n\nPrior to the passage of the act, there were no restrictions on the right of a bank officer of a member bank to borrow from that bank. Excessive loans to bank officers and directors became a concern to bank regulators. In response, the act prohibited Federal Reserve member bank loans to their executive officers and required the repayment of outstanding loans.\n\nIn addition, the act introduced what later became known as Regulation Q, which mandated that interest could not be paid on checking accounts and gave the Federal Reserve authority to establish ceilings on the interest that could be paid on other kinds of deposits. The view was that payment of interest on deposits led to \"excessive\" competition among banks, causing them to engage in unduly risky investment and lending policies so that they could earn enough income to pay the interest. The prohibition of interest-bearing demand accounts has been effectively repealed by the Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010. Beginning July 21, 2011, financial institutions became allowed, but not required, to offer interest-bearing demand accounts.\n\n"
+    },
+    {
+      "section_id": "catalog_35268af78ba7d36a07960481_s1",
+      "section_index": 1,
+      "section_title": "Endnotes",
+      "section_level": 5,
+      "parent_section_id": "catalog_35268af78ba7d36a07960481_s0",
+      "page": null,
+      "raw_heading": "Endnotes\n\n",
+      "text": "1 Glass and Steagall also cosponsored the Banking Act of 1932, which was also commonly referred to as the Glass-Steagall Act prior to the passage of the Banking Act of 1933.\n\n"
+    },
+    {
+      "section_id": "catalog_35268af78ba7d36a07960481_s2",
+      "section_index": 2,
+      "section_title": "Bibliography",
+      "section_level": 5,
+      "parent_section_id": "catalog_35268af78ba7d36a07960481_s0",
+      "page": null,
+      "raw_heading": "Bibliography\n\n",
+      "text": "Banking Act of 1933. June 16, 1933. Available on FRASER.\n\nFriedman, Milton and Anna J. Schwartz. A Monetary History of the United States 1867-1960. Princeton: Princeton University Press, 1963.\n\nMeltzer, Allan. A History of the Federal Reserve Volume 1: 1913-1951. Chicago: University of Chicago Press, 2003.\n\nPreston, Howard H. \"The Banking Act of 1933.\" The American Economic Review 23, no. 4 (December 1933): 585-607.\n\nShughart II, William. \"A Public Choice Perspective of the Banking Act of 1933.\" Cato Journal 7, no. 3 (Winter 1988).\n\nSilber, William. \"Why Did FDR's Bank Holiday Succeed?\" Federal Reserve Bank of New York Economic Policy Review, July 2009. Available on FRASER.\n\nWells, Donald. The Federal Reserve System: A History. Jefferson, NC: McFarland & Company, 2004.\n\nWhite, Lawrence J. \"The Gramm-Leach-Bliley Act of 1999: A Bridge Too Far? Or Not Far Enough?\" Suffolk University Law Review 43, no. 4 (August 2010).\n\nWritten as of November 22, 2013. See disclaimer and update policy.\n\n"
+    },
+    {
+      "section_id": "catalog_35268af78ba7d36a07960481_s3",
+      "section_index": 3,
+      "section_title": "Related Essays",
+      "section_level": 2,
+      "parent_section_id": "catalog_35268af78ba7d36a07960481_s0",
+      "page": null,
+      "raw_heading": "Related Essays\n\n",
+      "text": "Emergency Banking Act of 1933\n\nFinancial Services Modernization Act of 1999 (Gramm-Leach-Bliley)\n\nThe Great Depression\n\n"
+    },
+    {
+      "section_id": "catalog_35268af78ba7d36a07960481_s4",
+      "section_index": 4,
+      "section_title": "Related People",
+      "section_level": 2,
+      "parent_section_id": "catalog_35268af78ba7d36a07960481_s0",
+      "page": null,
+      "raw_heading": "Related People\n\n",
+      "text": "Carter Glass\n\nEx Officio Chairman\n\nFederal Reserve Board\n\n1918 – 1920\n\n"
+    },
+    {
+      "section_id": "catalog_35268af78ba7d36a07960481_s5",
+      "section_index": 5,
+      "section_title": "Related Links",
+      "section_level": 2,
+      "parent_section_id": "catalog_35268af78ba7d36a07960481_s0",
+      "page": null,
+      "raw_heading": "Related Links\n\n",
+      "text": "FRASER: Text of Act\n\nDownload PDF\n\nX\n\nfacebook\n\nemail\n\n"
+    }
+  ],
+  "total_sections": 6,
+  "text_sha256": "d5b87329d3cc7fc37bb9212f688c664e325f852d724efe8bb8e111086cc2f301",
+  "characters": 8910,
+  "extraction_note": "Texto visible de main. Espacios normalizados. Se conserva el HTML original.",
+  "extraction_warnings": []
+}
