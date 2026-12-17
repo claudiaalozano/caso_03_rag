@@ -285,12 +285,15 @@ def adjacent_rows(collection, seed, radius=1):
         page = meta.get('page')
         if type(page) is not int:
             return []
-        found = collection.get(where={'$and': [
-                                   {'document': meta['document']}, {'page': page}]},
+        clauses=[{'document':meta['document']},{'page':page}]
+        for field in ('document_id','section_id'):
+            if meta.get(field):
+                clauses.append({field:meta[field]})
+        found = collection.get(where={'$and': clauses},
                               include=['documents', 'metadatas'])
         siblings = [dict(id=i, text=t, metadata=m) for i,t,m in
                     zip(found['ids'],found['documents'],found['metadatas'],strict=True)]
-        siblings.sort(key=lambda x: (x['metadata'].get('chunk_index',0),x['id']))
+        siblings.sort(key=lambda x: (x['metadata'].get('chunk_index',0),x['metadata'].get('segment_index',0),x['id']))
         pos = next((i for i,x in enumerate(siblings) if x['id']==seed['id']),None)
     elif meta.get('document_type') == 'wikipedia':
         if meta.get('revision_id') is None or meta.get('section_index') is None:
@@ -299,10 +302,13 @@ def adjacent_rows(collection, seed, radius=1):
         where = {'$and':[{'document':meta['document']},
                          {'revision_id':meta['revision_id']},
                          {'section_index':meta['section_index']}]}
+        for field in ('document_id','section_id'):
+            if meta.get(field):
+                where['$and'].append({field:meta[field]})
         found = collection.get(where=where,include=['documents','metadatas'])
         siblings = [dict(id=i,text=t,metadata=m) for i,t,m in
                     zip(found['ids'],found['documents'],found['metadatas'],strict=True)]
-        siblings.sort(key=lambda x:(x['metadata'].get('chunk_index',0),x['id']))
+        siblings.sort(key=lambda x:(x['metadata'].get('chunk_index',0),x['metadata'].get('segment_index',0),x['id']))
         pos = next((i for i,x in enumerate(siblings) if x['id']==seed['id']),None)
     else:
         return []

@@ -1,5 +1,6 @@
 """Servidor local de Economic History AI. Ejecutar python -m src.api.main."""
 from pathlib import Path
+import os
 
 from flask import Flask, request
 
@@ -36,7 +37,10 @@ def index():
 
 @app.get("/api/health")
 def health():
-    return {"status": "ok", "collection": backend.rag.COLLECTION_NAME}
+    from src.rag.llm import settings
+    config = settings()
+    return {"status": "ok", "collection": backend.rag.COLLECTION_NAME,
+            "llm_provider": config.provider, "llm_model": config.model}
 
 
 @app.errorhandler(413)
@@ -283,13 +287,17 @@ def visualize():
 def main():
     import argparse
     from .configuration import select_build
+    from src.rag.llm import settings
 
     parser = argparse.ArgumentParser(description="Economic History AI · servidor Flask local")
-    parser.add_argument('--build', help="Reconstrucción independiente; por defecto utiliza V1")
-    parser.add_argument('--port', type=int, default=8000)
+    parser.add_argument('--build', default=os.getenv('RAG_BUILD') or None,
+                        help="Reconstrucción independiente; usa RAG_BUILD o V1 si está vacío")
+    parser.add_argument('--port', type=int, default=os.getenv('RAG_PORT', '8000'))
     args = parser.parse_args()
     if not 1 <= args.port <= 65535:
         parser.error('El puerto debe estar entre 1 y 65535')
+    config = settings()
+    print('Generación y verificación:', config.provider, config.model, flush=True)
     if args.build:
         print('Comprobando la colección y cargando los modelos locales…', flush=True)
         select_build(args.build)

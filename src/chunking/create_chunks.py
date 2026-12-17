@@ -69,13 +69,18 @@ with OUTPUT_FILE.open("w", encoding="utf-8") as output:
             file.relative_to(INPUT_DIR)
         ).replace("\\", "/")
 
-        document_id = hashlib.sha256(
+        document_id = document.get("document_id") or hashlib.sha256(
             document_path.encode("utf-8")
         ).hexdigest()[:16]
 
         document_chunks = 0
 
-        for page_data in document["pages"]:
+        if document.get('sections'):
+            from src.chunking.create_structured_chunks import locations
+            page_rows = (dict(location, text=text) for text, location in locations(document))
+        else:
+            page_rows = document['pages']
+        for page_data in page_rows:
             page_number = page_data["page"]
             text = clean_text(page_data["text"])
 
@@ -90,7 +95,7 @@ with OUTPUT_FILE.open("w", encoding="utf-8") as output:
                 split_into_chunks(text)
             ):
                 chunk_id = (
-                    f"{document_id}_p{page_number}_c{index}"
+                    f"{page_data.get('section_id', document_id)}_p{page_number}_c{index}"
                 )
 
                 chunk = {
@@ -108,6 +113,15 @@ with OUTPUT_FILE.open("w", encoding="utf-8") as output:
                     "text": chunk_text
                 }
 
+                for field in ('section_id','section_index','section_title','section_level','section_path',
+                              'chapter_title','parent_section_id','structure_source','structure_confidence',
+                              'section_page_start','section_page_end'):
+                    if field in page_data:
+                        chunk[field] = page_data[field]
+                chunk['document_type'] = 'pdf'
+                for field in ('url', 'document_path'):
+                    if document.get(field):
+                        chunk[field] = document[field]
                 output.write(
                     json.dumps(
                         chunk,

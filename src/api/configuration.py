@@ -1,8 +1,7 @@
 """Selección explícita de una reconstrucción E5, sin cambiar la colección por defecto."""
 import json
 from src.rag import rag_documental as rag
-from src.embeddings import generate_embeddings_v2 as e5
-from src.embeddings.rebuild_chroma import destination
+from src.config import EMBEDDING_REVISION, destination
 
 
 def select_build(name):
@@ -11,7 +10,7 @@ def select_build(name):
     path, collection = destination(name)
     ready = json.loads((path / 'ready.json').read_text(encoding='utf-8'))
     if (ready['collection'] != collection or ready['model'] != rag.EMBEDDING_MODEL
-            or ready['revision'] != e5.REVISION or ready['count'] < 1
+            or ready['revision'] != EMBEDDING_REVISION or ready['count'] < 1
             or not (path / 'chroma.sqlite3').is_file()):
         raise ValueError('Base incompleta o incompatible')
     if rag.collection is not None:

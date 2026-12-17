@@ -12,6 +12,10 @@ OUTPUT = catalog.WORK / 'chunks/documentos.jsonl'
 
 
 def locations(doc):
+    if doc['document_type']=='pdf' and doc.get('sections'):
+        from src.chunking.create_structured_chunks import locations as structured_locations
+        yield from structured_locations(doc)
+        return
     if doc['document_type'] == 'pdf':
         for page in doc['pages']:
             yield page['text'], dict(page=page['page'],page_start=page['page'],page_end=page['page'],
@@ -38,7 +42,7 @@ def build(documents, blocked):
         if catalog.digest((catalog.ROOT/doc['document_path']).read_bytes()) != doc['content_sha256']:
             raise ValueError(f'Original alterado: {path}')
         base = {k:v for k,v in doc.items() if k not in {
-            'sections','pages','characters','total_pages','total_sections','page'}}
+            'sections','pages','pdf_outline','characters','total_pages','total_sections','page'}}
         base['json_path'] = path.relative_to(catalog.ROOT).as_posix()
         counts[doc['document_type']] += 1
         for text, location in locations(doc):
@@ -59,7 +63,7 @@ def build(documents, blocked):
             reconstructed = ''
             for index,(start,end,left,right) in enumerate(windows(text)):
                 body = text[left:right]
-                cid = f"{location['section_id']}_c{index}"
+                cid = f"{location['section_id']}"+(f"_p{location['page']}" if doc['document_type']=='pdf' and doc.get('sections') else '')+f'_c{index}'
                 if cid in ids or not 1 <= len(body.split()) <= CHUNK_SIZE:
                     raise ValueError(f'ID duplicado o longitud incorrecta: {cid}')
                 ids.add(cid)

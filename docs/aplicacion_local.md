@@ -1,54 +1,37 @@
-# Aplicación local
+# Aplicación local en Ubuntu
 
-Desde la raíz del proyecto, en PowerShell:
+Las instrucciones completas y ordenadas están en el [README](../README.md):
+instalación, datos compartidos, descarga de modelos, configuración, construcción
+de Chroma y arranque.
 
-```powershell
-.\.venv\Scripts\python.exe -m src.api.main --build historia_04 --port 8005
+Con el entorno y los datos ya preparados:
+
+```bash
+source .venv/bin/activate
+python -u -m src.api.main --build ubuntu_01 --port 8005
 ```
 
-Espera a que aparezca `Running on http://127.0.0.1:8005` y abre
-http://127.0.0.1:8005/. Mantén la terminal abierta. Ctrl+C detiene el servidor.
-La carga inicial de los modelos puede tardar.
+Abre http://127.0.0.1:8005/. Si tu reconstrucción se llama `historia_04`, usa
+`--build historia_04`. El nombre debe corresponder a una base terminada.
 
-Sin `--build`, la aplicación mantiene V1 y el puerto 8000 por defecto:
+La aplicación lee `.env`; `.env.example` muestra las variables disponibles.
+`LLM_PROVIDER` selecciona `anthropic` u `ollama` y `LLM_MODEL` el modelo utilizado
+para redactar y verificar. El cambio no altera los embeddings E5.
 
-```powershell
-.\.venv\Scripts\python.exe -m src.api.main
+```bash
+curl --fail http://127.0.0.1:8005/api/health
 ```
 
-GET /api/health muestra la colección configurada. La selección de otra base se
-hace al arrancar un proceso nuevo; no cambia el valor por defecto ni reconstruye
-colecciones. El antiguo comando `src.evaluation.inspect_rag` se sustituye por
-`src.api.main --build NOMBRE --port PUERTO`.
+El estado muestra colección, proveedor y modelo, sin claves. Las variables
+exportadas en la terminal tienen prioridad sobre `.env`. Reinicia Flask después
+de cambiar la configuración.
 
-## Organización
+Los argumentos `--build` y `--port` tienen prioridad sobre `RAG_BUILD` y
+`RAG_PORT`. Sin argumento ni variable, los valores predeterminados son V1 y
+8000. La colección elegida se consulta mediante una copia temporal; no se
+modifica la original. Las consultas de la web mantienen DuckDB en modo lectura.
 
-La interfaz está en `src/frontend`, el servidor en `src/api`, el motor RAG en
-`src/rag` y las consultas estadísticas en `src/economics`.
-
-Para usar el motor desde Python:
-
-```python
-from src.rag.rag_documental import ask_rag
-```
-
-## Datos y seguridad
-
-La configuración de Anthropic se lee del entorno o del archivo local `.env`.
-La clave no se envía al navegador. Las dependencias se conservan en
-`requirements.txt`; no es necesario reinstalarlas para esta reorganización.
-
-Las consultas utilizan DuckDB en modo lectura. Chroma se consulta sobre una
-copia temporal para evitar escrituras en las bases originales. Los modelos
-locales se cargan una vez por proceso. Claude recibe la pregunta y la evidencia
-seleccionada; la generación y la verificación pueden consumir varias llamadas
-de pago. No recibe todos los vectores.
-
-El historial se conserva en el navegador y depende del origen, incluido el puerto.
-Cada petición contiene solo la pregunta actual. El backend no mantiene contexto
-conversacional entre preguntas.
-
-POST /api/question acepta una única clave `question`, con un máximo de 1.500
-caracteres y 12 KiB por cuerpo JSON. Las fuentes publicadas corresponden a las
-citas verificadas. La interfaz mantiene Markdown seguro y sus dependencias
-locales con licencias en `src/frontend/vendor`.
+El historial vive en el navegador y depende del puerto. La API solo recibe la
+pregunta actual. Las respuestas y verificaciones con Anthropic pueden consumir
+varias llamadas de pago. La interfaz mantiene sus recursos y licencias en
+`src/frontend`.

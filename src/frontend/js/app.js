@@ -171,7 +171,8 @@ function showResponse(box,message) {
         title.target="_blank";
         title.rel="noopener noreferrer";
       }
-      const meta=[p.kind==="duckdb"?"DuckDB":"",s.source.replaceAll("_"," "),s.page?"Página "+s.page:s.section].filter(Boolean).join(" · ");
+      const structureWarning=["review_required","heuristic_review_required","unavailable","partial_bookmarks"].includes(s.structure_status)?"Estructura pendiente de revisión":"";
+      const meta=[p.kind==="duckdb"?"DuckDB":"",s.source.replaceAll("_"," "),s.page?"Página PDF "+s.page:"",s.section,structureWarning].filter(Boolean).join(" · ");
       add(card,"small","",meta);
       full.push([label,meta,link].filter(Boolean).join("\n"));
     }

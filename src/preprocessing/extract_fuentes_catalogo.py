@@ -3,14 +3,12 @@ import argparse
 import hashlib
 import json
 import re
-from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 
-import pymupdf
-
 from src.ingestion import fuentes_catalogo as catalog
 from src.preprocessing import extract_wikipedia_json as wiki
+from src.preprocessing.pdf_structure import extract_structure
 
 ROOT = catalog.ROOT
 OUT = catalog.WORK / 'json'
@@ -122,7 +120,16 @@ def extract_record(entry):
                 page=None, original_catalog_record=source)
     warnings = []
     kind = entry['formato']
-    if kind == 'txt':
+    if kind == 'json' and entry.get('document_type')=='wikipedia':
+        structured=json.loads(raw)
+        if (structured['revision_id']!=meta['revision_id'] or structured['page_id']!=meta['page_id']
+                or structured['permanent_url']!=meta['permanent_url']):
+            raise ValueError('JSON API sin correspondencia de revisión o artículo')
+        meta={**structured,**meta}
+        meta['document_id']=structured['document_id']
+        meta['document_type']='wikipedia'
+        meta['characters']=sum(len(s['text']) for s in meta['sections'])
+    elif kind == 'txt':
         if not meta['revision_id'] or not meta['permanent_url']:
             raise ValueError('Copia local reutilizada sin revisión nueva verificable. Usar su JSON original')
         meta['document_id'] = document_id = f"wiki_{meta['language']}_{meta['page_id']}_r{meta['revision_id']}"
@@ -135,16 +142,10 @@ def extract_record(entry):
         meta.update(document_type='wikipedia', sections=sections, total_sections=len(sections),
                     characters=len(text), heading_format='wiki' if article.headings else 'plain')
     elif kind == 'pdf':
-        with pymupdf.open(path) as doc:
-            pages = [dict(page=i+1,text=page.get_text('text',sort=True)) for i,page in enumerate(doc)]
-            pdf_metadata = doc.metadata
-        if not pages or not any(p['text'].strip() for p in pages):
-            raise ValueError('PDF sin texto extraíble. Necesita revisión u OCR')
-        thin = [p['page'] for p in pages if len(p['text'].split()) < 15]
-        if thin:
-            warnings.append(dict(type='paginas_con_poco_texto', pages=thin))
-        meta.update(document_type='pdf', pages=pages,total_pages=len(pages),
-                    pdf_metadata=pdf_metadata, characters=sum(len(p['text']) for p in pages))
+        structure=extract_structure(path,document_id)
+        meta.update(document_type='pdf',**structure)
+        warnings.extend(structure['extraction_warnings'])
+        meta['characters']=sum(len(p['text']) for p in meta['pages'])
     elif kind == 'html':
         sections = html_sections(raw,document_id)
         text = ''.join(s['raw_heading']+s['text'] for s in sections)

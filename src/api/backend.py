@@ -78,7 +78,14 @@ def citation(meta, excerpt=""):
     if not labels and meta.get("section_title"):
         labels.append(meta["section_title"])
     section = " › ".join(labels)
-    url = meta.get("permanent_url") or meta.get("url") or ""
+    if not section and meta.get('chapter_title'):
+        section = meta['chapter_title']
+    chapter = meta.get('chapter_title')
+    if meta.get('structure_confidence')=='review_required':
+        # El título literal se conserva; la jerarquía inferida no se publica como confirmada.
+        section=meta.get('section_title') or ''
+        chapter=None
+    url = meta.get('section_url') or meta.get("permanent_url") or meta.get("url") or ""
     if not re.fullmatch(r"https?://[^\s\\]+", url) or not urlsplit(url).hostname:
         url = ""
     if not section and meta.get("document_type") == "wikipedia" and url and excerpt:
@@ -86,7 +93,9 @@ def citation(meta, excerpt=""):
     return {
         "title": title, "source": public_text(meta.get("source")),
         "page": page if pdf and type(page) is int and page > 0 else None,
-        "section": "" if pdf else public_text(section), "url": url,
+        "section": public_text(section), "chapter": public_text(chapter),
+        "structure_status": public_text(meta.get('structure_confidence') or meta.get('structure_status')),
+        "url": url,
     }
 
 

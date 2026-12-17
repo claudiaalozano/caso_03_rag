@@ -72,6 +72,11 @@ Los comandos vigentes están en el README de la raíz. La aplicación se arranca
 python -u -m src.api.main --build historia_04 --port 8005
 ```
 
+Para crear una base completa nueva desde los chunks se utiliza únicamente
+`python -u -m src.embeddings.build_database --nombre NOMBRE_NUEVO`.
+Los embeddings se calculan en memoria y se guardan dentro de ChromaDB;
+el flujo actual no genera archivos externos de vectores ni necesita los antiguos.
+
 Los tests y las evaluaciones puntuales mencionados en el historial de esta guía
 se retiraron durante la limpieza del repositorio. Los validadores del pipeline
 documental se mantienen en `src/preprocessing` y `src/chunking`.

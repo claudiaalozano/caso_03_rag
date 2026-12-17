@@ -120,25 +120,15 @@ def plan(path=INPUT):
 
 
 def wikipedia(client, entry):
+    # La ruta actual usa directamente la estructura HTML + secciones de MediaWiki.
+    from src.ingestion.wikipedia_structured import fetch
     lang, _ = wikikey(entry['url'])
     title = unquote(urlsplit(entry['url']).path[6:]).replace('_', ' ')
-    response = client.get(f'https://{lang}.wikipedia.org/w/api.php', params={
-        'action':'query', 'format':'json', 'formatversion':2, 'titles':title,
-        'redirects':1, 'prop':'extracts|revisions|info|pageprops', 'explaintext':1,
-        'exsectionformat':'wiki', 'rvprop':'ids|timestamp', 'inprop':'url', 'maxlag':5}, timeout=90)
-    response.raise_for_status()
-    data = response.json()
-    if data.get('error'):
-        raise ValueError(str(data['error']))
-    page = data['query']['pages'][0]
-    if page.get('missing') or not page.get('extract','').strip() or 'disambiguation' in page.get('pageprops',{}):
-        raise ValueError('Artículo ausente, vacío o de desambiguación')
-    revision = page['revisions'][0]
-    extra = dict(language=lang, title=page['title'], page_id=page['pageid'],
-                 revision_id=revision['revid'], revision_timestamp=revision.get('timestamp'),
-                 permanent_url=f"https://{lang}.wikipedia.org/w/index.php?oldid={revision['revid']}",
-                 page=None, license='CC BY-SA, véanse las condiciones en Wikipedia')
-    return page['extract'].encode('utf-8'), 'txt', extra
+    doc=fetch(client,dict(language=lang,title=title,key=lang+':'+title))
+    extra={key:doc.get(key) for key in ('language','title','page_id','revision_id','revision_timestamp',
+                                       'url','permanent_url','license','document_type')}
+    extra['page']=None
+    return json.dumps(doc,ensure_ascii=False,indent=2).encode('utf-8'), 'json', extra
 
 
 def validate_body(body, format):
