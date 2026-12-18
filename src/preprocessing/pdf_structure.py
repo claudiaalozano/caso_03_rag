@@ -9,7 +9,7 @@ import pymupdf
 
 from src.config import ROOT
 from src.ingestion.fuentes_catalogo import read, save
-from src.preprocessing.document_sections import write_sections
+from src.preprocessing.document_sections import write_sections, prepare_sections
 
 OUT = ROOT / 'data/processed/structured/pdf'
 
@@ -168,7 +168,10 @@ def sources():
 
 
 def main():
-    argparse.ArgumentParser(description=__doc__).parse_args()
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--secciones-separadas',action='store_true',
+                        help='Genera además archivos JSON por sección. Por defecto, un JSON por PDF.')
+    args=parser.parse_args()
     entries=sources()
     results=[]
     errors=[]
@@ -184,8 +187,10 @@ def main():
             if entry.get('original_catalog_record'):
                 doc['original_catalog_record']=entry['original_catalog_record']
             output=OUT/'documents'/(docid+'.json')
+            prepare_sections(doc)
             save(output,doc)
-            write_sections(doc,OUT/'sections')
+            if args.secciones_separadas:
+                write_sections(doc,OUT/'sections')
             results.append(dict(json_path=output.relative_to(ROOT).as_posix(),document_path=doc['document_path'],
                                 sha256=hashlib.sha256(output.read_bytes()).hexdigest(),status=doc['structure_status'],
                                 pages=doc['total_pages'],sections=doc['total_sections'],warnings=len(doc['extraction_warnings'])))

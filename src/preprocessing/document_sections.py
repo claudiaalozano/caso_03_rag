@@ -3,6 +3,37 @@ import json
 import re
 
 
+def prepare_sections(document):
+    """Valida la jerarquía original sin añadir numeración a los apartados."""
+    sections=document['sections']
+    lookup={s['section_id']:s for s in sections}
+    if len(lookup)!=len(sections):
+        raise ValueError('Identificadores de sección duplicados')
+    visiting=set()
+    done=set()
+
+    def visit(section):
+        sid=section['section_id']
+        if sid in done:
+            return
+        if sid in visiting:
+            raise ValueError('Ciclo en la jerarquía de secciones')
+        visiting.add(sid)
+        parent=section.get('parent_section_id')
+        if parent:
+            if parent not in lookup:
+                raise ValueError('La sección padre no existe')
+            visit(lookup[parent])
+        section.pop('section_number',None)
+        visiting.remove(sid)
+        done.add(sid)
+
+    for section in sections:
+        visit(section)
+    document.pop('section_number_source',None)
+    return document
+
+
 def write_sections(document, folder):
     if not re.fullmatch(r'[A-Za-z0-9_-]+',document['document_id']):
         raise ValueError('Identificador de documento no válido para archivos de sección')

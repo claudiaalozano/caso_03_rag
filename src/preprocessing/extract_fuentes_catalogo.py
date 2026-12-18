@@ -9,6 +9,7 @@ from pathlib import Path
 from src.ingestion import fuentes_catalogo as catalog
 from src.preprocessing import extract_wikipedia_json as wiki
 from src.preprocessing.pdf_structure import extract_structure
+from src.preprocessing.document_sections import prepare_sections
 
 ROOT = catalog.ROOT
 OUT = catalog.WORK / 'json'
@@ -155,7 +156,7 @@ def extract_record(entry):
     else:
         raise ValueError('El registro no es un documento')
     meta['extraction_warnings'] = warnings
-    return meta
+    return prepare_sections(meta)
 
 
 def run(group=None):

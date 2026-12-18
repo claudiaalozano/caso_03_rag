@@ -1,4 +1,4 @@
-"""Wikipedia API → JSON por secciones y un TXT consolidado, sin indexar."""
+"""Extrae un JSON por artículo con sus secciones dentro y un TXT consolidado."""
 import argparse
 import hashlib
 import json
@@ -17,7 +17,7 @@ from urllib3.util.retry import Retry
 from src.config import ROOT
 from src.ingestion.fuentes_catalogo import read, save
 from src.preprocessing.extract_wikipedia_json import read_article, make_sections, plain_headings
-from src.preprocessing.document_sections import write_sections
+from src.preprocessing.document_sections import write_sections, prepare_sections
 
 OUT = ROOT / 'data/processed/structured/wikipedia'
 EXCLUDED = {'references', 'notes', 'footnotes', 'notes and references', 'references and notes',
@@ -281,6 +281,12 @@ def main():
     parser.add_argument('--descargar',action='store_true',help='Descarga/reanuda los JSON usando la API oficial')
     parser.add_argument('--limit',type=int,help='Máximo de artículos consultados en esta ejecución')
     parser.add_argument('--actualizar',action='store_true',help='Vuelve a consultar las revisiones actuales, también las ya descargadas')
+    output_mode=parser.add_mutually_exclusive_group()
+    output_mode.add_argument('--solo-articulos',dest='solo_articulos',action='store_true',
+                             help='Un JSON por artículo con sus secciones dentro (predeterminado)')
+    output_mode.add_argument('--secciones-separadas',dest='solo_articulos',action='store_false',
+                             help='Genera además archivos JSON independientes por sección')
+    parser.set_defaults(solo_articulos=True)
     parser.add_argument('--workers',type=int,default=3,help='Peticiones simultáneas, entre 1 y 4')
     args=parser.parse_args()
     if not 1<=args.workers<=4:
@@ -328,6 +334,7 @@ def main():
                     entry=jobs[job]
                     try:
                         doc=job.result()
+                        prepare_sections(doc)
                         path=OUT/'documents'/(doc['document_id']+'.json')
                         previous=read(path,{})
                         doc['requested_titles']=sorted(set(previous.get('requested_titles',[])+[entry['title']]))
@@ -358,10 +365,26 @@ def main():
                 for job in jobs:
                     job.cancel()
                 raise
+    # Actualizar también los JSON ya descargados sin volver a consultar la API.
+    fingerprints={}
+    for cached in state.values():
+        relative=cached['json_path']
+        if relative not in fingerprints:
+            path=ROOT/relative
+            if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest()!=cached['sha256']:
+                continue
+            document=read(path)
+            if ('section_number_source' in document or
+                    any('section_number' in section for section in document['sections'])):
+                save(path,prepare_sections(document))
+                changed_paths.add(relative)
+            fingerprints[relative]=hashlib.sha256(path.read_bytes()).hexdigest()
+        cached['sha256']=fingerprints[relative]
+    save(OUT/'estado.json',state)
     count=export_txt(entries,state,OUT/'wikipedia_completo.txt',exclusions)
     section_files=0
     distinct={row['json_path']:row for row in state.values()}
-    for relative,cached in distinct.items():
+    for relative,cached in ([] if args.solo_articulos else distinct.items()):
         path=ROOT/relative
         if path.is_file() and cached['sha256']==hashlib.sha256(path.read_bytes()).hexdigest():
             document=read(path)

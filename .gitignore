@@ -177,4 +177,8 @@ pyrightconfig.json
 
 
 models/
-data/processed/
+/data/processed/
+/databases/
+/data/processed/chunks/
+/data/processed/embeddings*/
+/data/processed/piloto_qwen3/

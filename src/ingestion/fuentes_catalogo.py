@@ -4,7 +4,9 @@ import csv
 import hashlib
 import io
 import json
+import os
 import re
+import tempfile
 import time
 import zipfile
 import requests
@@ -30,10 +32,44 @@ def read(path, default=None):
 
 
 def save(path, data):
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_suffix('.tmp')
-    temp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
-    temp.replace(path)
+    content = json.dumps(data, ensure_ascii=False, indent=2).encode('utf-8')
+    # Las exclusiones suelen permanecer iguales durante cientos de artículos.
+    try:
+        if path.read_bytes() == content:
+            return
+    except (FileNotFoundError, PermissionError):
+        pass
+    # Un temporal distinto por operación evita colisiones entre procesos.
+    temp = None
+    try:
+        with tempfile.NamedTemporaryFile(dir=path.parent, prefix='.'+path.name+'.',
+                                         suffix='.tmp', delete=False) as stream:
+            temp = Path(stream.name)
+            stream.write(content)
+            stream.flush()
+            os.fsync(stream.fileno())
+        for attempt in range(7):
+            try:
+                temp.replace(path)
+                return
+            except PermissionError as error:
+                if attempt == 6:
+                    raise PermissionError(
+                        f'No se pudo sustituir {path.name}: sigue bloqueado o sin permiso de escritura. '
+                        'Cierra otras ejecuciones del descargador y los programas que bloqueen el archivo. '
+                        'El JSON de destino anterior no se ha borrado.'
+                    ) from error
+                time.sleep(min(.1 * 2**attempt, 1))
+    finally:
+        if temp is not None:
+            try:
+                temp.unlink(missing_ok=True)
+            except PermissionError:
+                # El bloqueo también puede impedir retirar el temporal; no ocultar
+                # la excepción original ni tocar el JSON de destino.
+                pass
 
 
 def digest(body):

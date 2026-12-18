@@ -63,8 +63,54 @@ Conserva también las bases de staging para las funciones que las consultan.
 Los documentos originales y sus JSON sirven para revisar las fuentes y preparar
 nuevos chunks; no necesitas archivos externos de embeddings para crear la base.
 
-El corpus de referencia local reúne 35.665 segmentos. Este número corresponde a
-esa versión concreta de los datos, no a una garantía de cualquier paquete futuro.
+La base anterior `historia_04` tenía 35.665 segmentos. Ese recuento no corresponde
+a la nueva extracción estructurada. Los totales nuevos deben tomarse del resumen
+de chunks y del `ready.json` de la base terminada, sin asumir que coinciden.
+
+## Recorrido actual — equipo ya instalado
+
+**Personaliza los ejemplos:** `historia_articulos_02` es un nombre de base de
+ejemplo y `8006` es el puerto usado actualmente en el equipo del proyecto.
+Cada persona puede elegir otro nombre y un puerto libre. Usa el mismo nombre
+al construir (`--nombre`), comprobar y arrancar (`--build`), y el mismo puerto
+en `--port`, `RAG_PORT` y la URL del navegador. La ruta del proyecto también
+depende de dónde lo hayas clonado. Estos valores no identifican un ordenador
+concreto ni son requisitos para todos los usuarios.
+
+Estos comandos son para Ubuntu, desde la raíz y con el entorno activado. Si la
+indexación anterior sigue activa, espera a que termine o detenla con Ctrl+C en
+su terminal antes de regenerar entradas. No borres bases anteriores.
+
+```bash
+source .venv/bin/activate
+# Confirma que la ayuda incluye --solo-articulos:
+python -m src.ingestion.wikipedia_structured --help
+# Actualiza todos los artículos: no añadas --limit.
+python -u -m src.ingestion.wikipedia_structured --actualizar --workers 3 --solo-articulos
+cat data/processed/structured/wikipedia/resumen.json
+python -u -m src.preprocessing.pdf_structure
+python -u -m src.chunking.create_structured_chunks
+cat data/processed/chunks/structured_documents.summary.json
+# Solo después de validar los resúmenes; el nombre debe estar libre:
+python -u -m src.embeddings.build_database --nombre historia_articulos_02
+# Espera a «Base terminada» antes de continuar:
+python -m src.setup.check_installation --build historia_articulos_02
+python -u -m src.api.main --build historia_articulos_02 --port 8006
+```
+
+Abre [Economic History AI](http://127.0.0.1:8006/). Ejecuta los comandos de uno en
+uno: no continúes tras un error. El proveedor de respuestas se configura en `.env`
+como explica el apartado 6. Este recorrido no modifica DuckDB ni V1/V2.
+
+En Windows PowerShell, sustituye la activación por:
+
+```powershell
+cd C:\Dev\caso_03_rag
+.\.venv\Scripts\Activate.ps1
+```
+
+Los comandos `python -m ...` son iguales. Para consultar un resumen en PowerShell,
+usa `Get-Content RUTA -Encoding UTF8` en lugar de `cat RUTA`.
 
 ## 1. Instalar herramientas del sistema
 
@@ -137,12 +183,11 @@ Comprueba los archivos principales:
 
 ```bash
 ls databases/relational/economic_history.duckdb
-ls data/processed/chunks/pdf_chunks.jsonl
-ls data/processed/chunks/wikipedia_chunks_v2.jsonl
-ls data/processed/chunks/wikipedia_chunks_v3_additions.jsonl
-ls data/processed/chunks/wikipedia_chunks_v4_additions.jsonl
-ls data/processed/chunks/wikipedia_historia_adiciones.jsonl
-ls data/experiments/fuentes_catalogo/chunks/documentos.jsonl
+ls data/processed/structured/wikipedia/estado.json
+ls data/processed/structured/pdf
+# Si recibiste también los chunks actuales:
+ls data/processed/chunks/structured_documents.jsonl
+ls data/processed/chunks/structured_documents.summary.json
 ```
 
 Sin el paquete, puedes descargar nuevas referencias del catálogo, pero no
@@ -199,8 +244,8 @@ LLM_PROVIDER=anthropic
 LLM_MODEL=claude-haiku-4-5-20251001
 ANTHROPIC_API_KEY=TU_CLAVE_PERSONAL
 LLM_TIMEOUT_SECONDS=300
-RAG_BUILD=ubuntu_01
-RAG_PORT=8005
+RAG_BUILD=historia_articulos_02
+RAG_PORT=8006
 ```
 
 Utiliza un identificador de modelo disponible en tu cuenta. Cada pregunta con
@@ -239,8 +284,8 @@ OLLAMA_BASE_URL=http://127.0.0.1:11434
 OLLAMA_NUM_CTX=16384
 OLLAMA_THINK=false
 LLM_TIMEOUT_SECONDS=300
-RAG_BUILD=ubuntu_01
-RAG_PORT=8005
+RAG_BUILD=historia_articulos_02
+RAG_PORT=8006
 ```
 
 No se necesita clave de Anthropic para esta opción. La aplicación llama a
@@ -264,14 +309,17 @@ JSON originales, no necesitas repetir las descargas. Para preparar o ampliar
 la estructura desde los documentos y artículos registrados, ejecuta en orden:
 
 ```bash
-python -u -m src.ingestion.wikipedia_structured --descargar --workers 3
+python -u -m src.ingestion.wikipedia_structured --descargar --workers 3 --solo-articulos
 python -u -m src.preprocessing.pdf_structure
 python -u -m src.chunking.create_structured_chunks
 ```
 
 La primera orden utiliza directamente la API oficial de Wikipedia. No genera
-un TXT intermedio por artículo. Guarda un JSON del documento y un JSON por
-sección/subsección, con sus niveles, padres, anclas, URL permanente y revisión.
+un TXT intermedio por artículo. Guarda **un único JSON completo por artículo**, con todas sus secciones y
+subsecciones dentro. Cada sección conserva título, texto, nivel, identificador,
+padre y ruta jerárquica, además de ancla y URL. La procedencia incluye la URL
+permanente y la revisión. No crea archivos independientes por sección con
+`--solo-articulos`.
 Elimina imágenes, pies de imagen, marcadores de notas, navegación y apartados
 bibliográficos; conserva el texto de las secciones y los datos de las tablas.
 Las exclusiones quedan registradas. Wikipedia siempre tiene `page: null`.
@@ -280,7 +328,7 @@ El corpus de artículos actualmente registrados es de 434 entradas. Puedes
 exportar el TXT completo de lo disponible sin conectarte a Internet con:
 
 ```bash
-python -u -m src.ingestion.wikipedia_structured
+python -u -m src.ingestion.wikipedia_structured --solo-articulos
 ```
 
 El único TXT consolidado se guarda en:
@@ -295,17 +343,32 @@ no las presenta como extracciones nuevas por API. Las descargas se reanudan
 según `estado.json`. Para volver a consultar revisiones actuales expresamente:
 
 ```bash
-python -u -m src.ingestion.wikipedia_structured --actualizar --workers 3
+python -u -m src.ingestion.wikipedia_structured --actualizar --workers 3 --solo-articulos
 ```
 
-Los JSON independientes quedan organizados así:
+Los documentos y los archivos auxiliares de PDF quedan organizados así:
 
 ```text
 data/processed/structured/wikipedia/documents/<document_id>.json
-data/processed/structured/wikipedia/sections/<document_id>/<section_id>.json
 data/processed/structured/pdf/documents/<document_id>.json
 data/processed/structured/pdf/sections/<document_id>/<section_id>.json
 ```
+
+En Wikipedia la jerarquía se representa con una lista `sections` dentro del
+artículo: `section_title`, `text`, `section_level`, `parent_section_id` y
+`section_path`. No es un conjunto de documentos separados ni un árbol con una
+clave `subsections`: los campos de padre y nivel permiten reconstruir ese árbol.
+
+Las copias antiguas de `wikipedia/sections/` y revisiones anteriores de
+`documents/` pueden seguir en disco. No se eliminan automáticamente. El chunker
+selecciona los artículos vigentes registrados en `estado.json`, no todos los JSON
+que encuentre. No hace falta borrar esas copias para generar el corpus actual.
+
+Tras Wikipedia, revisa `resumen.json`: `pending: 0`, `errors: {}` y
+`complete: true`; con esta opción `section_json_files` debe ser `0`. Esto no
+significa que falten secciones: están dentro de cada artículo. El último resumen
+local registró 434 entradas, 433 artículos y una exclusión; es una referencia de
+esa ejecución, no un total fijo para futuras descargas.
 
 Los PDF conservan páginas físicas completas y sus intervalos de texto por
 sección. Se utilizan los marcadores del PDF, contrastando el título con el texto
@@ -327,6 +390,10 @@ estos chunks. Las colecciones anteriores no cambian al extraer los documentos.
 
 ## 7. Generar la base de datos completa desde los chunks
 
+**Ejecuta esta etapa solo cuando las extracciones y los chunks estén completos.**
+No cambies los JSON ni los chunks mientras se construye una base. Cada ejecución
+requiere un nombre de destino que todavía no exista.
+
 En `src/embeddings` hay un único comando: **crear una base Chroma nueva**.
 Calcula los embeddings E5 por lotes en memoria y los inserta directamente en
 Chroma junto con textos, IDs y metadatos. No crea archivos `.npy`, checkpoints
@@ -334,7 +401,7 @@ ni manifiestos externos de embeddings. Los pesos del modelo descargados en el
 paso 5 siguen siendo necesarios y permanecen en la caché de Hugging Face.
 
 ```bash
-python -u -m src.embeddings.build_database --nombre ubuntu_01
+python -u -m src.embeddings.build_database --nombre historia_articulos_02
 ```
 
 El constructor utiliza el corpus estructurado validado cuando está disponible.
@@ -347,7 +414,7 @@ tras cada inserción. No llama al proveedor generativo ni modifica DuckDB.
 Comprueba que termine y exista:
 
 ```bash
-cat databases/vector_clean_ubuntu_01/ready.json
+cat databases/vector_clean_historia_articulos_02/ready.json
 ```
 
 `ready.json` es un marcador de integridad **dentro del directorio de la base**,
@@ -359,7 +426,7 @@ externos: se vuelve a calcular en una base con un nombre nuevo.
 El corpus anterior partía de 23.360 chunks. Al limpiar y estructurar los
 documentos cambian los recuentos: el chunker y el constructor informan los
 valores realmente procesados. El nombre de la colección será
-`economic_history_e5_clean_ubuntu_01`.
+`economic_history_e5_clean_historia_articulos_02`.
 
 Para usar un lote menor si falta memoria:
 
@@ -385,18 +452,55 @@ se contabilizan y conservan sus identificadores originales.
 No se sobrescribe ninguna base existente. Para cada nueva versión elige otro
 nombre y cambia `RAG_BUILD` o `--build` después de comprobar el resultado.
 
+### 7.1. Comprobar que Chroma está completa
+
+Después de «Base terminada», compara el recuento de Chroma con su marcador:
+
+```bash
+python - <<'PY'
+import json
+from pathlib import Path
+import chromadb
+from chromadb.config import Settings
+
+path = Path("databases/vector_clean_historia_articulos_02")
+ready = json.loads((path / "ready.json").read_text(encoding="utf-8"))
+client = chromadb.PersistentClient(
+    path=str(path), settings=Settings(anonymized_telemetry=False)
+)
+collection = client.get_collection(ready["collection"], embedding_function=None)
+count = collection.count()
+print("Colección:", ready["collection"])
+print("Esperados:", ready["count"], "Guardados:", count)
+if count != ready["count"]:
+    raise SystemExit("ERROR: los recuentos no coinciden")
+print("COMPLETA: recuento coincidente con la construcción validada")
+PY
+```
+
+Este control no genera respuestas ni recalcula vectores. La validación de
+vectores, dimensiones, normalización, textos y metadatos se realiza durante la
+construcción. Un recuento correcto no demuestra la calidad de las respuestas.
+
+Si falta `ready.json`, comprueba el nombre de la carpeta y la terminal del
+constructor: puede seguir trabajando o haberse interrumpido. No crees el marcador
+manualmente ni borres la base. El constructor actual no tiene opción de reanudar
+una carpeta existente. Conserva el error original y usa un nombre nuevo si debes
+reconstruirla. Para copiar una base terminada, conserva **toda su carpeta**, con
+`chroma.sqlite3`, subcarpetas de índices y `ready.json`.
+
 ## 8. Comprobar la instalación sin generar respuestas
 
 Para Anthropic:
 
 ```bash
-python -m src.setup.check_installation
+python -m src.setup.check_installation --build historia_articulos_02
 ```
 
 Para Ollama:
 
 ```bash
-python -m src.setup.check_installation --ollama
+python -m src.setup.check_installation --build historia_articulos_02 --ollama
 ```
 
 Se comprueban cachés de modelos, lectura de DuckDB y archivos de la colección.
@@ -405,23 +509,41 @@ texto. La presencia de una clave no certifica que la API de Anthropic funcione.
 
 ## 9. Arrancar la web
 
+Cada usuario debe configurar en su propio `.env` el nombre de una base que ya
+haya terminado de construir y un puerto libre de su equipo. Por ejemplo:
+
+```dotenv
+RAG_BUILD=historia_articulos_02
+RAG_PORT=8006
+```
+
+Sustituye ambos valores si elegiste otros. `RAG_BUILD` es el nombre corto pasado
+a `--nombre`, no la ruta ni el nombre completo de la colección. El puerto no
+depende de la base: puede cambiar sin reconstruirla.
+
 Con `.env` configurado:
 
 ```bash
 python -u -m src.api.main
 ```
 
-O indicando explícitamente la colección y el puerto:
+O indicando explícitamente la base y el puerto (estas opciones tienen prioridad
+sobre `.env`; adapta los valores del ejemplo):
 
 ```bash
-python -u -m src.api.main --build ubuntu_01 --port 8005
+python -u -m src.api.main --build historia_articulos_02 --port 8006
 ```
 
-Espera a `Running on http://127.0.0.1:8005` y abre
-http://127.0.0.1:8005/ en el navegador de ese ordenador. En otra terminal:
+Espera al mensaje `Running on ...` y abre la dirección que indique. Para el
+puerto del ejemplo es [http://127.0.0.1:8006/](http://127.0.0.1:8006/).
+`127.0.0.1` siempre apunta al ordenador desde el que abres el navegador; no
+permite acceder a la instalación de otra persona. Si eliges otro puerto,
+sustitúyelo también en las URL y en los comandos `curl`.
+
+En otra terminal, para este ejemplo:
 
 ```bash
-curl --fail http://127.0.0.1:8005/api/health
+curl --fail http://127.0.0.1:8006/api/health
 ```
 
 La respuesta muestra la colección, `llm_provider` y `llm_model`, sin claves ni
@@ -441,7 +563,7 @@ local; este procedimiento no publica la aplicación en Internet.
 En otra terminal, este control fuera del dominio debe rechazarse sin llamar al LLM:
 
 ```bash
-curl --fail-with-body http://127.0.0.1:8005/api/question \
+curl --fail-with-body http://127.0.0.1:8006/api/question \
   -H 'Content-Type: application/json' \
   --data '{"question":"¿Qué tiempo hace hoy?"}'
 ```
@@ -449,7 +571,7 @@ curl --fail-with-body http://127.0.0.1:8005/api/question \
 Para una prueba real de respuesta, que consume API si elegiste Anthropic:
 
 ```bash
-curl --fail-with-body http://127.0.0.1:8005/api/question \
+curl --fail-with-body http://127.0.0.1:8006/api/question \
   -H 'Content-Type: application/json' \
   --data '{"question":"¿Qué dos instituciones se crearon en Bretton Woods?"}'
 ```
@@ -474,7 +596,7 @@ Por ejemplo, para probar otro tamaño de Qwen3 en la terminal actual:
 ollama pull qwen3:8b
 export LLM_PROVIDER=ollama
 export LLM_MODEL=qwen3:8b
-python -u -m src.api.main --build ubuntu_01 --port 8005
+python -u -m src.api.main --build historia_articulos_02 --port 8006
 ```
 
 El tamaño debe ajustarse a la memoria de tu equipo. También puedes editar `.env`
@@ -530,7 +652,7 @@ quedaron pendientes por 403; no se presentan como disponibles.
 ### 12.2. Extraer Wikipedia y PDF con jerarquía
 
 ```bash
-python -u -m src.ingestion.wikipedia_structured --descargar --workers 3
+python -u -m src.ingestion.wikipedia_structured --descargar --workers 3 --solo-articulos
 python -u -m src.preprocessing.pdf_structure
 ```
 
@@ -557,8 +679,8 @@ Las procedencias compartidas y los intervalos exactos de las páginas se conserv
 Después de validar los nuevos chunks, construye de nuevo la base completa:
 
 ```bash
-python -u -m src.embeddings.build_database --nombre ubuntu_02
-python -u -m src.api.main --build ubuntu_02 --port 8006
+python -u -m src.embeddings.build_database --nombre historia_articulos_03
+python -u -m src.api.main --build historia_articulos_03 --port 8006
 ```
 
 El primer comando calcula E5 e indexa directamente. No existe una etapa separada
